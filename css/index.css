@@ -848,6 +848,9 @@
 
     .post__meta {
       margin-block-start: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3xs);
       color: var(--color-grey-text);
       font-size: var(--step--1);
       font-variant-numeric: lining-nums;
@@ -859,6 +862,23 @@
           color: var(--color-link-hover);
         }
       }
+    }
+
+    /* Use dot separators between the type, date and category.
+    The empty alternative text after each slash asks screen readers not to
+    announce these characters; the line before is for non-supporting browsers */
+    .post__type::after,
+    .post__date:not(:last-child)::after {
+      content: "·";
+      content: "·" / "";
+      margin-inline-start: var(--space-3xs);
+    }
+
+    /* Place an octothorpe character before the category
+    to give the vibe of a hashtag. */
+    .post__category::before {
+      content: "#";
+      content: "#" / "";
     }
 
     .post__footer {

@@ -8,12 +8,10 @@
       {% else -%}
         {# <p><a href="{{ post.url | url }}">{{ post.date | readableTime }}</a> <span>·</span> {{ post.data.location }}</span></p> #}
       {% endif -%}
-      <div class="post__meta">
-        <span class="u-visually-hidden">A {{ post.data.postType }} posted on</span>
-        <time class="dt-published" datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate }}</time>
-        in
-        <a rel="tag" href="/tags/{{ post.data.topLevelCategory | url }}" class="tag">{{ post.data.topLevelCategory }}</a>
-      </div>
+      {% set metaType = post.data.postType %}
+      {% set metaDate = post.date %}
+      {% set metaCategory = post.data.topLevelCategory %}
+      {% include "postmeta.njk" %}
     </header>
     <div class="prose e-content">
       {% set post_content = post.content %}

@@ -1,0 +1,21 @@
+{#- Metadata shown with each post, in lists and on post pages: type, date and category.
+    Set these before including:
+      metaType: the post's first front matter tag
+      metaDate: the post's date
+      metaCategory: the post's second front matter tag
+      metaHasMicrodata: true where the post has a schema.org itemscope
+    Older posts whose first tag is not a known type get no type label. -#}
+{%- set typeLabels = { link: "Link", note: "Note", entry: "Article" } -%}
+<div class="post__meta">
+  {% if typeLabels[metaType] -%}
+    <span class="post__type">{{ typeLabels[metaType] }}</span>
+    <span class="u-visually-hidden">posted on</span>
+  {%- else -%}
+    <span class="u-visually-hidden">Posted on</span>
+  {%- endif %}
+  <time class="post__date dt-published"{% if metaHasMicrodata %} itemprop="datePublished"{% endif %} datetime="{{ metaDate | htmlDateString }}">{{ metaDate | readableDate("d LLL yyyy") }}</time>
+  {% if metaCategory -%}
+    <span class="u-visually-hidden">in</span>
+    <a rel="tag" href="/tags/{{ metaCategory | url }}" class="post__category tag">{{ metaCategory }}</a>
+  {%- endif %}
+</div>
