@@ -864,6 +864,11 @@
       }
     }
 
+    /* Hidden until the side-rail layout, which will show it */
+    .post__type {
+      display: none;
+    }
+
     /* Use dot separators between the type, date and category.
     The empty alternative text after each slash asks screen readers not to
     announce these characters; the line before is for non-supporting browsers */
