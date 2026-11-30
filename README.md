@@ -123,6 +123,15 @@ I’ve wired things up to automatically set an appropriate Open Graph image for 
 
 Note: Decap’s `public_folder` must stay `/img/uploads` for automatic Open Graph image detection to work.
 
+##### Image caching on Netlify
+
+To save build minutes, I’ve:
+- configured Netlify to persist the `.cache` folder between builds, using [netlify-plugin-cache](https://github.com/jakejarvis/netlify-plugin-cache);
+- configured Eleventy Image to save processed images into `.cache` and skip any images it has already made; and
+- configured the build to copy images from the cache into `_site/img`.
+
+The cache also keeps images that I have since deleted or replaced, so the site carries on publishing them. When you need to make sure outdated images are gone, visit Netlify’s _Deploys_ page and choose “Trigger deploy”, then “Clear cache and deploy site”. That build takes longer, because it processes every image again.
+
 #### Sharing music and media
 
 Embedding youtube and bandcamp (etc) players comes at a fairly heavy performance cost. So when [sharing music in a post](https://github.com/fuzzylogicxx/fuzzylogic/blob/main/content/posts/2025-07-05-16-56.md) I use Paul Irish’s fantastic [lite-youtube-embed](https://github.com/paulirish/lite-youtube-embed) web component, which is a game-changer.
