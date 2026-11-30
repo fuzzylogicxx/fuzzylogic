@@ -11,10 +11,10 @@ templateClass: post-main
 
 <heading-anchors>
   <div class="primary-content__body">
-    <div class="l-center l-center--wrapper-narrow">
+    <div class="l-center l-center--wrapper l-rail-container">
       <div class="l-stack l-stack--large">
         <article
-          class="prose post h-entry"
+          class="prose post h-entry l-rail"
           itemscope itemtype="http://schema.org/BlogPosting"
           data-pagefind-body
         >
@@ -25,13 +25,13 @@ templateClass: post-main
               {% set article_title = "Note: " + (page.date | readableDate) + "," + (page.date | readableTime) %}
             {%- endif -%}
             {%- if (article_title) -%}<h1 class="post__heading p-name" itemprop="headline">{{ article_title }}</h1>{%- endif -%}
-
-            {% set metaType = postType %}
-            {% set metaDate = page.date %}
-            {% set metaCategory = topLevelCategory %}
-            {% set metaHasMicrodata = true %}
-            {% include "postmeta.njk" %}
           </header>
+
+          {% set metaType = postType %}
+          {% set metaDate = page.date %}
+          {% set metaCategory = topLevelCategory %}
+          {% set metaHasMicrodata = true %}
+          {% include "postmeta.njk" %}
 
           {% if linkTarget %}
           <div class="post-source">

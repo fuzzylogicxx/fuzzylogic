@@ -1,18 +1,16 @@
 <div class="h-feed">
   {% for post in postslist %}
-  <article class="prose h-entry">
+  <article class="prose h-entry l-rail">
 
-    <header class="prose post__header">
-      {% if (post.data.tags[1] !== 'note' or post.data.noteWithTitle) -%}
+    {% if (post.data.tags[1] !== 'note' or post.data.noteWithTitle) -%}
+      <header class="prose post__header">
         <h3 class="feed-entry-title"><a rel="bookmark" class="p-name u-url" href="{{ post.url | url }}">{{ post.data.title }}</a></h3>
-      {% else -%}
-        {# <p><a href="{{ post.url | url }}">{{ post.date | readableTime }}</a> <span>·</span> {{ post.data.location }}</span></p> #}
-      {% endif -%}
-      {% set metaType = post.data.postType %}
-      {% set metaDate = post.date %}
-      {% set metaCategory = post.data.topLevelCategory %}
-      {% include "postmeta.njk" %}
-    </header>
+      </header>
+    {% endif -%}
+    {% set metaType = post.data.postType %}
+    {% set metaDate = post.date %}
+    {% set metaCategory = post.data.topLevelCategory %}
+    {% include "postmeta.njk" %}
     <div class="prose e-content">
       {% set post_content = post.content %}
       {% if (post.page.excerpt) -%}
