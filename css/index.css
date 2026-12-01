@@ -959,7 +959,6 @@
       .post__type {
         display: block;
         padding-inline: 0.6em;
-        border-radius: 99px;
         background-color: var(--color-grey);
         color: var(--color-dark);
         font-size: var(--step--2);
@@ -976,6 +975,12 @@
         &:hover {
           color: var(--color-link-hover);
         }
+      }
+
+      /* Tighter lines, so the gaps between the type, date and category look even */
+      .post__date,
+      .post__category {
+        line-height: 1.2;
       }
 
       /* Line pagination up with the content column */
