@@ -236,6 +236,10 @@
       font-size: 1em; /* 2 */
     }
 
+    pre {
+      overflow-x: auto;
+    }
+
     /* Code in text */
 
     /* This covers instances of <code> in any heading */
