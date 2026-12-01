@@ -12,9 +12,10 @@ layout: layouts/base.njk
 </div>
 
 <div class="primary-content__body">
-  <div class="l-center l-center--wrapper-narrow">
-    <div class="l-stack">
-      <h2>Latest posts</h2>
+  <div class="l-center l-center--wrapper l-rail-container">
+    <div class="l-stack" style="--stack-gap: var(--space-2xs);">
+      <h2 class="section-heading">Latest posts</h2>
       {{ content | safe }}
+    </div>
   </div>
 </div>

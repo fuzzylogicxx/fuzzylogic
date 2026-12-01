@@ -236,6 +236,10 @@
       font-size: 1em; /* 2 */
     }
 
+    pre {
+      overflow-x: auto;
+    }
+
     /* Code in text */
 
     /* This covers instances of <code> in any heading */
@@ -641,11 +645,48 @@
     }
 
     .l-center--wrapper {
-      --center-max-inline-size: 60em;
+      /* Set in rem rather than em, so that elements with different font sizes
+      (such as the header and footer) get the same width */
+      --center-max-inline-size: 75rem;
     }
 
     .l-center--wrapper-narrow {
       --center-max-inline-size: 42em;
+    }
+
+    /* The element whose width decides when .l-rail becomes two columns */
+    .l-rail-container {
+      container-type: inline-size;
+    }
+
+    /* Rail
+    Used on posts, whose source order is header (title), metadata, content.
+    Narrow containers keep that order in normal flow. From 52rem (rail, gap and
+    a 40rem content column) the metadata moves into a column on the left */
+    @container (min-width: 52rem) {
+      .l-rail {
+        display: grid;
+        grid-template-columns: 9.5rem minmax(0, var(--measure));
+        /* The flexible last row takes any extra height when the metadata is
+        taller than the post, so the rows above stay together */
+        grid-template-rows: repeat(4, auto) 1fr;
+        column-gap: 2.5rem;
+
+        & > * {
+          grid-column: 2;
+        }
+
+        & > .post__meta {
+          grid-column: 1;
+          grid-row: 1 / span 5;
+          align-self: start;
+        }
+
+        /* Posts without a title: start the content level with the metadata */
+        & > .post__meta:first-child + * {
+          margin-block-start: 0;
+        }
+      }
     }
 
     /* Cluster */
@@ -789,6 +830,10 @@
       min-height: 3.2em;
     }
 
+    .search {
+      max-inline-size: var(--measure);
+    }
+
     .searchform-basic {
       /* fade in the basic fallback form rather than showing it immediatately.
       This allows time for the enhanced pagefind form to load in and
@@ -809,10 +854,19 @@
 
   @layer components {
     /* Lists of articles */
+    .h-feed > * {
+      padding-top: var(--space-l);
+      border-top: var(--border-thin) solid var(--color-grey-mid);
+    }
+
     .h-feed > * + * {
       margin-top: var(--space-xl);
-      padding-top: var(--space-xl);
-      border-top: var(--border-thin) solid var(--color-grey-dark);
+    }
+
+    /* Close the list with a divider only when pagination links follow it */
+    .h-feed:has(+ .traverse a) {
+      padding-bottom: var(--space-l);
+      border-bottom: var(--border-thin) solid var(--color-grey-mid);
     }
 
     /* Sensible image max-widths for different image shapes and contexts. 
@@ -840,6 +894,15 @@
       max-width: min(22rem, 100%);
     }
 
+    .section-heading {
+      color: var(--color-grey-text);
+      font-family: "Source Sans Pro", "Source Sans Pro-fallback", system-ui, sans-serif;
+      font-size: var(--step--1);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      --opentype-case: on;
+    }
+
     /* Individual article header
     (heading + meta info) */
     /* .post__header {
@@ -864,7 +927,7 @@
       }
     }
 
-    /* Hidden until the side-rail layout, which will show it */
+    /* Hidden until the side-rail layout, which shows it */
     .post__type {
       display: none;
     }
@@ -884,6 +947,47 @@
     .post__category::before {
       content: "#";
       content: "#" / "";
+    }
+
+    /* Side-rail view: the same width at which .l-rail becomes two columns */
+    @container (min-width: 52rem) {
+      .l-rail > .post__meta {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .post__type {
+        display: block;
+        padding-inline: 0.6em;
+        background-color: var(--color-grey);
+        color: var(--color-dark);
+        font-size: var(--step--2);
+      }
+
+      .post__type::after,
+      .post__date:not(:last-child)::after {
+        content: none;
+      }
+
+      .post__meta .post__category {
+        color: var(--color-link);
+
+        &:hover {
+          color: var(--color-link-hover);
+        }
+      }
+
+      /* Tighter lines, so the gaps between the type, date and category look even */
+      .post__date,
+      .post__category {
+        line-height: 1.2;
+      }
+
+      /* Line pagination up with the content column */
+      .traverse {
+        margin-inline-start: 12rem;
+        max-inline-size: var(--measure);
+      }
     }
 
     .post__footer {
@@ -982,7 +1086,7 @@
     }
 
     .primary-content__body {
-      padding: 0 var(--space-s) var(--space-3xl) var(--space-s);
+      padding: var(--space-s) var(--space-s) var(--space-3xl) var(--space-s);
 
       .primary-content__intro + & {
         padding-top: var(--space-l);
@@ -1122,7 +1226,7 @@
 
     .u-uppercase {
       text-transform: uppercase;
-      --opentype-case: "case" on;
+      --opentype-case: on;
     }
 
     .u-smallcaps {
