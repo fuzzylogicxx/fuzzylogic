@@ -39,6 +39,8 @@ Or build and run on a local development server:
 npm run start
 ```
 
+Netlify builds this site with `NODE_ENV` set to `production`, so it doesn’t install `devDependencies`. Put anything that the build or its tests need in `dependencies`, even if visitors never use it.
+
 ## Tests
 
 Currently, I use automated tests to check that certain key generated files are present and correct.
