@@ -4,6 +4,7 @@ import pluginSyntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight";
 import pluginNavigation from "@11ty/eleventy-navigation";
 import Image, { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 import path from "node:path";
+import { cp } from "node:fs/promises";
 
 // Filters and functions that deserve their own dedicated space
 import pluginFilters from "./_config/filters.js";
@@ -30,6 +31,17 @@ import cssNano from "cssnano";
 import { minify } from "terser";
 
 // end LH custom imports
+
+// Settings relating to caching of processed images.
+//
+// We write processed images to a cache dir first rather than straight into the output folder,
+// so that they survive between builds. Netlify will persist `.cache` thanks to
+// netlify-plugin-cache (see netlify.toml), and Eleventy Image skips files that already exist.
+// Ref: https://www.zachleat.com/web/faster-builds-with-eleventy-img/
+const IMAGE_CACHE_DIR = ".cache/@11ty/img/";
+const IMAGE_URL_PATH = "/img/";
+
+const OPEN_GRAPH_IMAGE_SIZE = { width: 1200, height: 630 };
 
 /** @param {import("@11ty/eleventy").UserConfig} eleventyConfig */
 export default async function(eleventyConfig) {
@@ -65,6 +77,17 @@ export default async function(eleventyConfig) {
 			"./public/": "/"
 		})
 		.addPassthroughCopy("./content/feed/pretty-atom-feed.xsl");
+
+	// Processed images are saved in the cache folder, which isn’t published. So after a build,
+	// copy those into the site folder.
+	// We skip this when running the local dev server (`npm start`), because that creates
+	// each page image only when the browser asks for it.
+	eleventyConfig.on("eleventy.after", async ({ directories, runMode }) => {
+		if (runMode !== "build") return;
+		await cp(IMAGE_CACHE_DIR, path.join(directories.output, IMAGE_URL_PATH), {
+			recursive: true,
+		});
+	});
 
 	// Run Eleventy when these files change:
 	// https://www.11ty.dev/docs/watch-serve/#add-your-own-watch-targets
@@ -169,6 +192,9 @@ export default async function(eleventyConfig) {
 
 	// Image optimization: https://www.11ty.dev/docs/plugins/image/#eleventy-transform
 	eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
+		outputDir: IMAGE_CACHE_DIR,
+		urlPath: IMAGE_URL_PATH,
+
 		// Output formats for each image.
     formats: ["avif", "webp", "jpeg"],
 		widths: [800, "auto"],
@@ -201,15 +227,20 @@ export default async function(eleventyConfig) {
   eleventyConfig.addShortcode("openGraphImageUrl", async function(src) {
     const isRemote = /^https?:\/\//.test(src);
     const metadata = await Image(isRemote ? src : path.join("content", src), {
-      widths: [1200],
+      widths: [OPEN_GRAPH_IMAGE_SIZE.width],
       formats: ["jpeg"],
-      outputDir: "_site/img/",
-      urlPath: "/img/",
+      outputDir: IMAGE_CACHE_DIR,
+      urlPath: IMAGE_URL_PATH,
       // Crop (from the centre) rather than squash. Eleventy Image detects
       // that the transform resized the image and uses the new dimensions.
       transform: (sharp) => {
-        sharp.resize({ width: 1200, height: 630, fit: "cover" });
+        sharp.resize({ ...OPEN_GRAPH_IMAGE_SIZE, fit: "cover" });
       },
+      // Eleventy Image doesn’t make a new file if one with the same name is already cached.
+      // But changes inside `transform` (see above) don’t change the name. Including the size
+      // in this key means that if we ever tweak our sizes it will result in a new filename,
+      // rather than the stale image getting reused.
+      manualCacheKey: `og-${OPEN_GRAPH_IMAGE_SIZE.width}x${OPEN_GRAPH_IMAGE_SIZE.height}`,
     });
     return metadata.jpeg[0].url;
   });
