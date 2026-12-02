@@ -98,7 +98,7 @@
       box-sizing: inherit;
     }
 
-    body, h1, h2, h3, h4, p, figure, blockquote, dl, dd {
+    body, h1, h2, h3, h4, p, figure, blockquote, dl, dd, pre {
       margin: 0;
     }
 
@@ -669,7 +669,7 @@
         --rail-gap: 2.5rem;
 
         display: grid;
-        grid-template-columns: var(--rail-width) minmax(0, var(--measure));
+        grid-template-columns: var(--rail-width) minmax(0, var(--measure)) 1fr;
         /* The flexible last row takes any extra height when the metadata is
         taller than the post, so the rows above stay together */
         grid-template-rows: repeat(4, auto) 1fr;
@@ -920,6 +920,42 @@
     .img-portrait,
     figure:has(.img-portrait) {
       max-width: min(22rem, 100%);
+    }
+
+    /* On post pages, a portrait image in the content moves into the space to the right of
+    the text, when the container is wide enough for the text plus at least 18rem.
+    The content becomes a two-column grid spanning the text column and the spare track
+    beside it. The text keeps column 1, and the portrait goes in column 2 from the first row.
+    It spans many (mostly empty) rows so that its height is spread across them rather than
+    stretching the paragraphs. The figure keeps its place in the source, so the reading order is unchanged */
+    @container (min-width: 73rem) {
+      .post .e-content:has(> figure .img-portrait) {
+        grid-column: 2 / -1;
+        display: grid;
+        grid-template-columns: minmax(0, var(--measure)) minmax(0, 1fr);
+        column-gap: var(--rail-gap);
+
+        /* Only has to be more rows than the portrait needs. The exact number has no meaning. */
+        --portrait-row-span: 100;
+
+        & > * {
+          grid-column: 1;
+        }
+
+        & > figure:has(.img-portrait) {
+          grid-column: 2;
+          grid-row: 1 / span var(--portrait-row-span);
+          align-self: start;
+          margin-block-start: 0;
+          max-inline-size: none;
+        }
+
+        /* When the image opens the content, the next block would otherwise
+        start lower than the image because of its top margin */
+        & > figure:first-child + * {
+          margin-block-start: 0;
+        }
+      }
     }
 
     .section-heading {
