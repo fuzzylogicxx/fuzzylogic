@@ -6,17 +6,6 @@ templateClass: post-main
 {%- css %}
   @layer thirdparty {
     {% include "node_modules/prismjs/themes/prism-okaidia.css" %}
-
-    /* The theme gives code blocks a top and bottom margin. In normal flow these collapse into
-    the neighbouring margins, but in a grid they add to them, so remove the ones that
-    would otherwise sit inside or beside another block */
-    pre[class*="language-"] {
-      margin-block-end: 0;
-    }
-
-    figure > pre[class*="language-"] {
-      margin-block-start: 0;
-    }
   }
 {% endcss %}
 
