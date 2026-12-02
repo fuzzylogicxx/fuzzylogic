@@ -873,7 +873,7 @@
     }
 
     /* Sensible image max-widths for different image shapes and contexts. 
-    Cropping to 3:2 aspect ratio, and the addition of img-* “shape classes” is done 
+    Cropping to a fixed aspect ratio (CROP_RATIO), and the addition of img-* “shape classes” is done 
     automatically at build time by _lib/image-shapes.mjs. 
     Figures are capped along with their images, so captions line up.
     Landscape images (including all cropped ones) stop at the text width; squares and

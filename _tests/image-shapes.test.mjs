@@ -8,6 +8,7 @@ import markdownItAttrs from 'markdown-it-attrs';
 import sharp from 'sharp';
 import pluginFilters from '../_config/filters.js';
 import {
+  CROP_RATIO,
   cropImage,
   cropSize,
   imageShapes,
@@ -61,9 +62,9 @@ test('cropped images point at the cropped copy', () => {
 });
 
 test('crops are exactly 3:2 and never larger than the source', () => {
-  assert.deepEqual(cropSize(1600, 1200), {width: 1599, height: 1066});
-  assert.deepEqual(cropSize(1700, 956), {width: 1434, height: 956});
-  assert.deepEqual(cropSize(1512, 1512), {width: 1512, height: 1008});
+  assert.deepEqual(cropSize(1600, 1200, [3, 2]), {width: 1599, height: 1066});
+  assert.deepEqual(cropSize(1700, 956, [3, 2]), {width: 1434, height: 956});
+  assert.deepEqual(cropSize(1512, 1512, [3, 2]), {width: 1512, height: 1008});
 });
 
 test('crop files: size, rotation, and a new file when the ratio changes', async (t) => {
@@ -81,7 +82,7 @@ test('crop files: size, rotation, and a new file when the ratio changes', async 
     return {width, height};
   };
 
-  const threeByTwo = await cropImage(source, {width: 600, height: 800}, out);
+  const threeByTwo = await cropImage(source, {width: 600, height: 800}, out, [3, 2]);
   assert.deepEqual(await sizeOf(threeByTwo), {width: 600, height: 400});
 
   const fourByThree = await cropImage(source, {width: 600, height: 800}, out, [4, 3]);
@@ -132,6 +133,7 @@ test('built post pages and lists carry the shape classes', async () => {
   for (const img of cropped) {
     const width = Number(img.match(/ width="(\d+)"/)[1]);
     const height = Number(img.match(/ height="(\d+)"/)[1]);
-    assert.equal(width / height, 3 / 2, img);
+    // cross-multiplied, to avoid floating point errors
+    assert.equal(width * CROP_RATIO[1], height * CROP_RATIO[0], img);
   }
 });

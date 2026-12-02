@@ -1,4 +1,4 @@
-// Tools to iterate the local original images, identify each image’s shape, and crop relevant images to our target aspect ratio.
+// Tools to iterate the local original images, identify each image’s shape, and crop relevant images to our target aspect ratio (CROP_RATIO).
 // It’s not a replacement for our 11ty image HTML Transform. Rather, it preps images so that the 11ty image transform gets the ideal source to work on.
 //
 // Every image file in content/img gets its shape identified. A cropped copy is made of
@@ -21,7 +21,7 @@ import path from 'node:path';
 import Image from '@11ty/eleventy-img';
 
 // Width ÷ height of cropped images
-export const CROP_RATIO = [3, 2];
+export const CROP_RATIO = [5, 3];
 
 // How far from 1:1 an image can be and still count as square
 const SQUARE_TOLERANCE = 0.05;
