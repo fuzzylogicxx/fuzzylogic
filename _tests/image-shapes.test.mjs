@@ -61,7 +61,7 @@ test('cropped images point at the cropped copy', () => {
   assert.equal(classOf('![a](/img/tall.jpg){.img-cropped}'), 'img-portrait');
 });
 
-test('crops are exactly 3:2 and never larger than the source', () => {
+test('cropSize gives exactly the ratio it is given and never exceeds the source', () => {
   assert.deepEqual(cropSize(1600, 1200, [3, 2]), {width: 1599, height: 1066});
   assert.deepEqual(cropSize(1700, 956, [3, 2]), {width: 1434, height: 956});
   assert.deepEqual(cropSize(1512, 1512, [3, 2]), {width: 1512, height: 1008});
