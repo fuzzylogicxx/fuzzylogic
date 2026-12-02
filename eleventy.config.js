@@ -197,7 +197,7 @@ export default async function(eleventyConfig) {
 
 		// Output formats for each image.
     formats: ["avif", "webp", "jpeg"],
-		widths: [800, "auto"],
+		widths: [800, 1200, "auto"],
 		// failOnError: false,
 		htmlOptions: {
 			imgAttributes: {
@@ -207,10 +207,11 @@ export default async function(eleventyConfig) {
 				decoding: "async",
 
         // My guidance to the browser is:
-        // On viewports that are up to 860px wide, my layout and CSS will employ (roughly) full-width images.
-        // On wider viewports, my layout and CSS will be setting images to a max-width of 840px.
-        // So armed with that knowledge, select the most appropriate image file.
-        sizes: "(max-width: 860px) 100vw, 840px",
+        // Up to 52rem, the layout has no side rail and images fill the width.
+        // Beyond that, wide landscape images can extend past the text into the space right of the rail,
+        // up to 50rem, but never beyond the viewport minus the rail and its gap (12rem).
+        // Squares and portraits are narrower, so this over-estimates for them.
+        sizes: "(max-width: 52rem) 100vw, min(50rem, 100vw - 12rem)",
 			}
 		},
 
