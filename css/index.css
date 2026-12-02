@@ -665,12 +665,15 @@
     a 40rem content column) the metadata moves into a column on the left */
     @container (min-width: 52rem) {
       .l-rail {
+        --rail-width: 9.5rem;
+        --rail-gap: 2.5rem;
+
         display: grid;
-        grid-template-columns: 9.5rem minmax(0, var(--measure));
+        grid-template-columns: var(--rail-width) minmax(0, var(--measure));
         /* The flexible last row takes any extra height when the metadata is
         taller than the post, so the rows above stay together */
         grid-template-rows: repeat(4, auto) 1fr;
-        column-gap: 2.5rem;
+        column-gap: var(--rail-gap);
 
         & > * {
           grid-column: 2;
@@ -870,7 +873,7 @@
     }
 
     /* Sensible image max-widths for different image shapes and contexts. 
-    Cropping to 3:2 aspect ratio, and the addition of img-* “shape classes” is done 
+    Cropping to a fixed aspect ratio (CROP_RATIO), and the addition of img-* “shape classes” is done 
     automatically at build time by _lib/image-shapes.mjs. 
     Figures are capped along with their images, so captions line up.
     Landscape images (including all cropped ones) stop at the text width; squares and
@@ -882,6 +885,31 @@
     .img-landscape,
     figure:has(.img-landscape) {
       max-width: min(var(--measure), 100%);
+    }
+
+    /* With the side rail, landscape images may extend past the text into the space
+    on the right, up to --img-wide, but never beyond the container's right edge.
+    Images keep their natural size if smaller, but figures take the full width so captions line up */
+    @container (min-width: 52rem) {
+      .l-rail {
+        --img-wide: 50rem;
+
+        & .img-landscape,
+        & figure:has(.img-landscape) {
+          max-width: min(var(--img-wide), 100cqi - var(--rail-width) - var(--rail-gap));
+        }
+
+        /* Lists have smaller headings, so their images stay closer to the text width.
+        Trial: option 1 is the text width, option 2 is 44rem */
+        .h-feed & {
+          /* --img-wide: var(--measure); */
+          --img-wide: 44rem;
+        }
+
+        & figure:has(.img-landscape) {
+          width: min(var(--img-wide), 100cqi - var(--rail-width) - var(--rail-gap));
+        }
+      }
     }
 
     .img-square,

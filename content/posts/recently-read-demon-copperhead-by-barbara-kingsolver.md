@@ -9,7 +9,7 @@ tags:
   - dopesick
   - oxycontin
 ---
-![A paperback copy of Barbara Kingsolver’s book “Demon Copperhead” sitting atop a wooden table](/img/uploads/img_4531.jpeg "Barbara Kingsolver’s “Demon Copperhead”")
+![A paperback copy of Barbara Kingsolver’s book “Demon Copperhead” sitting atop a wooden table](/img/uploads/img_4531.jpeg "Barbara Kingsolver’s “Demon Copperhead”"){.img-uncropped}
 
 This retelling of Dickens’ *David Copperfield* set in Appalachia was a long but brilliant read.
 
