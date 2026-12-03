@@ -8,4 +8,3 @@ linkTarget: "https://moderncss.dev/3-popular-website-heroes-created-with-css-gri
 Some serious CSS Grid positioning, image manipulation and alpha transparency ninjitsu on display here from Stephanie Eckles!
 
 > This episode explores creating website heroes - aka “headers” - with one of my favorite ways to use CSS grid layout: by turning it into a canvas.
----

@@ -6,4 +6,3 @@ tags: [link, web, development, beginner, html, css, javascript]
 linkTarget: "https://gomakethings.com/how-to-get-started-with-web-development/"
 ---
 Here’s [Chris Ferdinandi](https://gomakethings.com/) with a list of resources to help those who are new to web development get started. I’m keeping this one handy so I can share it with any friends who’re thinking of getting into this game.
----

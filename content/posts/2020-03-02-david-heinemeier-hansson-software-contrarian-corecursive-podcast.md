@@ -6,4 +6,3 @@ tags: [link, rails, ruby, dhh, work, spa]
 linkTarget: "https://corecursive.com/david-heinemeier-hansson-software-contrarian-transcript/"
 ---
 Since November 2019 my day job has involved working on a “Majestic Monolith” coded in Ruby on Rails. I loved this conversation with Rails’ creator <abbr title="David Heinemeier Hansson">DHH</abbr> in which he speaks with great passion and makes interesting points about finding a programming language that speaks to you; why single page apps and microservices are not for him; and how our working days have too many interruptions.
----

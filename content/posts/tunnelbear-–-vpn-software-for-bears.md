@@ -19,7 +19,7 @@ draft: false
 ---
 I was introduced to this smile-inducing website by Val Head’s An Event Apart Talk “Building more expressive projects”.
 
---- 
+<!-- excerpt -->
 
 TunnelBear describes itself as “A more secure way to browse the web” and it does this by encrypting your internet connection to keep your online activity private on any network.
 

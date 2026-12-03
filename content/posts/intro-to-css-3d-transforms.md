@@ -16,4 +16,3 @@ linkTarget: https://3dtransforms.desandro.com/
 
 ---
 Excellent tutorials by David DeSandro. I’ve already used the [card flip](https://3dtransforms.desandro.com/card-flip) and it worked really well.
----

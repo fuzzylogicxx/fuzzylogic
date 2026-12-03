@@ -22,4 +22,3 @@ draft: false
 
 ---
 Sliders (or carousels) are a fairly common practical requirement in web projects. Here, Chris Coyier shows us how far we can get in 2019 with HTML and CSS alone.
----

@@ -26,4 +26,3 @@ draft: false
 
 ---
 Here’s a nice CSS-only hover technique from Trys Mudford incorporating scale transforms, opacity transitions and mouse pointer events.
----

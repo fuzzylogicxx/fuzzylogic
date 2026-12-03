@@ -16,8 +16,6 @@ mainImage:
   isAnchor: true
 openGraphImage: "https://res.cloudinary.com/fuzzylogic/image/upload/q_95,f_auto,w_1280/v1581756788/jan_2020_record_shopping_v6_x7rfb5.jpg"
 ---
-
----
 <figure>
   {% respimg "" + mainImage.url + "", "" + mainImage.alt + "", "(min-width: 1600px) 646px, (min-width: 700px) 612px, 91.58vw", 320, mainImage.aspectRatioHeight %}
 </figure>

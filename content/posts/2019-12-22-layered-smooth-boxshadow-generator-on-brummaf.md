@@ -6,4 +6,3 @@ tags: [link, css, box-shadow, tools]
 linkTarget: "https://brumm.af/shadows"
 ---
 > Inspired by Tobias Bjerrome’s blog post [Smoother & sharper shadows with layered box-shadows](https://tobiasahlin.com/blog/layered-smooth-box-shadows)
----

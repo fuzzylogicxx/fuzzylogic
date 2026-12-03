@@ -19,5 +19,4 @@ mainImage.isAnchor: false
 draft: false
 
 ---
-This lasagne was meat-free, fun to cook, easy on the eye and tasted great. 
----
+This lasagne was meat-free, fun to cook, easy on the eye and tasted great.
