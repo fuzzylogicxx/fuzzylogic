@@ -57,6 +57,50 @@ for (const [name, load] of Object.entries(pages)) {
   });
 }
 
+// An entry's name and permalink are each declared once. A second p-name would be
+// the "Continue reading" text, and a second u-url a duplicate permalink.
+for (const [name, file] of [
+  ['home page', ['index.html']],
+  ['post list', ['posts', 'index.html']],
+]) {
+  test(`${name}: each entry has at most one p-name and one u-url`, () => {
+    const articles = readPage(...file).match(
+      /<article class="post post--summary[\s\S]*?<\/article>/g,
+    );
+    assert.ok(articles?.length, 'Expected list entries on the page');
+    for (const article of articles) {
+      const entry = article.match(/<a [^>]*href="([^"]*)"/)?.[1] ?? 'unknown entry';
+      assert.ok(
+        (article.match(/\bp-name\b/g) ?? []).length <= 1,
+        `${entry} has more than one p-name`,
+      );
+      assert.ok(
+        (article.match(/\bu-url\b/g) ?? []).length <= 1,
+        `${entry} has more than one u-url`,
+      );
+    }
+  });
+}
+
+// An untitled note gets an h1 like "Note: 3 Dec 2026, 10:12" for readers. That text
+// is not the post's name, so it must not be marked as one.
+test('post pages mark only real titles as p-name and headline', () => {
+  const postsDir = path.join(siteDir, 'posts');
+  for (const entry of fs.readdirSync(postsDir, {withFileTypes: true})) {
+    const file = path.join(postsDir, entry.name, 'index.html');
+    if (!entry.isDirectory() || !fs.existsSync(file)) continue;
+    const h1 = fs
+      .readFileSync(file, 'utf8')
+      .match(/<h1 class="post__title[^"]*"[^>]*>Note: /)?.[0];
+    if (h1) {
+      assert.ok(
+        !/p-name|itemprop="headline"/.test(h1),
+        `${entry.name} marks an invented note name`,
+      );
+    }
+  }
+});
+
 test('CSS selectors use BEM classes, not microformat classes', () => {
   const css = fs.readFileSync(cssFile, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
   const microformatClass =

@@ -13,7 +13,7 @@
   {%- else -%}
     <span class="u-visually-hidden">Posted on</span>
   {%- endif %}
-  <time class="post__date dt-published"{% if metaHasMicrodata %} itemprop="datePublished"{% endif %} datetime="{{ metaDate | htmlDateString }}">{{ metaDate | readableDate("d LLL yyyy") }}</time>
+  <time class="post__date dt-published"{% if metaHasMicrodata %} itemprop="datePublished"{% endif %} datetime="{{ metaDate | htmlDateTimeString }}">{{ metaDate | readableDate("d LLL yyyy") }}</time>
   {% if metaCategory -%}
     <span class="u-visually-hidden">in</span>
     <a rel="tag" href="/tags/{{ metaCategory | url }}" class="post__category">{{ metaCategory }}</a>

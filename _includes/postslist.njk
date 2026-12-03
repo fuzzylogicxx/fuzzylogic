@@ -2,7 +2,8 @@
   {% for post in postslist %}
   <article class="post post--summary post-list__item prose l-rail h-entry">
 
-    {% if (post.data.tags[1] !== 'note' or post.data.noteWithTitle) -%}
+    {% set showsTitle = (post.data.tags[1] !== 'note' or post.data.noteWithTitle) %}
+    {% if showsTitle -%}
       <header class="post__header prose">
         <h3 class="post__title"><a rel="bookmark" class="p-name u-url" href="{{ post.url | url }}">{{ post.data.title }}</a></h3>
       </header>
@@ -25,7 +26,8 @@
     </div>
     {% if (post.page.excerpt) -%}
     <footer>
-      <a rel="bookmark" class="p-name u-url" href="{{ post.url | url }}">
+      {#- The title link is the entry's permalink when it is shown; otherwise this link is -#}
+      <a href="{{ post.url | url }}"{% if not showsTitle %} rel="bookmark" class="u-url"{% endif %}>
         Continue reading <span class="u-visually-hidden">“{{ post.data.title }}”</span>
       </a>
     </footer>
