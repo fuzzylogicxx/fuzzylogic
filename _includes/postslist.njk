@@ -1,6 +1,6 @@
-<div class="h-feed">
+<div class="post-list h-feed">
   {% for post in postslist %}
-  <article class="post post--summary prose l-rail h-entry">
+  <article class="post post--summary post-list__item prose l-rail h-entry">
 
     {% if (post.data.tags[1] !== 'note' or post.data.noteWithTitle) -%}
       <header class="post__header prose">

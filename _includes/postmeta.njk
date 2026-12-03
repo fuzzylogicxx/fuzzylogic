@@ -6,7 +6,7 @@
       metaHasMicrodata: true where the post has a schema.org itemscope
     Older posts whose first tag is not a known type get no type label. -#}
 {%- set typeLabels = { link: "Link", note: "Note", entry: "Article" } -%}
-<div class="post__meta">
+<div class="post__meta l-rail__side">
   {% if typeLabels[metaType] -%}
     <span class="post__type">{{ typeLabels[metaType] }}</span>
     <span class="u-visually-hidden">posted on</span>
