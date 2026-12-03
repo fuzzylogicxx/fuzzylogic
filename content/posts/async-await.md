@@ -8,6 +8,8 @@ My notes and reminders for handling promises with `async` and `await` In Real Li
 
 As I see it, the idea is to switch to using `await` when working with promise-returning, asynchronous operations (such as `fetch`) because it lends itself to more flexible and readable code.
 
+<!-- excerpt -->
+
 ## `async` functions
 
 The `async` keyword, when used before a function declaration like so `async function f()`):

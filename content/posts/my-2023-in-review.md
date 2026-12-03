@@ -9,6 +9,8 @@ tags:
 ---
 How was 2023 for you? For me, it was like this.
 
+<!-- excerpt -->
+
 ## Music gigs
 
 In welcome contrast to the Covid years I went to a variety of in-person events, including seven gigs: 

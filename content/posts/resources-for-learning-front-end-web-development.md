@@ -28,6 +28,8 @@ A designer colleague recently asked me what course or resources I would recommen
 
 For future reference, here are my tips.
 
+<!-- excerpt -->
+
 ## Everything in one place
 
 Google’s web.dev training resource have also been adding some excellent guides, such as:

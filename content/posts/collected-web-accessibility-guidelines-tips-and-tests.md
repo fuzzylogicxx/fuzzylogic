@@ -24,6 +24,8 @@ Caveats and notes:
 2. I’m standing on the shoulders of real experts and I list my [references](#references) at the foot of the article; and
 3. if I’ve got anything wrong, please [let me know!](https://twitter.com/fuzzylogicx)
 
+<!-- excerpt -->
+
 ## Table of contents
 
 * [If you only had 5 minutes](#if-you-only-had-5-minutes)

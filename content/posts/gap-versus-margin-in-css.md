@@ -26,6 +26,8 @@ draft: true
 
 (v. useful reference https://every-layout.dev/blog/second-edition/)
 
+<!-- excerpt -->
+
 ## Why `gap` is so attractive
 
 Spacing implemented via `gap` is defined at the _container_ level. This means we define spacing once for the entire layout and it is automatically applied consistently within.

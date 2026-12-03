@@ -25,6 +25,8 @@ Stephanie’s component is feature-packed and opinionated to the extent that it 
 
 While Michelle’s utility kept the markup really simple with the container doubling-up as the first visual “layer in the cake”, I think for flexibility and robustness I prefer Stephanie’s approach where the container only serves to set the aspect ratio, with the _layers_ represented by two or more child elements.
 
+<!-- excerpt -->
+
 ## Layering text upon images
 
 In [Smol background picture](https://smolcss.dev/#smol-background-picture), Stephanie goes further, leaning on her layering utility to cleverly layer text upon images. This is a modern alternative to the type of effect we previously achieved with background images. It uses a content image marked up using `<picture>` to progressively enhance the format (heavier-weight `jpg` for old browsers, lightweight `webp` for new browsers) and is styled with `object-fit: cover` in order to perfectly span its container.

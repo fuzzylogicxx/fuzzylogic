@@ -23,6 +23,8 @@ It advocates _readable markup_ – being able to read a fragment of HTML which i
 
 And interestingly, Stimulus proposes storing state in the HTML/DOM.
 
+<!-- excerpt -->
+
 ## How it works
 
 Stimulus’ technical purpose is to automatically connect DOM elements to JavaScript objects which are implemented via ES6 classes. The connection is made by `data–` attributes (rather than `id` or `class` attributes). 

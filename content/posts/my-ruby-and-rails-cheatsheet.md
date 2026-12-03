@@ -16,6 +16,8 @@ I’m no Ruby engineer however even as a front-end developer I’m sometimes cal
 
 This is not intended to be an authoritative guide but merely my notes from various lessons. It’s also a work-in-progress and a living, changing document.
 
+<!-- excerpt -->
+
 ## Table of contents
 
 - [The Rails Console](#the-rails-console)

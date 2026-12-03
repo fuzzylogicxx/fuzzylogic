@@ -30,6 +30,8 @@ As it turns out, records _really are_ good for the soul and the forecast now loo
 
 So without further ado, let’s dig into last month’s haul.
 
+<!-- excerpt -->
+
 ## Shida Shahabi – Shifts (LP)
 
 Amidst the rocky parts, February also provided a couple of nice moments. On a visit to Edinburgh’s [Timberyard](https://www.timberyard.co/) (Clair’s birthday present – thanks pals!) we were treated not only to amazing food but also this memorable musical accompaniment; the perfect antidote to the arctic conditions outside. Swedish-Iranian pianist Shida’s melodies are hauntingly beautiful in their own right but interestingly she also overlays sounds from the inner mechanics of the piano. Modern classical isn’t normally my bag, but I love this (and the cover art, too).

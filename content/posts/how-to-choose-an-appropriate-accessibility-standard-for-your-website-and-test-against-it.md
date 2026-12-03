@@ -8,6 +8,8 @@ When advocating accessible web practices for a commercial website, the question 
 
 The appropriate answer to that question should really be that it doesn’t matter. Regardless of the law there is a moral imperative to do the right thing unless you are OK with excluding people, making their web experiences unnecessarily painful, and generally flouting the web’s founding principles.
 
+<!-- excerpt -->
+
 However as Web Usability’s article [What is the law on accessibility?](https://info.webusability.co.uk/blog/what-is-the-law-on-accessibility) helpfully advises, in the UK the legal situation is as follows:
 
 “The accessibility of a UK web site is covered by the Equality Act 2010” (which states that) “Site owners are required to make ‘reasonable adjustments’ to make their sites accessible to people with disabilities”. While “there is no legal precedent about what would constitute a ‘reasonable adjustment’”, “given that the Government has adopted the WCAG 2.1 level AA as a suitable standard for public sector sites and it is more broadly recognised as a ‘good’ approach, any site which met these guidelines would have a very strong defence against any legal action.”

@@ -6,6 +6,8 @@ tags: [entry, design, sketch, cheat-sheet]
 ---
 Here’s a list of useful (Mac-based) Sketch tips for my reference and yours.
 
+<!-- excerpt -->
+
 ## Commands Quick Reference
 
 | Task            |      Command      |  Notes              |

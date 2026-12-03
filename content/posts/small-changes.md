@@ -13,6 +13,8 @@ Growing up, I recall my Dad often used the old Scots phrase _mony a mickle maks 
 
 It’s true, and here’s a good example. Over the last six months I’ve made lots of small changes to my life and I’m feeling an overall benefit.
 
+<!-- excerpt -->
+
 ## Where I started
 
 It’s useful for me to reflect on what was happening in my life last year. Although there was no particular emergency there were a number of lower-level flags.

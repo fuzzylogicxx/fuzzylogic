@@ -28,6 +28,8 @@ Following a lot of work on tables I’ve recently gained additional insight into
 
 Here are my new rules of thumb.
 
+<!-- excerpt -->
+
 ## Avoid complex recreations of tables with alternate elements
 
 In addition to developing a component wrapping the HTML `table` element to handle simple data tables, I recently created an alternate component for “tables with bells and whistles”. It used a combination of the HTML [description list](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl) element plus CSS Grid plus some `display: contents` in lieu of the currently poorly supported subgrid. This approach allowed recreating a table-like appearance but facilitating much more responsive layout flexibility, amongst other benefits.

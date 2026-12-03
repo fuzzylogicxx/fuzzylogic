@@ -30,6 +30,8 @@ I also got the chance to catch up with old friend Nick Calingaert <abbr>AKA</abb
 
 We only had a few days, but I felt we managed to cram in some good stuff. Here’s a summary of the highlights.
 
+<!-- excerpt -->
+
 ## Eating out
 
 * [Swift & Sons](https://www.swiftandsonschicago.com/)

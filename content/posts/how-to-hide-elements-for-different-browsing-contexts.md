@@ -22,6 +22,8 @@ With that said, hiding is sometimes necessary and here are the most common categ
 2. Hide visually (i.e. from sighted people)
 3. Hide from Assistive Technologies (such as screen readers)
 
+<!-- excerpt -->
+
 ## Hide from everyone
 
 We usually hide an element from everyone because the hidden element forms part of a component’s interface design. Typical examples are tab panels, off-screen navigation, and modal dialogues that are initially hidden until an event occurs which should bring them into view. Initially these elements should be _inaccessible_ to everyone but after the trigger event, they become accessible to everyone.

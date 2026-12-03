@@ -26,6 +26,8 @@ Last month’s vinyl haul included brand new music, a couple of great releases I
 
 Let’s dive in.
 
+<!-- excerpt -->
+
 ## Sleep D – Rebel Force
 
 I’ve noticed that a lot of my recent favourites are from Australia: artists like Ewan Jansen, Rings Around Saturn and Turner Street Sound; labels like Ken Oath Records. This LP from Sleep D – who contributed _Connexion Dub_ on the excellent [Sweet Echoes Vol 1](https://www.discogs.com/Various-Sweet-Echoes-Vol-1-/release/12873209) – was produced in Melbourne but released on Anthony Naples’ NY-based Incensio label toward the end of 2019. It’s on the deep, heady techno and electro tip (but also features a lush house remix from Kuniyuki) and has been getting some plays from Hessle Audio luminaries Ben UFO and Joe.

@@ -27,6 +27,8 @@ mainImage.isAnchor: false
 I’ve been meaning to do some work on this front for a while and finally got around to it. (You might even be reading this post with your computer’s dark colour scheme enabled and seeing the fruits of my labour.) Here’s how I set things up and the lessons I learned along the way.
 ---
 
+<!-- excerpt -->
+
 ## Switching your computer’s appearance
 
 On a Mac:

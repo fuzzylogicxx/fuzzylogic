@@ -33,6 +33,8 @@ Essentially we cause people problems when we create a disconnect between tabbing
 
 Let’s dig into the detail.
 
+<!-- excerpt -->
+
 ## People browse web pages in different ways
 
 We know that a web page’s visitors are likely to have a range of different abilities. While some experience the full extent of our visual design, others are visually-impaired or blind. Others still have motor impairments. The web was intended to be accessible and therefore web pages should cater appropriately to this range of user needs.

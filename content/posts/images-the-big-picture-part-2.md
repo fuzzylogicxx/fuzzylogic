@@ -12,6 +12,8 @@ draft: true
 ---
 lorem
 
+<!-- excerpt -->
+
 ## Modern Responsive Images
 
 (Sara Souidean’s go-to syntax explainer resource https://dev.opera.com/articles/responsive-images/)

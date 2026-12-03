@@ -26,6 +26,8 @@ There are lots of different strands of web development. You try your best to be 
 
 Here’s my attempt to break down web animation into bite-sized chunks for ocassional users like myself.
 
+<!-- excerpt -->
+
 ## Defining animation
 
 Animation lets us make something visually move between different states over a given period of time.

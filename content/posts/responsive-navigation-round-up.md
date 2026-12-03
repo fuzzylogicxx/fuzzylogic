@@ -17,6 +17,8 @@ The challenge is twofold:
 1. provide responsive navigation that’s effective on multiple viewport sizes, and 
 2. ensure that it’s resilient.
 
+<!-- excerpt -->
+
 ## BBC (footer nav, duplication, and PE)
 
 TL;DR my favourite approach is the BBC’s because it’s so comprehensive. It handles everything you could possibly want.

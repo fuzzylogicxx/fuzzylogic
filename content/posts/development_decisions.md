@@ -9,6 +9,8 @@ tags:
 ---
 Here are some recurring development decisions I make when maintaining my personal website/blog, with some accompanying rationale.
 
+<!-- excerpt -->
+
 ## Where should landmark-related HTML elements be in the source?
 
 I set one `header`, one `main` and one `footer` element as _direct children_ of the body element. 

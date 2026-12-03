@@ -26,6 +26,8 @@ draft: false
 ---
 I love hearing about clever front-end solutions which combine technologies and achieve multiple goals. In Zach’s post we hear how Netlify’s website suffered from layout shift when conditionally rendering dismissible promo banners, and how he addressed this by rethinking the problem and shifting responsibilities around the stack.
 
+<!-- excerpt -->
+
 Here’s my summary of the smart ideas covered in the post:
 
 * decide on the appropriate server-rendered content… in this case showing rather than hiding the banner, making the most common use case faster to load

@@ -12,6 +12,8 @@ However there was a side-effect in that browsers load text first and images late
 
 [CSS-tricks have written about this](https://css-tricks.com/the-fight-against-layout-jank/) several times however I’d never found a solid conclusion.
 
+<!-- excerpt -->
+
 ## Chrome’s Performance Warning
 
 The other day I was testing [this here website](https://fuzzylogic.me/) in Chrome and noticed that if you don’t provide images with inline width and height attributes, Chrome will show a console warning that this is negatively affecting performance.

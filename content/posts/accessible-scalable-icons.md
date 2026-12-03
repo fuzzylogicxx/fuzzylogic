@@ -13,6 +13,8 @@ tags:
 ---
 Here’s how I’d handle various common SVG icon scenarios with accessibility in mind.
 
+<!-- excerpt -->
+
 ## Just an icon 
 
 So this is an icon that’s not within a link or button and has no adjacent text. This might be, for example, an upward-pointing arrow icon in a `<td>` in a “league table” where the arrow is intended to indicate a trend such as “The figure has increased” or “Moving up the table”.

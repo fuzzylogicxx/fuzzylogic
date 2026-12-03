@@ -8,6 +8,8 @@ I’ve used Git for many years but it can still trip me up. At times I’ve work
 
 Note: the following is not an exhaustive list but rather the thing I keep coming back to and/or regularly forget. For deeper explanations, see the list of resources at the foot of the article.
 
+<!-- excerpt -->
+
 ## Table of contents
 
 - [Starting work](#starting-work)

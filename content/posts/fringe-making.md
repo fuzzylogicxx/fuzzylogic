@@ -17,6 +17,8 @@ Another reason for the trip was that during a recent stint working with [Bright 
 
 First port of call was to meet my friends Mick and Laura at George Square for a catch up and pre-gig beer. Having made it through the festival crowds and pouring rain to find them, we took temporary refuge with a pint and some tasty pizza from the nearby stalls, before setting off for our first gig: <span class="nobreak">Tony Slattery’s _Slattery Will Get You Nowhere_</span>.
 
+<!-- excerpt -->
+
 ## Slattery will get you nowhere
 
 In the early nineties I enjoyed watching Tony on _Whose Line is it Anyway?_ and I was moved by a recent [Guardian interview](https://www.theguardian.com/lifeandstyle/2019/apr/29/tony-slattery-had-very-happy-time-went-slightly-barmy) which revealed that in the years following the show ending he fell off the rails somewhat due to his bipolar disorder allied to alcohol and drug addictions, and was now looking for an agent and new opportunities.

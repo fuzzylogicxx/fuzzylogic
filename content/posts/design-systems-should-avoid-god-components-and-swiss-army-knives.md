@@ -28,6 +28,8 @@ Something we often talk about in our Design System team is that components shoul
 
 Discussions often arise when we consider the flip-side – components which do too much, know too much, or care too much! When they cover too much ground or make assumptions about their context, things go wrong. Here are some examples.
 
+<!-- excerpt -->
+
 ## Card
 
 In websites where many elements have a “rounded panel”-like appearance so as to pop off the background, you can run into problems. Because of the _somewhat_ Card-like appearance, people start to regard many semantically distinct things as “Cards” (rather than limiting the meaning of Card to [a more conventional definition](https://www.bbc.co.uk/gel/features/cards)). Here are some of the problems this can cause:
