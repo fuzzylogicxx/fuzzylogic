@@ -1,17 +1,18 @@
-<div class="h-feed">
+<div class="post-list h-feed">
   {% for post in postslist %}
-  <article class="prose h-entry l-rail">
+  <article class="post post--summary post-list__item prose l-rail h-entry">
 
-    {% if (post.data.tags[1] !== 'note' or post.data.noteWithTitle) -%}
-      <header class="prose post__header">
-        <h3 class="feed-entry-title"><a rel="bookmark" class="p-name u-url" href="{{ post.url | url }}">{{ post.data.title }}</a></h3>
+    {% set showsTitle = (post.data.tags[1] !== 'note' or post.data.noteWithTitle) %}
+    {% if showsTitle -%}
+      <header class="post__header prose">
+        <h3 class="post__title"><a rel="bookmark" class="p-name u-url" href="{{ post.url | url }}">{{ post.data.title }}</a></h3>
       </header>
     {% endif -%}
     {% set metaType = post.data.postType %}
     {% set metaDate = post.date %}
     {% set metaCategory = post.data.topLevelCategory %}
     {% include "postmeta.njk" %}
-    <div class="prose e-content">
+    <div class="post__content prose e-content">
       {% set post_content = post.content %}
       {% if (post.page.excerpt) -%}
         {% set post_content = post.page.excerpt | md %}
@@ -25,24 +26,12 @@
     </div>
     {% if (post.page.excerpt) -%}
     <footer>
-      <a rel="bookmark" class="p-name u-url" href="{{ post.url | url }}">
+      {#- The title link is the entry's permalink when it is shown; otherwise this link is -#}
+      <a href="{{ post.url | url }}"{% if not showsTitle %} rel="bookmark" class="u-url"{% endif %}>
         Continue reading <span class="u-visually-hidden">“{{ post.data.title }}”</span>
       </a>
     </footer>
     {% endif -%}
-
-    {# <footer class="stack">
-      <div class="cluster">
-        <ul class="tags">
-        {% for tag in post.data.tags %}
-          {%- if (tag != "posts") and (tag != "link") and (tag != "note") and (tag != "entry") -%}
-          {% set tagUrl %}/tags/{{ tag }}/{% endset %}
-          <li><a rel="tag" href="{{ tagUrl | url }}" class="tag">{{ tag }}</a></li>
-          {%- endif -%}
-        {% endfor %}
-        </ul>
-      </div>
-    </footer> #}
   </article>
 {% endfor %}
 </div>

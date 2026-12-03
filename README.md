@@ -154,6 +154,14 @@ I have a filter (`md`) which I ceeated for outlier situations where I need a too
 
 I have a custom frontmatter key named `pageSpecificRobotsDirective` allowing me to set certain posts to `noindex, nofollow`. I also generate [a custom 11ty collection](https://www.11ty.dev/docs/collections-api/) named `feedPosts` from this and use this as the collection for my RSS feed. This lets me control which posts are amplified.
 
+#### Class naming
+
+Component classes follow BEM (`post`, `post__meta`, `post--summary`; `tags__link`; `post-list__item`), layouts use an `l-` prefix and utilities a `u-` prefix. In a class list, BEM classes come first, then `prose` and `l-*`, then microformat classes. CSS never selects microformat classes, and `_tests/post-bem.test.mjs` checks both that and the BEM structure.
+
+#### Microformats and schema.org
+
+Lists and posts use microformats2 (`h-feed`, `h-entry`, `p-name`, `e-content`, `dt-published`), and post pages also carry schema.org `BlogPosting` microdata. Both describe a post in a form machines can read: IndieWeb tools can read the microformats, and search engines can read the schema.org data. An entry has at most one `p-name` and one `u-url`, and only a real title counts as a name, so untitled notes have none.
+
 ## Post-update checklist
 
 After making non-trivial updates, see [Website post-launch checklist](https://gist.github.com/fuzzylogicxx/b9c377213f95e21672dfdeeb7176c1e5).

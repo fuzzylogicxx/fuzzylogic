@@ -1,6 +1,5 @@
 ---
 layout: layouts/base.njk
-templateClass: post-main
 ---
 {# Only include the syntax highlighter CSS on blog posts. This’ll be included with the CSS per-page bundle #}
 {%- css %}
@@ -14,17 +13,17 @@ templateClass: post-main
     <div class="l-center l-center--wrapper l-rail-container">
       <div class="l-stack l-stack--large">
         <article
-          class="prose post h-entry l-rail"
-          itemscope itemtype="http://schema.org/BlogPosting"
+          class="post prose l-rail h-entry"
+          itemscope itemtype="https://schema.org/BlogPosting"
           data-pagefind-body
         >
-          <header class="prose post__header">
+          <header class="post__header prose">
             {%- if (title) -%}
               {% set article_title = title %}
             {%- else -%}
               {% set article_title = "Note: " + (page.date | readableDate) + "," + (page.date | readableTime) %}
             {%- endif -%}
-            {%- if (article_title) -%}<h1 class="post__heading p-name" itemprop="headline">{{ article_title }}</h1>{%- endif -%}
+            {%- if (article_title) -%}<h1 class="post__title{% if title %} p-name{% endif %}"{% if title %} itemprop="headline"{% endif %}>{{ article_title }}</h1>{%- endif -%}
           </header>
 
           {% set metaType = postType %}
@@ -34,7 +33,7 @@ templateClass: post-main
           {% include "postmeta.njk" %}
 
           {% if linkTarget %}
-          <div class="post-source">
+          <div class="post__source">
             <a class="text-icon-pair" href="{{ linkTarget }}">
               <span>Visit external resource</span>
               <svg class="text-icon-pair-icon" aria-hidden="true" focusable="false" width="1em" height="1em"><use xlink:href="#icon-offsite"></use></svg>
@@ -42,21 +41,21 @@ templateClass: post-main
           </div>
           {% endif %}
 
-          <div class="prose e-content" itemprop="articleBody">
+          <div class="post__content prose e-content" itemprop="articleBody">
 
             {%- set isLCPImage = true -%}
             {{ content | loadFirstImageInPostSynchronously(isLCPImage) | safe }}
 
-          </div> <!-- /.e-content -->
+          </div>
 
-          <footer class="prose post__footer">
-            <div class="l-cluster tags">
+          <footer class="post__footer prose">
+            <div class="tags l-cluster">
               <p>Filed under:</p>
               <ul role="list" class="l-cluster">
               {% for tag in tags %}
                 {%- if (tag != "posts") and (tag != "link") and (tag != "note") and (tag != "entry") -%}
                 {% set tagUrl %}/tags/{{ tag }}/{% endset %}
-                <li><a rel="tag" href="{{ tagUrl | url }}" class="tags__tag">{{ tag }}</a></li>
+                <li class="tags__item"><a rel="tag" href="{{ tagUrl | url }}" class="tags__link">{{ tag }}</a></li>
                 {%- endif -%}
               {% endfor %}
               </ul>
@@ -66,7 +65,7 @@ templateClass: post-main
 
         <nav class="traverse" aria-label="Pagination">
           {%- set previousPost = collections.posts | getPreviousCollectionItem(page) %}
-          {%- if previousPost %}<a rel="prev" href="{{ previousPost.url | url }}"><span aria-hidden="true">← </span>Previous post</a></li>{% endif %}
+          {%- if previousPost %}<a rel="prev" href="{{ previousPost.url | url }}"><span aria-hidden="true">← </span>Previous post</a>{% endif %}
           {%- set nextPost = collections.posts | getNextCollectionItem(page) %}
           {%- if nextPost %}<a rel="next" href="{{ nextPost.url | url }}">Next post<span aria-hidden="true"> →</span></a>{% endif %}
         </nav>

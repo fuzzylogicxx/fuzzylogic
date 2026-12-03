@@ -75,6 +75,13 @@ export default function(eleventyConfig) {
 		return DateTime.fromJSDate(dateObj, { zone: "utc" }).toFormat('yyyy-LL-dd');
 	});
 
+	// A valid global date and time string for <time datetime>, in UTC with a Z
+	// designator, e.g. 2026-11-18T10:30:00Z. A post dated with no time gets midnight.
+	// Microformats (dt-published) and Google both want the time and timezone.
+	eleventyConfig.addFilter("htmlDateTimeString", (dateObj) => {
+		return DateTime.fromJSDate(dateObj, { zone: "utc" }).toISO({ suppressMilliseconds: true });
+	});
+
 	// Get the first `n` elements of a collection.
 	eleventyConfig.addFilter("head", (array, n) => {
 		if(!Array.isArray(array) || array.length === 0) {

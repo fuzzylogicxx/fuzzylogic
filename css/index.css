@@ -662,7 +662,8 @@
     /* Rail
     Used on posts, whose source order is header (title), metadata, content.
     Narrow containers keep that order in normal flow. From 52rem (rail, gap and
-    a 40rem content column) the metadata moves into a column on the left */
+    a 40rem content column) the item marked .l-rail__side (the metadata) moves
+    into a column on the left */
     @container (min-width: 52rem) {
       .l-rail {
         --rail-width: 9.5rem;
@@ -679,14 +680,15 @@
           grid-column: 2;
         }
 
-        & > .post__meta {
+        & > .l-rail__side {
           grid-column: 1;
           grid-row: 1 / span 5;
           align-self: start;
         }
 
-        /* Posts without a title: start the content level with the metadata */
-        & > .post__meta:first-child + * {
+        /* Nothing before the side item (a post without a title): start the next
+        item level with it */
+        & > .l-rail__side:first-child + * {
           margin-block-start: 0;
         }
       }
@@ -857,17 +859,17 @@
 
   @layer components {
     /* Lists of articles */
-    .h-feed > * {
+    .post-list__item {
       padding-top: var(--space-l);
       border-top: var(--border-thin) solid var(--color-grey-mid);
     }
 
-    .h-feed > * + * {
+    .post-list__item + .post-list__item {
       margin-top: var(--space-xl);
     }
 
     /* Close the list with a divider only when pagination links follow it */
-    .h-feed:has(+ .traverse a) {
+    .post-list:has(+ .traverse a) {
       padding-bottom: var(--space-l);
       border-bottom: var(--border-thin) solid var(--color-grey-mid);
     }
@@ -878,7 +880,7 @@
     Figures are capped along with their images, so captions line up.
     Landscape images (including all cropped ones) stop at the text width; squares and
     portraits are narrower */
-    .h-feed {
+    .post-list {
       --img-square-width: 28rem;
     }
 
@@ -899,16 +901,19 @@
           max-width: min(var(--img-wide), 100cqi - var(--rail-width) - var(--rail-gap));
         }
 
-        /* Lists have smaller headings, so their images stay closer to the text width.
-        Trial: option 1 is the text width, option 2 is 44rem */
-        .h-feed & {
-          /* --img-wide: var(--measure); */
-          --img-wide: 44rem;
-        }
-
         & figure:has(.img-landscape) {
           width: min(var(--img-wide), 100cqi - var(--rail-width) - var(--rail-gap));
         }
+      }
+    }
+
+    /* Lists have smaller headings, so their images stay closer to the text width.
+    Trial: option 1 is the text width, option 2 is 44rem.
+    This has the same specificity as the .l-rail rule above, so it must stay after it */
+    @container (min-width: 52rem) {
+      .post--summary {
+        /* --img-wide: var(--measure); */
+        --img-wide: 44rem;
       }
     }
 
@@ -929,7 +934,7 @@
     It spans many (mostly empty) rows so that its height is spread across them rather than
     stretching the paragraphs. The figure keeps its place in the source, so the reading order is unchanged */
     @container (min-width: 73rem) {
-      .post .e-content:has(> figure .img-portrait) {
+      .post:not(.post--summary) > .post__content:has(> figure .img-portrait) {
         grid-column: 2 / -1;
         display: grid;
         grid-template-columns: minmax(0, var(--measure)) minmax(0, 1fr);
@@ -966,12 +971,6 @@
       text-transform: uppercase;
       --opentype-case: on;
     }
-
-    /* Individual article header
-    (heading + meta info) */
-    /* .post__header {
-      margin-block-start: 0;
-    } */
 
     .post__meta {
       margin-block-start: 0;
@@ -1015,7 +1014,7 @@
 
     /* Side-rail view: the same width at which .l-rail becomes two columns */
     @container (min-width: 52rem) {
-      .l-rail > .post__meta {
+      .post__meta {
         flex-direction: column;
         align-items: flex-start;
       }
@@ -1058,10 +1057,6 @@
       /* https://every-layout.dev/layouts/stack/#the-solution ("Exceptions" section) */
       --flow-gap: var(--space-l, 1rem);
     }
-
-    /* h1.p-name {
-       margin-top: var(--space-3xs);
-    } */
 
     .direct-link {
       text-decoration: none;
