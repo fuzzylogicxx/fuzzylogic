@@ -5,12 +5,15 @@ noteWithTitle: true
 pageSpecificRobotsDirective: noindex, nofollow
 date: 2024-09-01T12:08
 tags:
+  - entry
   - whisky
   - friends
   - rum
 location: Kirkintilloch
 ---
 Mick had been saying for a couple of years that I should join him, sister Jenny and brother-in-law Barry on one of their jaunts to the annual Spirit of Alba festival at Kirkintilloch Town Hall. I’d always felt it’d be a nice opportunity for us to hang out (with the added bonus of whisky tasting) so yesterday I took him up on the offer.
+
+<!-- excerpt -->
 
 Last time I was at Kirky town hall was probably for a disco as a teenager and I must say the venue and surrounding area are looking nice after recent work. It’s cool that my hometown has a whisky festival given its historic role in whisky’s global story – see [Rita Cowan](https://www.eastdunbarton.gov.uk/news/kirkintilloch-woman-who-became-whisky-pioneer-japan-remembered) and the [Japanese brand Nikka](https://www.nikka.com/eng/story/founder/) for more. It’s also quite the turnaround given Kirky was a dry town til the 70s.
 

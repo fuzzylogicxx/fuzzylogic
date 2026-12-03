@@ -4,11 +4,13 @@ description: When to use which CSS units to work with rather than against with u
 date: 2021-03-18T16:14:27.659Z
 draft: true
 tags:
+  - note
   - fonts
   - accessibility
   - css
   - media-queries
   - preferences
+noteWithTitle: true
 ---
 As a front-end developer I’m called upon both to test that web pages support user font-size preferences, and to build pages which offer that support. Here are my notes on how to do both.
 

@@ -13,6 +13,8 @@ draft: true
 ---
 Lorem
 
+<!-- excerpt -->
+
 ## Prologue: a single JS error breaking all JS for your site
 
 [Remy Sharp](https://remysharp.com/2019/07/24/progressive-enhancement) explains how that due to JS not being fault-tolerant like HTML the combination of a syntax error plus the (good) practice of “all JS combined in one file” means…: 

@@ -4,11 +4,11 @@ title: Collaboration versus handoff, and avoiding broken promises
 description: I recently received two newsletters loosely related to perceived divisions
   between design and development
 tags:
+- note
 - design
 - clearleft
 - collaboration
 - handoff
-- note
 noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''

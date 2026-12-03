@@ -3,6 +3,7 @@ date: 2019-07-16T12:29:14Z
 title: Project Apollo Archive (on Flickr)
 description: Over 8,400 NASA Apollo moon mission photos, online, in high-resolution.
 tags:
+- link
 - hasselblad
 - inspiration
 - photography
@@ -22,4 +23,3 @@ draft: false
 
 ---
 Over 8,400 NASA Apollo moon mission photos, online, in high-resolution.
----

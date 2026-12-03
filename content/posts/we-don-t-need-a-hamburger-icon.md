@@ -2,7 +2,7 @@
 date: 2022-02-15T21:03:21Z
 title: We Don’t Need A Hamburger Icon
 description: ''
-tags: []
+tags: [link]
 linkTarget: https://mailchi.mp/smashingmagazine.com/we-dont-need-a-hamburger-icon
 draft: true
 ---

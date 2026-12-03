@@ -6,6 +6,8 @@ tags: [entry, development, cheat-sheet, accessibility, tools, voiceover]
 ---
 Here’s a list of useful Screen Reader commands and tips for my reference and yours. This is a work in progress and I’ll update it as I go.
 
+<!-- excerpt -->
+
 ## VoiceOver (Mac)
 
 ### Initial setup:

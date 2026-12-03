@@ -6,4 +6,3 @@ tags: [link, css, typography, scale, sass, calc, custom-properties]
 linkTarget: "https://24ways.org/2019/a-modern-typographic-scale/"
 ---
 Here’s [Rob Weychert](https://robweychert.com/) advocating a combination of CSS custom properties, `calc()` and Sass to automate the construction of a flexible typographic scale in CSS.
----

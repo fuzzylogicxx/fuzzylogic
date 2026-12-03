@@ -17,8 +17,6 @@ mainImage:
   isAnchor: true
 openGraphImage: "https://res.cloudinary.com/fuzzylogic/image/upload/q_auto,f_auto,w_1200/v1587511766/Mar_2020_Record_Shopping_v2_lyvlu2.jpg"
 ---
-
----
 <figure>
   {% respimg "" + mainImage.url + "", "" + mainImage.alt + "", "(min-width: 1600px) 646px, (min-width: 700px) 612px, 91.58vw", 320, mainImage.aspectRatioHeight %}
 </figure>
@@ -36,6 +34,8 @@ Cooped up at home and deprived of face-to-face contact with friends and family, 
 Fortunately, the supply of great records hasn’t stopped and there are a number of trusty online stores to keep us connected.
 
 Let’s dive into the stack of wax that has been keeping me (mostly) sane during lockdown.
+
+<!-- excerpt -->
 
 ## The Stance Brothers - Minor Minor
 

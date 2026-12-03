@@ -29,6 +29,8 @@ There’s similar excitement at my place of work (and among the Rails community 
 
 > the speed of an SPA without having to write any JS
 
+<!-- excerpt -->
+
 These new approaches are attractive because they let us create user interfaces that update the current page _sans reload_ – usually communicating with the server to get swap-in content or update the database –  but by writing HTML rather than JavaScript. Developers have long wished for HTML alone to handle common interactive patterns so a set of simple, declarative conventions really appeals. Writing less JavaScript feels good for performance and lightening maintenance burden. Furthermore the Single Page App (SPA) approach via JS frameworks like React and Vue is heavier and more complicated than most situations call for.
 
 However I have some concerns.

@@ -12,4 +12,3 @@ Heather suggests that in developers’ excitement to do cool new stuff and use c
 - letting people go back using the back button
 - letting people scroll with native scrollbars. Relatedly, letting people get to the links at the bottom of the page rather than having infinite scrolling results which mean that the footer is always just beyond reach!
 - letting the user’s browser autocomplete form fields rather than making them type it
----

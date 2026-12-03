@@ -4,6 +4,7 @@ title: Fading out siblings on hover in CSS (by Trys Mudford)
 description: A nice CSS-only hover technique from Trys Mudford incorporating scale
   transforms, opacity transitions and mouse pointer events.
 tags:
+- link
 - hover
 - opacity
 - transition
@@ -12,7 +13,6 @@ tags:
 - fade
 - animation
 - css
-- link
 noteWithTitle: false
 linkTarget: https://www.trysmudford.com/blog/fade-out-siblings-css-trick/
 mainImage.url: ''
@@ -26,4 +26,3 @@ draft: false
 
 ---
 Here’s a nice CSS-only hover technique from Trys Mudford incorporating scale transforms, opacity transitions and mouse pointer events.
----

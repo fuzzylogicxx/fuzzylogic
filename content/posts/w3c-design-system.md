@@ -4,11 +4,11 @@ title: W3C Design System
 description: The W3C have just published a new Design System, developed by British
   Digital Agency Studio 24
 tags:
+- link
 - w3c
 - development
 - web
 - design-systems
-- link
 noteWithTitle: false
 linkTarget: https://design-system.w3.org/
 mainImage.url: ''

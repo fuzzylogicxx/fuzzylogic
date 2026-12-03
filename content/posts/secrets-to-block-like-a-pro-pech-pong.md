@@ -3,7 +3,7 @@ date: 2023-07-02T17:20:01Z
 title: Secrets To Block Like a Pro Tutorial A-Z
 description: Refreshingly original film about a family temporarily leaving their off-grid existence
 tags:
-- link
+- note
 - table-tennis
 - technique
 - block

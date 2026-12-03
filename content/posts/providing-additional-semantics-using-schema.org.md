@@ -6,7 +6,6 @@ description: Schema.org gives websites a practical, structured data approach for
 tags:
 - link
 - data
-- entry
 - structure
 - blogging
 noteWithTitle: false

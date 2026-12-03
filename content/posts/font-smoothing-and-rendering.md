@@ -2,8 +2,8 @@
 date: 2023-03-01T16:23:14Z
 title: Font smoothing and rendering in CSS
 description: ''
-tags: []
-noteWithTitle: false
+tags: [note]
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

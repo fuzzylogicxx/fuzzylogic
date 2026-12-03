@@ -3,13 +3,14 @@ date: 2021-08-03T15:04:22Z
 title: Reusable code snippets and components in Eleventy
 description: Some cunning ways to use Nunjucks and 11ty shortcodes for reusable blocks
 tags:
+- note
 - include
 - shortcode
 - macro
 - components
 - design-systems
 - 11ty
-noteWithTitle: false
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

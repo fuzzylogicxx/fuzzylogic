@@ -4,6 +4,7 @@ description: Heydon Pickering and Andy Bell’s new project is a game-changer
 date: 2019-09-05T23:00:00Z
 mainImage.isAnchor: false
 tags:
+- note
 - css-grid
 - flexbox
 - intrinsic
@@ -15,6 +16,7 @@ tags:
 - web
 draft: false
 linkTarget: ''
+noteWithTitle: true
 
 ---
 Every now and then something comes along in the world of web design that represents a substantial shift. The launch of [Every Layout](https://every-layout.dev/), a new project from Heydon Pickering and Andy Bell, feels like one such moment.

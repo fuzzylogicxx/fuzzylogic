@@ -6,6 +6,7 @@ date: 2020-11-01T18:54:03.308Z
 linkTarget: https://soundcloud.com/hijackglasgow/hijack003-jamie-thomson
 mainImage.isAnchor: false
 tags:
+  - link
   - mix
   - house
   - djing

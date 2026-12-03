@@ -13,6 +13,8 @@ It’s more complicated than I would have thought, and has involved lots of lear
 
 Here are my go-to resources and my rules-of-thumb. I’m not saying they’re perfect, but they’re working for me! Any additional tips from people more in the know are, of course, very welcome.
 
+<!-- excerpt -->
+
 ## Dialling in: my rule of thumb
 
 Overall I want:

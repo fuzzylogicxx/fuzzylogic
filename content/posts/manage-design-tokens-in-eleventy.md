@@ -4,6 +4,7 @@ title: Manage Design Tokens in Eleventy
 description: Eleventy offers the ability to transform data, which is handy for creating
   and transforming design tokens
 tags:
+- note
 - design-tokens
 - design-systems
 - development
@@ -18,6 +19,7 @@ mainImage.srcsetWidths: ''
 mainImage.sizes: ''
 mainImage.isAnchor: false
 draft: false
+noteWithTitle: true
 
 ---
 One interesting aspect of the [Duet Design System](https://www.duetds.com/) is that they use [Eleventy](https://www.11ty.dev/) to not only generate their reference website but also to generate their Design Tokens.

@@ -4,6 +4,7 @@ description: Various approaches to tackling responsive navigation
 date: 2021-05-09T17:27:50.490Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - navigation
   - html
   - css
@@ -15,6 +16,8 @@ The challenge is twofold:
 
 1. provide responsive navigation that’s effective on multiple viewport sizes, and 
 2. ensure that it’s resilient.
+
+<!-- excerpt -->
 
 ## BBC (footer nav, duplication, and PE)
 

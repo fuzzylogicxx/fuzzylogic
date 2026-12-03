@@ -3,10 +3,10 @@ date: 2023-03-26T17:20:00Z
 title: Quick circle (by Adam Argyle)
 description: A modern and minimal way to create a circle in CSS
 tags:
+- link
 - aspect-ratio
 - circle
 - css
-- link
 linkTarget: https://codepen.io/web-dot-dev/pen/rNZdPBK
 draft: false
 

@@ -2,7 +2,7 @@
 date: 2022-06-18T16:06:43Z
 title: Custom “state toggles” and how to build them responsibly
 description: ''
-tags: []
+tags: [entry]
 noteWithTitle: false
 linkTarget: ''
 mainImage.url: ''

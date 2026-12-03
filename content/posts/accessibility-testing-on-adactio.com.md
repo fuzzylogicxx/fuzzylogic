@@ -4,6 +4,7 @@ title: Accessibility Testing (on adactio.com)
 description: Jeremy Keith suggests that when it comes to accessibility testing it’s
   not just about finding the issues—it’s about finding the issues at the right time.
 tags:
+- link
 - development
 - web
 - html

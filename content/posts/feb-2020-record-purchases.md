@@ -16,8 +16,6 @@ mainImage:
   isAnchor: true
 openGraphImage: "https://res.cloudinary.com/fuzzylogic/image/upload/q_auto,f_auto,w_1200/v1581756788/Feb_2020_Record_Shopping_v3_v5f3zh.jpg"
 ---
-
----
 <figure>
   {% respimg "" + mainImage.url + "", "" + mainImage.alt + "", "(min-width: 1600px) 646px, (min-width: 700px) 612px, 91.58vw", 320, mainImage.aspectRatioHeight %}
 </figure>
@@ -29,6 +27,8 @@ So with nothing else for it than to batten down the hatches, I reached for some 
 As it turns out, records _really are_ good for the soul and the forecast now looks much brighter.
 
 So without further ado, let’s dig into last month’s haul.
+
+<!-- excerpt -->
 
 ## Shida Shahabi – Shifts (LP)
 

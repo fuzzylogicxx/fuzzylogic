@@ -7,6 +7,8 @@ tags: [link, accessibility, focus, tabs, tabbing-order, keyboard-navigation, ord
 ---
 Léonie Watson explains how the HTML tabindex attribute is used to manage keyboard focus. Of particular interest to me was a clarification of what `tabindex="-1"` does (because I always forget).
 
+<!-- excerpt -->
+
 ## tabindex="-1"
 
 The element becomes programmatically focusable but isn’t included in the tab order. It can’t be reached by someone using the tab key to navigate through content, but it can be focused on with scripting via the `focus()` method.

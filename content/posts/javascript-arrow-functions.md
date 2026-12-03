@@ -4,12 +4,14 @@ description: A quick refresher on arrow functions to help when I have a brain fr
 date: 2020-06-03T16:17:00.000Z
 mainImage.isAnchor: false
 tags:
+  - note
   - web
   - development
   - javascript
   - syntax
   - arrow-functions
 draft: false
+noteWithTitle: true
 ---
 JavaScript arrow functions are one of those bits of syntax about which I occasionally have a brain freeze. Here’s a quick refresher for those moments.
 

@@ -24,6 +24,8 @@ draft: true
 ---
 My general approach to creating accessible DIY disclosure widgets is that essentially you combine i) a `<button>` on which you toggle `aria-expanded`; immediately followed in the source order with ii) an element for the content on which you toggle the `hidden` attribute or CSS `display` property. This pattern is by necessity JavaScript-reliant because we need a click event handler, and within that to toggle attributes/properties. However it’s possible to also trigger show/hide experiences using different elements, for example checkboxes and radio buttons. Some developers go further and like to achieve the effect with CSS alone, skipping the JavaScript and ARIA – usually by employing the “checkbox hack”. Due to the availabilility of these different choices and differing advice it can be a bit confusing to know what’s a good practice and what’s not, so in this post I want to get some clarify on that.
 
+<!-- excerpt -->
+
 ## Scenario #1: conditionally revealed form fields
 
 Scenario: radio or checkbox to show another form field(s). [GOV.UK’s design system pattern](https://design-system.service.gov.uk/components/radios/) (see _Conditionally revealing a related question_) …and maybe also the github issue that shows Wordpress, RBS etc. [Adrian Roselli shows that we could do this with just HTML and CSS](https://adrianroselli.com/2021/12/under-engineered-dependency-questions.html) …but the radio button needs to be at the same level as the conditionally-shown `<div>`. In GOV.UK’s case the radio button and div are not at the same level, which might explain why they went for JS and aria-expanded.

@@ -3,10 +3,11 @@ date: 2023-06-24T09:14:53.000+00:00
 title: Accessibility audits, three different ways
 description: Foo
 tags:
+- note
 - web
 - accessibility
 - how-to
-noteWithTitle: false
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

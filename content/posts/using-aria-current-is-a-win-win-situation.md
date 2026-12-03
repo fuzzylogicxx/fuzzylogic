@@ -4,13 +4,14 @@ title: Using aria-current is a win-win situation
 description: Using aria-current helps us create navigation experiences which work
   both visually and for screen readers.
 tags:
+- note
 - tip
 - development
 - web
 - css
 - accessibility
 - aria
-noteWithTitle: false
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

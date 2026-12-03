@@ -3,6 +3,7 @@ date: 2021-12-07T09:17:00.000+00:00
 title: Resources for learning front-end web development
 description: Resources for learning front-end web development
 tags:
+- entry
 - course
 - javascript
 - css
@@ -26,6 +27,8 @@ draft: false
 A designer colleague recently asked me what course or resources I would recommend for learning front-end web development. She mentioned React at the beginning but I suggested that it’d be better to start by learning HTML, CSS, and JavaScript. As for React: it’s a subset or offshoot of JavaScript so it makes sense to understand vanilla JS first.
 
 For future reference, here are my tips.
+
+<!-- excerpt -->
 
 ## Everything in one place
 

@@ -15,6 +15,8 @@ So, here’s a post in which I’ll log my website’s current features. This sh
 
 Note: this post will take a bit of time and a few sessions, so please regard it as a work in progress.
 
+<!-- excerpt -->
+
 ## What I want
 
 Before getting lost in stuff I _have_, I thought it’d be good to set out my higher-level goals and what I feel I have the time to sustain. I think I’d like:

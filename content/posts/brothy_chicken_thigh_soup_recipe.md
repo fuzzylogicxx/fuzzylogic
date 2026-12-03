@@ -13,6 +13,8 @@ draft: false
 ---
 A tasty and healthy asian-style recipe from Gousto, which I enjoyed cooking and eating and would like to make again.
 
+<!-- excerpt -->
+
 ## Ingredients (for two people)
 
 - Diced chicken thigh (250g)

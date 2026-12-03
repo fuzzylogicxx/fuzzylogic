@@ -4,6 +4,7 @@ description: My go-to resources when building a new site using 11ty
 date: 2021-07-03T14:24:03.788+00:00
 mainImage.isAnchor: false
 tags:
+- entry
 - 11ty
 - web
 - development

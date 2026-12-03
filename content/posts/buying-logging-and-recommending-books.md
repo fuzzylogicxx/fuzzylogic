@@ -4,6 +4,7 @@ description: From Amazon, to Hive, to Bookshop
 date: 2020-11-26T21:08:49.210Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - bookshop
   - hive
   - independent
@@ -16,6 +17,8 @@ draft: false
 I currently buy books from a mix of physical and online stores including Waterstones, Hive, Blackwells and most recently, [The Outwith Agency](https://www.theoutwithagency.co.uk/) – my new local shop.
 
 I have a [Bookshelf](https://fuzzylogic.me/bookshelf/) section of my website which lists a number of books I’ve read, including what I’m currently reading. The idea was very much inspired by [Dave Rupert’s bookshelf](https://daverupert.com/bookshelf/).
+
+<!-- excerpt -->
 
 On my virtual bookshelf, each book links to a product details page on a third party website so that a visitor can easily buy that book if so inclined. This is a feature which I added without too much deeper thought.
 

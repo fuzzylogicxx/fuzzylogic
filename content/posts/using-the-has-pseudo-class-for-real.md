@@ -4,11 +4,12 @@ title: Using the :has pseudo-class for real
 description: While working on CSS for tables I found a use for the :has pseudo-class
   that lets me remove a class and the awkward logic behind it
 tags:
+- note
 - css
 - has
 - tables
 - lean
-noteWithTitle: false
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

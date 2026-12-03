@@ -9,6 +9,8 @@ Max’s demo is really clever and features lots of interesting web component rel
 
 > I came up with this demo of a book store. Each of the books is draggable and can be moved to one of three sections, with varying available space. Depending on where it is placed, different styles will be applied to the book.
 
+<!-- excerpt -->
+
 Some of the techniques I found interesting included:
 
 - starting with basic HTML for each book and its image, title, and author elements rather than an empty custom element, thereby providing a resilient baseline

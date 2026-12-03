@@ -28,6 +28,8 @@ draft: false
 ---
 Just taking a moment for some musings on which way the front-end wind is blowing (from my perspective at least) and how that might practically impact my approach on the next small-ish website that I code.
 
+<!-- excerpt -->
+
 ## I might lean into HTTP2
 
 Breaking CSS into small modules then concatenating everything into a single file has traditionally been one of the key reasons for using Sass, but in the HTTP2 era where multiple requests are less of a performance issue it might be acceptable to simply include a number of modular CSS files in the `<head>`, as follows:

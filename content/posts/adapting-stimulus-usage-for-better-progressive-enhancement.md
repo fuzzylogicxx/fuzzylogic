@@ -4,6 +4,7 @@ description: Can we go a step further and also use Stimulus to render our script
 date: 2021-07-01T08:48:00Z
 mainImage.isAnchor: false
 tags:
+- entry
 - progressive-enhancement
 - buttons
 - javascript
@@ -16,6 +17,8 @@ A while back, [Jake Archibald tweeted](https://twitter.com/jaffathecake/status/1
 The idea is that user interface elements which depend on JavaScript (such as buttons) should be rendered _on the client-side_, i.e. with JavaScript.
 
 In the context of a progressive enhancement mindset, this makes perfect sense. Our _minimum viable experience_ should work without JavaScript due to the [fragility of a JavaScript-dependent approach](https://kryogenix.org/code/browser/everyonehasjs.html) so should not include script-triggering buttons which might not work. The JavaScript which applies the enhancements should not only listen for and act upon button events, but should also be responsible for actually rendering the button.
+
+<!-- excerpt -->
 
 This is how I used to build JavaScript interactions as standard, however sadly due to time constraints and framework conventions I don’t always follow this best practice on all projects.
 

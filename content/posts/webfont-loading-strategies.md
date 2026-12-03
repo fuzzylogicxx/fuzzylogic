@@ -5,6 +5,7 @@ description: I’ve been experimenting with different font loading approaches on
 date: 2019-09-02T19:15:40.105Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - fonts
   - web-fonts
   - css
@@ -22,6 +23,8 @@ We likely have goals such as the following:
 - avoid Flash of Invisible Text (FOIT). Flash of Unstyled Text (FOUT) is preferable.
 - provide a good experience for users on slow connections.
 - while favouring FOUT over FOIT, take care to minimise jarring reflows.
+
+<!-- excerpt -->
 
 Browser support is also a factor. For example `font-display: swap` seems like a great option however as Chris Ferdinandi pointed out in [_Why use the vanilla JS fontfaceset.load method instead of CSS font-display: swap_](https://gomakethings.com/why-use-the-vanilla-js-fontfaceset.load-method-instead-of-the-css-font-display-swap-property/) it doesn’t have comprehensive mobile support. Since mobile users are regularly on slower connections they are likely to be hit hard by load times incurred due to custom fonts, therefore a solution which doesn’t cater to them is less attractive.
 

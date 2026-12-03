@@ -2,7 +2,7 @@
 title: Jank-free Responsive Images
 description: Here’s how to improve performance and prevent jank when browsers load responsive images
 date: 2019-10-23
-tags: [web, development, responsive-design, images, jen-simmons, firefox, chrome]
+tags: [entry, web, development, responsive-design, images, jen-simmons, firefox, chrome]
 ---
 Here’s how to improve performance and prevent layout _jank_ when browsers load responsive images.
 
@@ -11,6 +11,8 @@ Since the advent of the Responsive Web Design era many of us, in our rush to mak
 However there was a side-effect in that browsers load text first and images later, and if an image’s dimensions are not specified in the HTML then the browser can’t assign appropriate space to it before it loads. Then, when the image finally loads, this _bumps_ the layout – affecting surrounding elements in a nasty, _janky_ way.
 
 [CSS-tricks have written about this](https://css-tricks.com/the-fight-against-layout-jank/) several times however I’d never found a solid conclusion.
+
+<!-- excerpt -->
 
 ## Chrome’s Performance Warning
 

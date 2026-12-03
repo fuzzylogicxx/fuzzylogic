@@ -9,6 +9,8 @@ tags:
 ---
 Here are a few website creation and delivery principles I’ve learned over the years. I’ll update this post as more come to mind.
 
+<!-- excerpt -->
+
 ### Use the right tool for the job
 
 When choosing software and development approach we should focus on:

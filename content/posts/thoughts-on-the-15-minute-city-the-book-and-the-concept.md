@@ -3,7 +3,7 @@ date: 2022-07-20T21:30:35Z
 title: Thoughts on The 15-Minute City (the book and the concept)
 description: I really enjoyed The 15 Minute City by Natalie Whittle and have been
   thinking about since
-tags: []
+tags: [entry]
 noteWithTitle: false
 linkTarget: ''
 mainImage.url: ''
@@ -19,6 +19,8 @@ draft: false
 I really enjoyed [The 15 Minute City](https://uk.bookshop.org/books/the-15-minute-city-global-change-through-local-living/9781910022474) by Natalie Whittle.
 
 It presents the idea of modern cities in which residents can reach everything they need – shopping, work, school, green space, transport, exercise, culture etc – within 15 minutes on foot or by bike.
+
+<!-- excerpt -->
 
 This idea is already working (or making good progress) in cities like Amsterdam and Paris.
 

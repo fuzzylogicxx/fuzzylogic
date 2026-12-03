@@ -17,6 +17,8 @@ Thank you so much, Lea and Léonie.
 
 [(via @LeonieWatson)](https://twitter.com/LeonieWatson/status/1547651790115520521)
 
+<!-- excerpt -->
+
 ## Update July 19/7/22
 
 I just had a twitter conversation with Adrian Roselli where I suggested that the reasons for developers considering radio inputs over buttons for Lea’s use case might be more nuanced than simply misunderstanding HTML. I’m not sure we agreed on that one in the end, however Adrian shared [some helpful heuristics when choosing betweeen JS-powered buttons and forms](https://twitter.com/aardrian/status/1549365053580890112):

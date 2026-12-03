@@ -3,12 +3,12 @@ date: 2023-07-02T16:20:01Z
 title: Super-reliable forehand loop technique
 description: Great tutorial from Tom Lodziak in which coach Emma Harradine demonstrates her excellent forehand loop technique
 tags:
-- link
+- note
 - table-tennis
 - technique
 - forehand
 location: Glasgow
-noteWithTitle: false
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

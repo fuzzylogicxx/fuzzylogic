@@ -4,6 +4,7 @@ title: Design Systems should avoid “God components” and Swiss Army Knives
 description: Bloated components are problematic; laser-focused components are reusable
   and flexible
 tags:
+- entry
 - scope
 - components
 - language
@@ -26,6 +27,8 @@ draft: false
 Something we often talk about in our Design System team is that components should not be like Swiss Army Knives. It’s better for them to be laser-focused because by limiting their scope to a single task they are more reusable and support a more extensible system through composition.
 
 Discussions often arise when we consider the flip-side – components which do too much, know too much, or care too much! When they cover too much ground or make assumptions about their context, things go wrong. Here are some examples.
+
+<!-- excerpt -->
 
 ## Card
 

@@ -2,8 +2,8 @@
 date: 2022-06-18T09:49:10Z
 title: Trip to Amsterdam for CSS Day
 description: ''
-tags: []
-noteWithTitle: false
+tags: [note]
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

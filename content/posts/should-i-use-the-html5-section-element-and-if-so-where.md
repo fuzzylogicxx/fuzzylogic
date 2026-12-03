@@ -3,6 +3,7 @@ date: 2021-08-05T20:08:02Z
 title: 'Should I use the HTML5 section element and if so, where? '
 description: A rule-of-thumb for using the HTML section element
 tags:
+- entry
 - aria
 - region
 - roles
@@ -25,6 +26,8 @@ draft: false
 
 ---
 Unlike other HTML5 elements such as `header`, `footer` and `nav`, it’s never been particularly clear to me when is appropriate to use `section`. This is due in large part to many experts having expressed that it doesn’t quite work as intended.
+
+<!-- excerpt -->
 
 I like [HTMHell’s rule-of-thumb regarding `section`](https://www.htmhell.dev/tips/the-section-element/):
 

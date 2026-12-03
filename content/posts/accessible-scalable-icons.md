@@ -3,6 +3,7 @@ title: "Best practice techniques for SVG Icons"
 description: How I code SVG icons including icons in links and buttons
 date: 2020-08-07 09:30:00
 tags:
+  - entry
   - development
   - how-to
   - svg
@@ -11,6 +12,8 @@ tags:
   - accessibility
 ---
 Here’s how I’d handle various common SVG icon scenarios with accessibility in mind.
+
+<!-- excerpt -->
 
 ## Just an icon 
 

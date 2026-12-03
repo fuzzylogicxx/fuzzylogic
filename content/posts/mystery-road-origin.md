@@ -8,4 +8,3 @@ draft: false
 
 ---
 This is the best TV I’ve watched in a while, and Clair and I eagerly binged it in two days. I loved how it looked, the atmospheric music, the characters, the acting and the issues. I’ll now need to watch the other two _Mystery Road_ series.
----

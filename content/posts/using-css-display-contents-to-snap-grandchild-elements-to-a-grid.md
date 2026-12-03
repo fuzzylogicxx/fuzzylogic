@@ -14,6 +14,8 @@ I realised last night while watching a presentation by Lea Verou that I could st
 
 I’d been creating an overall page grid by setting `body { display: grid; }` then some grid areas but realised that this only worked for direct children and didn’t help with aligning more deeply nested elements to that outer grid.
 
+<!-- excerpt -->
+
 For example in the case of the main `header` if I wanted its child logo, `nav` and search elements to snap to the `body` grid then I found myself having to duplicate the `display: grid` and `grid-template-areas` again on the `header`.
 
 It didn’t feel very <abbr title="Don’t Repeat Yourself">DRY</abbr> but my understanding was that while we await `subgrid`, it was a necessary evil.

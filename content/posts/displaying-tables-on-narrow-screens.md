@@ -2,8 +2,8 @@
 date: 2023-02-25T14:24:43Z
 title: Displaying tables on narrow screens
 description: 'Collected resources and thoughts on the responsive challenge that is the table element'
-tags: [web,development,css,html,accessibility,responsive-design,tables]
-noteWithTitle: false
+tags: [note, web, development, css, html, accessibility, responsive-design, tables]
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

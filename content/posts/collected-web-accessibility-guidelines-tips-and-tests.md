@@ -3,6 +3,7 @@ date: 2021-12-04T09:14:53.000+00:00
 title: Collected web accessibility guidelines, tips and tests
 description: I’ve picked up lots of accessibility knowledge over years of developing websites. Here, I gather some key tips in one place as a useful reference.
 tags:
+- entry
 - web
 - accessibility
 - how-to
@@ -22,6 +23,8 @@ Caveats and notes:
 1. this is a living document which I’ll expand over time; 
 2. I’m standing on the shoulders of real experts and I list my [references](#references) at the foot of the article; and
 3. if I’ve got anything wrong, please [let me know!](https://twitter.com/fuzzylogicx)
+
+<!-- excerpt -->
 
 ## Table of contents
 

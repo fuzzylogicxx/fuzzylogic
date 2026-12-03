@@ -5,6 +5,7 @@ description: I’ve just removed gulp-autoprefixer from my front-end build
 date: 2019-08-08T12:50:04.491Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - boilerplate
   - build
   - css

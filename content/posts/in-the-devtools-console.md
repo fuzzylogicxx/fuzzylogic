@@ -4,13 +4,14 @@ title: "$ in the DevTools Console"
 description: Shortcuts for DOM element queries you can use in your browser’s Devtools
   console
 tags:
+- note
 - dom
 - firefox
 - chrome
 - javascript
 - how-to
 - dev-tools
-noteWithTitle: false
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

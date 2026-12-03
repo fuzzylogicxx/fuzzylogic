@@ -4,10 +4,10 @@ description: Excellent tutorials by David DeSandro
 date: 2019-07-23T12:25:00Z
 mainImage.isAnchor: false
 tags:
+- link
 - animation
 - development
 - web
-- link
 - perspective
 - css
 - 3d
@@ -16,4 +16,3 @@ linkTarget: https://3dtransforms.desandro.com/
 
 ---
 Excellent tutorials by David DeSandro. I’ve already used the [card flip](https://3dtransforms.desandro.com/card-flip) and it worked really well.
----

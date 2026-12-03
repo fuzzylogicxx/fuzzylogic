@@ -6,4 +6,3 @@ tags: [link, accessibility, dates, forms, development]
 linkTarget: "https://fymmot.github.io/inclusive-dates/"
 ---
 > A human-friendly datepicker. Supports natural language manual input through Chrono.js. Fully accessible with keyboard and screen reader.
----

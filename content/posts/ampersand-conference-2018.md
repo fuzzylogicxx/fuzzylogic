@@ -9,7 +9,9 @@ mainImage:
   figcaption: Attendees take their seats at Ampersand 2018
 ---
 I’m just back from a fantastic couple of days in Brighton attending [Ampersand](https://2018.ampersandconf.com) – The Web Typography Conference – and also a Responsive Web Typography workshop with [Richard Rutter](http://clagnut.com/) at [Clearleft](https://clearleft.com).
----
+
+<!-- excerpt -->
+
 {% if app.environment == "production" %}
 <figure>
   {% respimg "" + mainImage.url + "", "" + mainImage.alt + "", "(min-width: 1600px) 646px, (min-width: 700px) 612px, 91.58vw" %}

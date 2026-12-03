@@ -19,6 +19,8 @@ From dynamic Perch and LAMP to static 11ty and Netlify
 Continuous deployment
 ”I’ll just make a few small tweaks to my website…” I said. Cut to 3 sleep-deprived days later and I’ve rebuilt it, SSG/JAMstack-stylee with 11ty and netlify and entirely recoded the front-end. Silly, but so far so good, and it’s greasy fast!
 
+<!-- excerpt -->
+
 Why?
 - Eleventy
   - Curiosity. I wanted to try it.

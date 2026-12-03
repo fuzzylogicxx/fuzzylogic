@@ -21,4 +21,3 @@ draft: false
 
 ---
 A history of Design Systems by Jay Hoffman taking in (amongst other milestones) the notion of _Front-end Style Guides_, followed by the arrival of Bootstrap, then Brad Frost’s Atomic Design, culminating in the dawn of the Design System movement with [Jina Anne’s](https://jina.design/) Clarity Conference.
----

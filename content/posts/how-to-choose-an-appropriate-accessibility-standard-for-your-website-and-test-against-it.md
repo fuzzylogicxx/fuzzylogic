@@ -2,11 +2,13 @@
 title: Setting an accessibility standard for a UK-based commercial website
 description: How to adopt a suitable accessibility standard for your commercial website
 date: "2020-09-20T16:58:08.051Z"
-tags: [web, development, accessibility, how-to]
+tags: [entry, web, development, accessibility, how-to]
 ---
 When advocating accessible web practices for a commercial website, the question of “what does the law require us to do?” invariably arises.
 
 The appropriate answer to that question should really be that it doesn’t matter. Regardless of the law there is a moral imperative to do the right thing unless you are OK with excluding people, making their web experiences unnecessarily painful, and generally flouting the web’s founding principles.
+
+<!-- excerpt -->
 
 However as Web Usability’s article [What is the law on accessibility?](https://info.webusability.co.uk/blog/what-is-the-law-on-accessibility) helpfully advises, in the UK the legal situation is as follows:
 

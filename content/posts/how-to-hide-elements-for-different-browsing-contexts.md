@@ -3,6 +3,7 @@ title: How to hide elements on a web page
 description: How and why we might hide elements from different browsing contexts
 date: 2020-10-08T10:58:00.000+00:00
 tags:
+- entry
 - development
 - accessibility
 - how-to
@@ -20,6 +21,8 @@ With that said, hiding is sometimes necessary and here are the most common categ
 1. Hide from everyone
 2. Hide visually (i.e. from sighted people)
 3. Hide from Assistive Technologies (such as screen readers)
+
+<!-- excerpt -->
 
 ## Hide from everyone
 

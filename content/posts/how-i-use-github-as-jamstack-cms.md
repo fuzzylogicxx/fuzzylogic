@@ -21,7 +21,8 @@ Here are my quick links and tips for creating a markdown-file-based blog post us
 Why do I create posts this way? Because I’ve tried forestry.io (now _Tina_) and Netlify CMS and I no longer have the time or inclination to maintain their dependencies, load their JavaScript or make ongoing updates as they evolve. I’ve also found them a little flaky. So instead let’s see how this lo-fi approach works.
 
 This post is mainly for my own reference but who knows, maybe it’ll be useful to someone else too.
----
+
+<!-- excerpt -->
 
 Step 1:
 

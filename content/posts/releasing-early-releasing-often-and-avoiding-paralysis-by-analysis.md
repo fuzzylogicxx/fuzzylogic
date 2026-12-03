@@ -8,6 +8,8 @@ My name is Laurence Hughes and I’m a perfectionist. But I’m working on it.
 
 I’ve suffered from the painful affliction of perfectionism for as long as I can remember (I blame the mother…) and although I’m much better than I used to be, I don’t think it ever fully leaves you.
 
+<!-- excerpt -->
+
 Good things undoubtedly come from _sweating the details_, but a perfectionist streak left unchecked can cause creative endeavours to take longer than they otherwise would, sucking out the initial spark and motivation.
 
 A related affliction – and this particularly applies to coding – is spending so long considering the many different ways to tackle a problem that you end up at a temporary standstill… i.e. _paralysis by analysis_.

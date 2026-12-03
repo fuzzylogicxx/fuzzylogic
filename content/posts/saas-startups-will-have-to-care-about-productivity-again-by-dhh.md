@@ -3,9 +3,9 @@ date: 2023-03-13T21:26:49Z
 title: SaaS startups will have to care about productivity again, by DHH
 description: DH suggests that companies can reach profitability quicker via better
   tools and techniques
-tags: [productivity, design, full-stack, divide, roles, frontend]
+tags: [link, productivity, design, full-stack, divide, roles, frontend]
 noteWithTitle: false
-linkTarget: ''
+linkTarget: 'https://world.hey.com/dhh/saas-startups-will-have-to-care-about-productivity-again-78d4bd1a'
 mainImage.url: ''
 mainImage.alt: ''
 mainImage.aspectRatioWidth: ''

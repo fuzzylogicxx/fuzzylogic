@@ -17,6 +17,8 @@ Microsoft are sunsetting IE 11 for xyz.
 
 Great—IE is on the way out. This is good news. Less people will use it, with many individuals and companies feeling the time is right to upgrade to a newer browser. Those who upgrade will benefit from a richer experience.
 
+<!-- excerpt -->
+
 However it doesn’t change the fact that some people now and for a few years into the future might want to access “my site” on IE 11. They’ll do this for reasons I can’t anticipate.
 
 To put it another way: IE 11 being officially sunset does not change a website owner’s requirement to make their site available in IE 11 assuming they care about the users who’re trying to do so.

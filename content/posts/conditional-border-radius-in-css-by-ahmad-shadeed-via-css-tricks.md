@@ -5,12 +5,12 @@ description: A CSS media query free one-liner which lets you set an element to h
   no border-radius when an element is the full width of the viewport, but otherwise
   to have a border-radius
 tags:
+- link
 - layout
 - quantum
 - card
 - responsive-design
 - css
-- link
 noteWithTitle: false
 linkTarget: https://css-tricks.com/conditional-border-radius-in-css/
 mainImage.url: ''

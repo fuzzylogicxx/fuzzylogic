@@ -4,6 +4,7 @@ title: Harry Roberts says “Get Your Head Straight”
 description: Harry Roberts on the importance of getting the content, order and optimisation
   of the head element right
 tags:
+- link
 - javascript
 - css
 - development
@@ -11,7 +12,7 @@ tags:
 - web
 - html
 noteWithTitle: false
-linkTarget: ''
+linkTarget: 'https://youtu.be/MHyAOZ45vnU?si=tAWAfnBqeblzplHO'
 mainImage.url: ''
 mainImage.alt: ''
 mainImage.aspectRatioWidth: ''

@@ -15,6 +15,8 @@ I had a fantastic time in London last weekend.
 
 When my pal Mark visited Glasgow in May for The Queen’s Park Weekender he asked if I’d like to join him on his [Soulsaver boat party](https://ra.co/events/1866753) in July – maybe even to play some records. Since I hadn’t visited him down south for a while I gratefully accepted and put it in the calendar.
 
+<!-- excerpt -->
+
 ## Thursday
 
 I left on Thursday morning having bought a cheaper train ticket using [Avanti Superfare.](https://www.avantisuperfare.co.uk/) That night, after a stroll through a buzzing Chinatown I met Rob, Kirsty, Johnnie and Kate for dinner at [Machiya](https://www.machi-ya.co.uk/). We had a great little meal. My highlights were the Nasu Dengaku (miso-glazed aubergine), Broccoli Itame, Pork Katsudon Donburi and the lovely low-alc Hitachino Ginger Lager.

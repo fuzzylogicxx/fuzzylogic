@@ -4,6 +4,9 @@ description: Taking stock of Web Components and what’s the best approach for m
 date: 2021-05-29T21:54:26.217Z
 mainImage.isAnchor: false
 draft: true
+tags:
+- note
+noteWithTitle: true
 ---
 https://cloudfour.com/thinks/mighty-morphin-web-components/
 Takeaways from this: 

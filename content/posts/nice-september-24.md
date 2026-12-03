@@ -14,6 +14,8 @@ I now see why people love this part of the world. The dramatic coastline, beauti
 
 Here’s a list of some noteworthy things we did and places we visited on this amazing holiday.
 
+<!-- excerpt -->
+
 ## Nice
 
 ### Art, history, culture

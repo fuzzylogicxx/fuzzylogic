@@ -3,6 +3,7 @@ date: 2019-07-03T14:18:26Z
 title: Accessible drop-down navigation, 3 ways
 description: ''
 tags:
+- entry
 - development
 - web
 - javascript
@@ -27,6 +28,8 @@ tldr;
 Currently I think Adrian Roselli’s is the best compromise of Heydon’s suggested semantics (i.e. a nav element containing nested lists of links) but with the addition of button-based-menu-toggling which is sound a11y-wise. 
 
 If I felt it was better (or as good but with better JS or more flexible) I could use Chris F’s houdini for the button rather than Adrian‘s button.
+
+<!-- excerpt -->
 
 Onto this approach I’d add in-page TOC links to both the section index page and each of the pages within, per Heydon’s advice and gov.uk.
 

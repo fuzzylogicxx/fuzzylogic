@@ -3,13 +3,13 @@ date: 2019-04-08T14:55:29Z
 title: 'Don’t set cursor: pointer on buttons'
 description: 'It’s best to reserve cursor: pointer for links'
 tags:
+- note
 - pointer
 - cursor
 - links
 - buttons
 - how-to
 - accessibility
-- note
 noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''

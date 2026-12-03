@@ -3,6 +3,7 @@ date: 2022-05-15T11:42:39Z
 title: Layering elements with Grid rather than positioning
 description: Thoughts on Stephanie Eckles’ brilliant grid-based layering utilities
 tags:
+- entry
 - css
 - positioning
 - css-grid
@@ -23,6 +24,8 @@ A while back I bookmarked Michelle Barker’s [CSS Grid based overlay technique]
 Stephanie’s component is feature-packed and opinionated to the extent that it took me a while to understand all the moving parts. So for simplicity I’ve created a pared-back version on CodePen: see [Layering utility with CSS Grid](https://codepen.io/fuzzylogicx/pen/XWZNqqo).
 
 While Michelle’s utility kept the markup really simple with the container doubling-up as the first visual “layer in the cake”, I think for flexibility and robustness I prefer Stephanie’s approach where the container only serves to set the aspect ratio, with the _layers_ represented by two or more child elements.
+
+<!-- excerpt -->
 
 ## Layering text upon images
 

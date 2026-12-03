@@ -4,6 +4,7 @@ title: Rutger Hauer R.I.P.
 description: Farewell Rutger Hauer; famous for his roles in Bladerunner, The Hitcher
   and the Guinness ads.
 tags:
+- note
 - ninja
 - obituary
 - movies

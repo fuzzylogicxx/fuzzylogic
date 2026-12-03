@@ -2,8 +2,8 @@
 date: 2021-08-13T15:18:22Z
 title: How to use JavaScript Template Literals
 description: ''
-tags: []
-noteWithTitle: false
+tags: [note]
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

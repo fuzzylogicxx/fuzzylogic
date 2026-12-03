@@ -3,8 +3,8 @@ date: 2019-07-13T08:50:56Z
 title: Freezing the final frame with animation-fill-mode
 description: ''
 tags:
-- til
 - note
+- til
 - animation
 noteWithTitle: true
 linkTarget: ''

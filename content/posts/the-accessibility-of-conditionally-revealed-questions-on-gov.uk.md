@@ -4,11 +4,11 @@ title: The accessibility of conditionally revealed questions (on GOV.UK)
 description: GOV.UK’s research on the conditional reveal pattern in forms suggests
   we Keep It Simple
 tags:
+- link
 - forms
 - development
 - web
 - accessibility
-- link
 noteWithTitle: false
 linkTarget: https://accessibility.blog.gov.uk/2021/09/21/an-update-on-the-accessibility-of-conditionally-revealed-questions/
 mainImage.url: ''

@@ -45,6 +45,8 @@ One wee thought before we dig in: I’m finding that I’m buying from Bandcamp 
 
 <p>OK, enough pontificating – here’s the music.</p>
 
+<!-- excerpt -->
+
 ## Nat Birchall meets Al Breadwinner - Upright Living
 
 Real nice roots reggae and dub instrumentals from sunny Manchester. Mr Birchall is, by all accounts, an amazing musician, and in Al Breadwinner on drums and Vin Gordon on trumpet he’s assembled a stellar band. When I first heard this I thought it was some vintage Augustus Pablo so it was funny to find out that it was in fact made in 2020 in Stockport.

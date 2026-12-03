@@ -3,6 +3,7 @@ date: 2022-03-09T17:08:12Z
 title: 'SVG: collected tips'
 description: I find some SVG concepts confusing so have gathered some useful tips
 tags:
+- entry
 - svg
 noteWithTitle: false
 linkTarget: ''
@@ -17,6 +18,8 @@ draft: false
 
 ---
 SVG is an amazing technology which I regularly use for icons and occasionally for logos and illustrations. I’ve also dipped my toe into animated SVG. But if I’m honest I still find some SVG concepts confusing so I’ve gathered some useful tips here for future reference. Note: this is a living document which I’ll expand over time.
+
+<!-- excerpt -->
 
 ## Table of contents
 

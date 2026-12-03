@@ -12,6 +12,8 @@ Over the course of 2018 I’ve been trying to get the hang of [CSS Grid](https:/
 
 I’d already become fairly adept at using [Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout) – a game-changing responsive layout technology which I love – but the prevailing wisdom suggested that I get with the program and learn this new system, too. At first I wondered whether I should even be using Flexbox at all any more; whether it was already old hat. After all, whereas Flexbox was essentially for laying out items in a single dimension, CSS Grid felt more _important_, being the web’s first ever purpose-built system for two-dimensional layout.
 
+<!-- excerpt -->
+
 I have to admit that learning Grid did not come easy at first. Wrapped up in this new system is a whole load of new terminology, new units of measurement and new ways of thinking. Rachel Andrew’s book [_The New CSS Layout_](https://abookapart.com/products/the-new-css-layout) had been helpful but by autumn the concepts still weren’t fully clicking with me. Nor was I totally clear on the appropriate situations to use Grid. So I limited my first production forays to small components where I felt there was less risk of things going badly wrong.
 
 A turning point came while attending Rachel Andrew’s talk [Graduating to Grid](https://aneventapart.com/news/post/graduating-to-grid-by-rachel-andrew-aea-video) in which she advised that when things start to feel complicated, remember that:

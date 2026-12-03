@@ -6,6 +6,7 @@ description: When considering using Flexbox or CSS Grid to change the visual
 date: 2021-04-27T08:21:10.275Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - order
   - tabs
   - css-grid
@@ -31,6 +32,8 @@ So, what’s the problem?
 Essentially we cause people problems when we create a disconnect between tabbing order and visual order. 
 
 Let’s dig into the detail.
+
+<!-- excerpt -->
 
 ## People browse web pages in different ways
 

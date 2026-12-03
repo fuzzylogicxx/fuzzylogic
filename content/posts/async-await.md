@@ -2,11 +2,13 @@
 date: "2019-12-14T23:49:56.471Z"
 title: Async and Await
 description: A more elegant way of handling promises
-tags: [development, javascript, asynchronous]
+tags: [entry, development, javascript, asynchronous]
 ---
 My notes and reminders for handling promises with `async` and `await` In Real Life.
 
 As I see it, the idea is to switch to using `await` when working with promise-returning, asynchronous operations (such as `fetch`) because it lends itself to more flexible and readable code.
+
+<!-- excerpt -->
 
 ## `async` functions
 

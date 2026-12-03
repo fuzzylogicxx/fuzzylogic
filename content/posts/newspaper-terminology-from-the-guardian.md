@@ -4,11 +4,11 @@ title: Newspaper Terminology (from The Guardian)
 description: The web and print are different media, however I still find some of print’s
   time-honoured terminology useful for naming things.
 tags:
+- link
 - print
 - naming
 - terminology
 - media
-- link
 linkTarget: https://image.guardian.co.uk/sys-files/Guardian/documents/2011/08/26/EducCentNewsterminology.pdf
 draft: false
 
