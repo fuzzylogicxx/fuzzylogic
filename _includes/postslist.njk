@@ -30,19 +30,6 @@
       </a>
     </footer>
     {% endif -%}
-
-    {# <footer class="stack">
-      <div class="cluster">
-        <ul class="tags">
-        {% for tag in post.data.tags %}
-          {%- if (tag != "posts") and (tag != "link") and (tag != "note") and (tag != "entry") -%}
-          {% set tagUrl %}/tags/{{ tag }}/{% endset %}
-          <li><a rel="tag" href="{{ tagUrl | url }}" class="tag">{{ tag }}</a></li>
-          {%- endif -%}
-        {% endfor %}
-        </ul>
-      </div>
-    </footer> #}
   </article>
 {% endfor %}
 </div>

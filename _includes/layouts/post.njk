@@ -1,6 +1,5 @@
 ---
 layout: layouts/base.njk
-templateClass: post-main
 ---
 {# Only include the syntax highlighter CSS on blog posts. This’ll be included with the CSS per-page bundle #}
 {%- css %}
@@ -47,7 +46,7 @@ templateClass: post-main
             {%- set isLCPImage = true -%}
             {{ content | loadFirstImageInPostSynchronously(isLCPImage) | safe }}
 
-          </div> <!-- /.e-content -->
+          </div>
 
           <footer class="prose post__footer">
             <div class="l-cluster tags">
@@ -66,7 +65,7 @@ templateClass: post-main
 
         <nav class="traverse" aria-label="Pagination">
           {%- set previousPost = collections.posts | getPreviousCollectionItem(page) %}
-          {%- if previousPost %}<a rel="prev" href="{{ previousPost.url | url }}"><span aria-hidden="true">← </span>Previous post</a></li>{% endif %}
+          {%- if previousPost %}<a rel="prev" href="{{ previousPost.url | url }}"><span aria-hidden="true">← </span>Previous post</a>{% endif %}
           {%- set nextPost = collections.posts | getNextCollectionItem(page) %}
           {%- if nextPost %}<a rel="next" href="{{ nextPost.url | url }}">Next post<span aria-hidden="true"> →</span></a>{% endif %}
         </nav>

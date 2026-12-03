@@ -967,12 +967,6 @@
       --opentype-case: on;
     }
 
-    /* Individual article header
-    (heading + meta info) */
-    /* .post__header {
-      margin-block-start: 0;
-    } */
-
     .post__meta {
       margin-block-start: 0;
       display: flex;
@@ -1058,10 +1052,6 @@
       /* https://every-layout.dev/layouts/stack/#the-solution ("Exceptions" section) */
       --flow-gap: var(--space-l, 1rem);
     }
-
-    /* h1.p-name {
-       margin-top: var(--space-3xs);
-    } */
 
     .direct-link {
       text-decoration: none;
