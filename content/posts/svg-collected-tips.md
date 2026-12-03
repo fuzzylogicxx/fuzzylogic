@@ -3,6 +3,7 @@ date: 2022-03-09T17:08:12Z
 title: 'SVG: collected tips'
 description: I find some SVG concepts confusing so have gathered some useful tips
 tags:
+- entry
 - svg
 noteWithTitle: false
 linkTarget: ''

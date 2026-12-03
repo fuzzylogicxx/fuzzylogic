@@ -12,7 +12,6 @@ tags:
 - css
 - html
 - anchor
-- link
 - buttons
 - accessibility
 noteWithTitle: false

@@ -3,12 +3,13 @@ date: 2023-02-18T10:33:25Z
 title: Native CSS Nesting
 description: CSS nesting is here and looks pretty straightforward
 tags:
+- note
 - sass
 - nesting
 - web
 - css
 - browsers
-noteWithTitle: false
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

@@ -5,6 +5,7 @@ noteWithTitle: false
 linkTarget: https://clagnut.com/blog/2433/
 date: 2024-12-26T21:37
 tags:
+  - link
   - web
   - typography
 ---

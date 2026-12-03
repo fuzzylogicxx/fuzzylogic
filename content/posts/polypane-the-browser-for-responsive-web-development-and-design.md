@@ -3,11 +3,11 @@ date: 2019-07-04T11:23:16Z
 title: 'Polypane: The browser for responsive web development and design'
 description: Polypane is a browser built specifically for developing responsive websites.
 tags:
+- link
 - responsive-design
 - browsers
 - development
 - web
-- link
 noteWithTitle: false
 linkTarget: https://polypane.rocks/
 mainImage.url: ''

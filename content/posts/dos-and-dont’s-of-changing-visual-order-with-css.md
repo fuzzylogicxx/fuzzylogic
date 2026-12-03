@@ -6,6 +6,7 @@ description: When considering using Flexbox or CSS Grid to change the visual
 date: 2021-04-27T08:21:10.275Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - order
   - tabs
   - css-grid

@@ -4,12 +4,12 @@ title: Stuffing the front end
 description: Ohio-based developer Bridget Stewart recommends fully considering the
   problem before overloading the front-end with a framework
 tags:
+- link
 - lean
 - performance
 - javascript
 - frontend
 - vue
-- link
 noteWithTitle: false
 linkTarget: https://www.bridgestew.com/journal/stuffing-the-front-end/
 mainImage.url: ''

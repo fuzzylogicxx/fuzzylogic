@@ -3,7 +3,7 @@ date: 2022-07-20T21:30:35Z
 title: Thoughts on The 15-Minute City (the book and the concept)
 description: I really enjoyed The 15 Minute City by Natalie Whittle and have been
   thinking about since
-tags: []
+tags: [entry]
 noteWithTitle: false
 linkTarget: ''
 mainImage.url: ''

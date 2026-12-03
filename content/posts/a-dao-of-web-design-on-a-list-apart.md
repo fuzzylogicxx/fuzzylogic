@@ -4,6 +4,7 @@ title: A Dao of Web Design (on A List Apart)
 description: John Allsopp’s classic article in which he looks at the medium of web
   design through the prism of the Tao Te Ching.
 tags:
+- link
 - design
 - development
 - web

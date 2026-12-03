@@ -2,8 +2,8 @@
 date: 2023-01-15T23:35:24Z
 title: Toast
 description: ''
-tags: []
-noteWithTitle: false
+tags: [note]
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

@@ -3,6 +3,7 @@ date: 2019-07-23T12:17:00Z
 title: Flickity – touch, responsive, flickable carousels
 description: A nice looking slider/carousel library from David DeSandro
 tags:
+- link
 - html
 - carousel
 - development

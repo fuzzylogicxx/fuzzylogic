@@ -1,9 +1,10 @@
 ---
 title: Venice, February 2025
 description: Weekend trip to a special city
-noteWithTitle: false
+noteWithTitle: true
 date: 2025-02-13T20:32
 tags:
+  - note
   - travel
   - holiday
   - italy

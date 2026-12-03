@@ -4,6 +4,7 @@ title: Design Systems should avoid “God components” and Swiss Army Knives
 description: Bloated components are problematic; laser-focused components are reusable
   and flexible
 tags:
+- entry
 - scope
 - components
 - language

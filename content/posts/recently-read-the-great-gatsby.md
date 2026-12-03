@@ -1,9 +1,10 @@
 ---
 title: "Recently read: The Great Gatsby"
 description: "I’ve just read F. Scott Fitzgerald’s classic, old sport"
-noteWithTitle: false
+noteWithTitle: true
 date: 2025-03-14T16:51
 tags:
+  - note
   - books
   - the-american-dream
 ---

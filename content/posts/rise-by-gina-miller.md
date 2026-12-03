@@ -4,6 +4,7 @@ description: I’ve just finished reading Rise by Gina Miller
 date: 2018-10-30T16:13:11.546Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - brexit
   - article-50
   - racism

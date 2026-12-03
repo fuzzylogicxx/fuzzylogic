@@ -5,6 +5,7 @@ noteWithTitle: true
 pageSpecificRobotsDirective: noindex, nofollow
 date: 2024-09-01T12:08
 tags:
+  - entry
   - whisky
   - friends
   - rum

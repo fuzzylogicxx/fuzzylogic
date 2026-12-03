@@ -3,6 +3,7 @@ date: 2021-12-07T09:17:00.000+00:00
 title: Resources for learning front-end web development
 description: Resources for learning front-end web development
 tags:
+- entry
 - course
 - javascript
 - css

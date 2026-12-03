@@ -2,7 +2,7 @@
 date: 2023-01-14T19:33:42.000+00:00
 title: A copy to clipboard component
 description: ''
-tags: []
+tags: [entry]
 noteWithTitle: false
 linkTarget: ''
 mainImage.url: ''

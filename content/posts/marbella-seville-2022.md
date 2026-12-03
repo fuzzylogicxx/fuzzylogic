@@ -2,8 +2,8 @@
 date: 2022-04-19T12:24:55Z
 title: Marbella and Seville 2022
 description: ''
-tags: []
-noteWithTitle: false
+tags: [note]
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

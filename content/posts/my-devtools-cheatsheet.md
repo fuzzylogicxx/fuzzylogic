@@ -5,6 +5,7 @@ description: Useful Browser DevTools tips, tricks and keyboard shortcuts for my
 date: 2020-12-13T12:25:28.545Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - browsers
   - dev-tools
   - inspector

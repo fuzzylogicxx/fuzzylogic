@@ -4,11 +4,13 @@ description: How to use custom web fonts in a way that works across different br
 date: 2018-11-27T13:14:00.000Z
 mainImage.isAnchor: false
 tags:
+  - note
   - fonts
   - web-fonts
   - typography
   - how-to
 draft: false
+noteWithTitle: true
 ---
 These days, whenever I’m about to use a web font on a new site I generally find myself running a google search for the latest “definitive `@font-face` syntax” that covers all modern browser/device needs.
 

@@ -3,9 +3,10 @@ date: 2021-07-15T07:25:58Z
 title: Favourite Netlify resources
 description: ''
 tags:
+- note
 - how-to
 - netlify
-noteWithTitle: false
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

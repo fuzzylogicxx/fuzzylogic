@@ -4,6 +4,7 @@ title: How to debug event listeners with your browser’s developer tools (on Go
   Things)
 description: How to debug event listeners in your browser dev tools
 tags:
+- link
 - dev-tools
 - chrome
 - browsers
@@ -11,7 +12,6 @@ tags:
 - javascript
 - events
 - debug
-- link
 noteWithTitle: false
 linkTarget: https://gomakethings.com/how-to-debug-event-listeners-with-your-browsers-developer-tools/
 mainImage.url: ''

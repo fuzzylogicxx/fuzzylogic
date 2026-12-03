@@ -4,6 +4,7 @@ title: Design Engineering, on the Clearleft Podcast
 description: Clearleft discuss how Design Engineering addresses the need to “finesse
   the overlaps/gaps” between design and the realisation of that design in engineering
 tags:
+- link
 - frontend
 - design-engineering
 - engineering
@@ -11,7 +12,6 @@ tags:
 - adactio
 - clearleft
 - podcast
-- link
 noteWithTitle: false
 linkTarget: https://podcast.clearleft.com/season03/episode02/
 mainImage.url: ''

@@ -5,6 +5,7 @@ description: A quick explainer of what each of three HTML5 Observer APIs do and
 date: 2021-04-17T12:39:22.441Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - observer
   - api
   - html5

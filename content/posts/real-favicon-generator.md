@@ -5,6 +5,7 @@ description: A tool which helps you navigate the minefield of serving appropriat
 date: 2019-08-05T10:53:00Z
 mainImage.isAnchor: false
 tags:
+- link
 - development
 - web
 - html

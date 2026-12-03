@@ -5,6 +5,7 @@ description: My Ruby and Rails Cheatsheet
 date: 2019-12-13T15:07:34.165Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - ruby
   - rails
   - web

@@ -5,6 +5,7 @@ description: Subsetting fonts makes them quicker to download. Here’s how I use
 date: 2021-03-07T11:14:27.659Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - fonts
   - web-fonts
   - typography

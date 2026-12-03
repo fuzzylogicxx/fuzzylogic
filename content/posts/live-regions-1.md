@@ -2,7 +2,7 @@
 date: 2023-01-15T21:59:57Z
 title: Live regions
 description: ''
-tags: []
+tags: [entry]
 noteWithTitle: false
 linkTarget: ''
 mainImage.url: ''

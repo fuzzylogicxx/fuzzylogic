@@ -3,11 +3,12 @@ date: 2022-11-08T09:12:33Z
 title: The “how web requests work” interview question
 description: Answer to a typical tech interview question
 tags:
+- note
 - request
 - http
 - web
 - interviews
-noteWithTitle: false
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

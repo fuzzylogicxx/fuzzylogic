@@ -3,6 +3,7 @@ title: How to hide elements on a web page
 description: How and why we might hide elements from different browsing contexts
 date: 2020-10-08T10:58:00.000+00:00
 tags:
+- entry
 - development
 - accessibility
 - how-to

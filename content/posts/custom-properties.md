@@ -4,6 +4,7 @@ description: Custom Properties
 date: 2021-01-24T15:53:42.364Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - web
   - development
   - html

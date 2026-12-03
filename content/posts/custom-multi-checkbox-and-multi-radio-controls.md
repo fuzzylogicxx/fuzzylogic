@@ -4,9 +4,9 @@ title: Custom multi-checkbox and multi-radio controls
 description: At work, we’ve had a design request to create some custom controls and
   here I consider our approach
 tags:
+- entry
 - accessibility
 - affordance
-- entry
 - forms
 - html
 - css

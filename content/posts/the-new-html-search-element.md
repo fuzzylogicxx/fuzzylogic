@@ -4,10 +4,10 @@ title: The new HTML search element
 description: The search element is a native HTML element for creating a search landmark
   (rather than for creating a search input)
 tags:
+- entry
 - progressive-enhancement
 - html
 - search
-- entry
 - accessibility
 noteWithTitle: false
 linkTarget: ''

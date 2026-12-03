@@ -4,12 +4,12 @@ title: Testing ES modules with Jest
 description: A few troubleshooting tips to allow Jest to be able to work with ES modules
   without Babel
 tags:
+- note
 - testing
 - development
 - web
 - javascript
-- note
-noteWithTitle: false
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

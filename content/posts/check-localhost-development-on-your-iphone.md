@@ -3,9 +3,9 @@ date: 2019-03-26T21:10:57Z
 title: Check localhost development on your iPhone
 description: Check localhost development on your iPhone
 tags:
+- link
 - iphone
 - development
-- link
 noteWithTitle: false
 linkTarget: https://medium.com/@wiekatz/testing-web-applications-running-on-localhost-with-an-iphone-7db6258b8f2
 mainImage.url: ''

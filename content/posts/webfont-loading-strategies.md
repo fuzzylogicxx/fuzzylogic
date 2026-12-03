@@ -5,6 +5,7 @@ description: I’ve been experimenting with different font loading approaches on
 date: 2019-09-02T19:15:40.105Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - fonts
   - web-fonts
   - css

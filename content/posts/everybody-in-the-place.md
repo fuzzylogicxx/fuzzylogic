@@ -8,6 +8,7 @@ mainImage:
   aspectRatioWidth: 160
   aspectRatioHeight: 90
 tags:
+- link
 - history
 - sociology
 - techno
@@ -16,7 +17,6 @@ tags:
 - acid-house
 - rave
 - music
-- link
 draft: false
 linkTarget: https://www.bbc.co.uk/programmes/m000777d
 ---

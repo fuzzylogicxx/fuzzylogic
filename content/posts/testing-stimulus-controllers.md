@@ -5,6 +5,7 @@ description: Stimulus JS is great but doesn’t provide any documentation for
 date: 2020-02-06T23:47:51.548Z
 mainImage.isAnchor: false
 tags:
+  - note
   - web
   - development
   - stimulus
@@ -12,6 +13,7 @@ tags:
   - testing
   - jest
 draft: false
+noteWithTitle: true
 ---
 Stimulus JS is great but doesn’t provide any documentation for testing controllers, so here’s some of my own that I’ve picked up.
 

@@ -4,6 +4,7 @@ description: From Amazon, to Hive, to Bookshop
 date: 2020-11-26T21:08:49.210Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - bookshop
   - hive
   - independent

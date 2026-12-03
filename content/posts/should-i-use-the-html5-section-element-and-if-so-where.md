@@ -3,6 +3,7 @@ date: 2021-08-05T20:08:02Z
 title: 'Should I use the HTML5 section element and if so, where? '
 description: A rule-of-thumb for using the HTML section element
 tags:
+- entry
 - aria
 - region
 - roles

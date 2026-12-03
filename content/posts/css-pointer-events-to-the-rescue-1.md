@@ -4,6 +4,7 @@ title: CSS pointer-events to the rescue
 description: Something to try when click or tap fails due to elements positioned on
   top of elements
 tags:
+- note
 - troubleshooting
 noteWithTitle: true
 linkTarget: ''

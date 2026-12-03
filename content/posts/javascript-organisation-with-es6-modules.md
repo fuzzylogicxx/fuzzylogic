@@ -4,6 +4,8 @@ description: JavaScript organisation with ES6 modules
 date: 2019-12-05T21:45:00.000Z
 mainImage.isAnchor: false
 draft: true
+tags:
+- entry
 ---
 It’s beneficial for any non-trivially sized JavaScript codebase to be organised into small, maintainable “modules” rather than monolithic files. To date, though, the ability to write JavaScript which includes other JS code on-demand (y’know, using `import` or `require`) has been confined to non-browser contexts with Node.js and web applications which include a _bundler_ with a transpilation step that compiles ES6 `import` and `export` down to ES5 code a web browser can work with. 
 

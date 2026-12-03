@@ -4,7 +4,6 @@ title: Should I use a button or a link?
 description: A decision-tree to make better decisions regarding buttons and links
 tags:
 - entry
-- link
 - buttons
 - development
 - design

@@ -3,7 +3,7 @@ date: 2022-06-29T09:32:18Z
 title: Using accessibility literacy to counter accessibility ignorance, by Devon Persing
 description: Devon Persing of the University of Michigan introduces the idea of accessibility
   literacy
-tags: []
+tags: [link]
 noteWithTitle: false
 linkTarget: https://devonpersing.netlify.app/posts/using-accessibility-literacy-to-counter-accessibility-ignorance/
 mainImage.url: ''

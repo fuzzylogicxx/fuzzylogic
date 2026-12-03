@@ -4,12 +4,12 @@ title: gap versus margin in CSS
 description: gap is seriously handy but there are still cases where margin might be
   preferential
 tags:
+- entry
 - css
 - margin
 - gap
 - development
 - web
-- entry
 noteWithTitle: false
 linkTarget: ''
 mainImage.url: ''

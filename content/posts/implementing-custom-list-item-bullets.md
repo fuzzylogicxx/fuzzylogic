@@ -2,8 +2,8 @@
 date: 2022-05-26T20:26:33Z
 title: Implementing custom list item bullets
 description: ''
-tags: []
-noteWithTitle: false
+tags: [note]
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

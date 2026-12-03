@@ -4,11 +4,12 @@ title: Does a “Copy to clipboard” UI require an input element?
 description: A look into why Copy to clipboard components are often designed and built
   a certain (maybe outdated) way
 tags:
+- note
 - forms
 - input
 - accessibility
 - html
-noteWithTitle: false
+noteWithTitle: true
 linkTarget: ''
 mainImage.url: ''
 mainImage.alt: ''

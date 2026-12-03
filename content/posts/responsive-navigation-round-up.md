@@ -4,6 +4,7 @@ description: Various approaches to tackling responsive navigation
 date: 2021-05-09T17:27:50.490Z
 mainImage.isAnchor: false
 tags:
+  - entry
   - navigation
   - html
   - css
