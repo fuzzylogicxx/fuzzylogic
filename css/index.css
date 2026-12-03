@@ -929,7 +929,7 @@
     It spans many (mostly empty) rows so that its height is spread across them rather than
     stretching the paragraphs. The figure keeps its place in the source, so the reading order is unchanged */
     @container (min-width: 73rem) {
-      .post .e-content:has(> figure .img-portrait) {
+      .post:not(.post--summary) > .post__content:has(> figure .img-portrait) {
         grid-column: 2 / -1;
         display: grid;
         grid-template-columns: minmax(0, var(--measure)) minmax(0, 1fr);
