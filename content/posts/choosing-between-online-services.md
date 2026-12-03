@@ -22,6 +22,8 @@ A [recent issue of the dConstruct newsletter](https://tinyletter.com/clearleft/l
 
 [Clearleft](https://clearleft.com/) produce an excellent regular technology-based newsletter – [dConstruct](https://tinyletter.com/clearleft) – to which I heartily recommend subscribing.
 
+<!-- excerpt -->
+
 A recent issue compared online services in the [gig economy](https://www.bbc.co.uk/news/business-389300480) – such as Uber, Deliveroo and AirBnB – plus music services Spotify and Bandcamp, and considered the relative ethics of each with respect to the extent they exploit the sellers in their “marketplace”. For example, which services let the seller set the price? AirBnB do, and so do Bandcamp. But not so Uber and Spotify.
 
 The success of services like Bandcamp – which is far more profitable to lesser-known producers than the likes of Spotify – show that we don’t need to follow the crowd and can make better choices about the online services we use.

@@ -20,6 +20,8 @@ I really enjoyed [The 15 Minute City](https://uk.bookshop.org/books/the-15-minut
 
 It presents the idea of modern cities in which residents can reach everything they need – shopping, work, school, green space, transport, exercise, culture etc – within 15 minutes on foot or by bike.
 
+<!-- excerpt -->
+
 This idea is already working (or making good progress) in cities like Amsterdam and Paris.
 
 And during periods of restriction during the Covid-19 pandemic it’s a way of life that people around the world have been forced to try.

@@ -5,8 +5,9 @@ import test from 'node:test';
 import matter from 'gray-matter';
 
 // Post lists show the text before <!-- excerpt --> with a "Continue reading" link
-// (see postslist.njk). A long post with subheadings needs one, or its structure
-// gets squeezed into a list item. Drafts are skipped because they are unfinished.
+// (see postslist.njk). A long entry needs one, or the whole post prints in the
+// list, and so does any long post with subheadings, or its structure gets squeezed
+// into a list item. Drafts are skipped because they are unfinished.
 const MARKER = '<!-- excerpt -->';
 const LONG_POST_WORDS = 300;
 const MAX_EXCERPT_WORDS = 200;
@@ -40,6 +41,7 @@ const posts = fs
     const markerOffset = content.indexOf(MARKER);
     return {
       file,
+      isEntry: Array.isArray(data.tags) && data.tags[0] === 'entry',
       draft: data.draft === true,
       words: wordCount(content),
       headingOffset: firstSubheadingOffset(content),
@@ -51,11 +53,13 @@ const posts = fs
 
 const failing = (predicate) => posts.filter(predicate).map((post) => post.file);
 
-test('a long post with subheadings has an excerpt', () => {
+test('a long entry, or a long post with subheadings, has an excerpt', () => {
   assert.deepEqual(
     failing(
       (post) =>
-        post.words > LONG_POST_WORDS && post.headingOffset >= 0 && post.markerOffset < 0,
+        post.words > LONG_POST_WORDS &&
+        (post.isEntry || post.headingOffset >= 0) &&
+        post.markerOffset < 0,
     ),
     [],
   );

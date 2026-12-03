@@ -6,6 +6,8 @@ tags: [entry, development, svg, css, viewbox, current-color, aria]
 ---
 A while back I read [a great SVG icon tip from Andy Bell](https://twitter.com/andybelldesign/status/1098915626050117633) which I’d been meaning to try and finally did so today. Andy recommended that for icons with text labels we set the `width` and `height` of the icons to `1em` since that will size them proportionately to the adjacent text and additionally lets us use `font-size` to make any further sizing tweaks.
 
+<!-- excerpt -->
+
 As [previously mentioned](https://fuzzylogic.me/thoughts/grey-scales-something-fishy-with-svg), I’ve recently been working on my SVG skills.
 
 Andy Bell’s SVG icon-sizing technique is really clever and feels like it adds lots of flexibility and future-friendliness so I was keen to try it out.

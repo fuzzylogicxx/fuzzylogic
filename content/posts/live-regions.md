@@ -18,6 +18,8 @@ draft: true
 
 Anda asked for some thoughts regarding a “copy to clipboard” component. It set my mind racing. It’s a great example of where a component being “physically small” probably leads folks to think it’d be quick and easy to create but in reality to build it responsibly requires a disproportionate amount of thinking! (Another way of saying this: [the smaller the pattern is, the easier to overlook the complex needs](https://adrianroselli.com/2020/01/defining-toast-messages.html#comment-186754))
 
+<!-- excerpt -->
+
 My WIP pen [https://codepen.io/fuzzylogicx/pen/YzjxXjr/77d5d7fc91df8413a26848d6cbba2e8a?editors=1111](https://codepen.io/fuzzylogicx/pen/YzjxXjr/77d5d7fc91df8413a26848d6cbba2e8a?editors=1111 "https://codepen.io/fuzzylogicx/pen/YzjxXjr/77d5d7fc91df8413a26848d6cbba2e8a?editors=1111")
 
 If doing it as a Web Component, some references:

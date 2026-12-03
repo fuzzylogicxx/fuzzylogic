@@ -14,7 +14,9 @@ tags:
 ---
 It’s been great to have a change of scenery, a wee bit of sun and some downtime.
 
-I caught up on some listening: [Cillian Murphy on Desert Island Discs](https://www.bbc.co.uk/programmes/m001w72b), Jon Ronson’s [Things Fall Apart](https://www.bbc.co.uk/sounds/brand/m0011cpr), [Adam Buxton interviewing George Monbiot](https://www.adam-buxton.co.uk/podcasts/rhwkafw2z2x3xe6-6ysb3-pfp9n-6xxa2-jnpn5-2cacw) (I’ve since resolved to buy Monbiot’s book _Regenesis_) and some excellent Gilles Petersen shows, firstly in interview with Michael Franks and secondly an amazing [feature on J Dilla with Pete from BBE](https://www.mixcloud.com/musiclover1980/gilles-peterson-2024-02-10-pete-bbe-on-j-dilla/). The latter includes a lovely old mixtape from Dilla. I love how he just roughly chopped in the main hooks of tunes in a way that’s low on polish and high on fun. 
+I caught up on some listening: [Cillian Murphy on Desert Island Discs](https://www.bbc.co.uk/programmes/m001w72b), Jon Ronson’s [Things Fall Apart](https://www.bbc.co.uk/sounds/brand/m0011cpr), [Adam Buxton interviewing George Monbiot](https://www.adam-buxton.co.uk/podcasts/rhwkafw2z2x3xe6-6ysb3-pfp9n-6xxa2-jnpn5-2cacw) (I’ve since resolved to buy Monbiot’s book _Regenesis_) and some excellent Gilles Petersen shows, firstly in interview with Michael Franks and secondly an amazing [feature on J Dilla with Pete from BBE](https://www.mixcloud.com/musiclover1980/gilles-peterson-2024-02-10-pete-bbe-on-j-dilla/). The latter includes a lovely old mixtape from Dilla. I love how he just roughly chopped in the main hooks of tunes in a way that’s low on polish and high on fun.
+
+<!-- excerpt -->
 
 Also on the headphones were _The Smile_ – both their [6 Music Artists in residence sessions](https://www.bbc.co.uk/programmes/m001whx3) and their new album _Wall of Eyes_ which is great.
 

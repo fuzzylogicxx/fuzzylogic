@@ -29,6 +29,8 @@ Currently I think Adrian Roselli’s is the best compromise of Heydon’s sugges
 
 If I felt it was better (or as good but with better JS or more flexible) I could use Chris F’s houdini for the button rather than Adrian‘s button.
 
+<!-- excerpt -->
+
 Onto this approach I’d add in-page TOC links to both the section index page and each of the pages within, per Heydon’s advice and gov.uk.
 
 The last link in the chain for me is to see if it’s (ever) OK to have hover-based submenu toggling and if it is, how best to implement.

@@ -24,6 +24,8 @@ We likely have goals such as the following:
 - provide a good experience for users on slow connections.
 - while favouring FOUT over FOIT, take care to minimise jarring reflows.
 
+<!-- excerpt -->
+
 Browser support is also a factor. For example `font-display: swap` seems like a great option however as Chris Ferdinandi pointed out in [_Why use the vanilla JS fontfaceset.load method instead of CSS font-display: swap_](https://gomakethings.com/why-use-the-vanilla-js-fontfaceset.load-method-instead-of-the-css-font-display-swap-property/) it doesn’t have comprehensive mobile support. Since mobile users are regularly on slower connections they are likely to be hit hard by load times incurred due to custom fonts, therefore a solution which doesn’t cater to them is less attractive.
 
 I tend to go for [FOUT with a class](https://www.zachleat.com/web/comprehensive-webfonts/#fout-class)—an approach that is reliable and good enough for most use cases. The idea is to use JavaScript to detect when a font has loaded successfully, and only then add a `fonts-loaded` class to the HTML element causing CSS scoped to that class to take effect. To date I’ve handled the detection using [Bram Stein’s Font Face Observer](https://github.com/bramstein/fontfaceobserver) to benefit from greater browser support (it handles IE) than I’d get using the native `FontFaceSet.load()` however I expect to gravitate toward the [native API solution](https://gomakethings.com/a-modern-font-loading-strategy-with-the-vanilla-js-fontfaceset.load-method/) soon.

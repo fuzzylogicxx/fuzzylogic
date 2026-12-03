@@ -12,6 +12,8 @@ tags:
 ---
 I watched Netflix’s documentary [The Social Dilemma](https://www.netflix.com/gb/title/81254224) the other night. It’s been generating a bit of a buzz, and its subject matter – the effects of social media – is one I’m generally interested in. However, I wasn’t a fan.
 
+<!-- excerpt -->
+
 While I totally agree with the sentiment that Facebook and Google (amongst others) don’t act in our best interests, there were more than a few aspects of this film that didn’t sit quite right. 
 
 Firstly, Netflix themselves are no angels (their CEO once said “sleep is our main competitor”) so for them to suddenly dress this up as “breaking news”, act as heroic whistleblower then make it all sexy with that typically shiny Netflix aesthetic, felt really disingenuous and nasty. 

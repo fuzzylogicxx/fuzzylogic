@@ -13,6 +13,8 @@ I’m starting 2024 as I mean to continue – by seeing and hanging out with fri
 
 After meeting at Waverley and grabbing a quick coffee and bite, we headed to the Scottish National Gallery on The Mound. Tom was keen to see the [Turner watercolours exhibition](https://www.nationalgalleries.org/exhibition/turner-january) which is on every January – apparently the ideal time of year to best show off the works. I probably wouldn’t have visited this unprompted but I’m glad I did. My favourites were perhaps [The Falls of Clyde](https://www.nationalgalleries.org/art-and-artists/19242?collection=46&artwork=37) and [Lake Albano](https://www.nationalgalleries.org/art-and-artists/19238?collection=46&artwork=10).
 
+<!-- excerpt -->
+
 From there we made the short walk to Cockburn Street and into an old haunt, [Underground Solush’n](https://undergroundsolushn.com/), for some record shopping. I got a few, with the pick being the album [Flying Wig by Devendra Banhart](https://devendrabanhart.bandcamp.com/album/flying-wig).
 
 Next stop was St Andrew’s Square for a saunter around the menswear floor in Harvey Nichols. Neither of us were in the market for anything in particular but still it was nice to browse their sale including coats by Copenhagen-based brand [NN.07](https://www.nn07.com/en/uk/) as sported by Jeremy Allen White in [The Bear](https://m.imdb.com/title/tt14452776/). 
