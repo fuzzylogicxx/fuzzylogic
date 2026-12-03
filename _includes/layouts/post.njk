@@ -49,13 +49,13 @@ layout: layouts/base.njk
           </div>
 
           <footer class="post__footer prose">
-            <div class="l-cluster tags">
+            <div class="tags l-cluster">
               <p>Filed under:</p>
               <ul role="list" class="l-cluster">
               {% for tag in tags %}
                 {%- if (tag != "posts") and (tag != "link") and (tag != "note") and (tag != "entry") -%}
                 {% set tagUrl %}/tags/{{ tag }}/{% endset %}
-                <li><a rel="tag" href="{{ tagUrl | url }}" class="tags__tag">{{ tag }}</a></li>
+                <li class="tags__item"><a rel="tag" href="{{ tagUrl | url }}" class="tags__link">{{ tag }}</a></li>
                 {%- endif -%}
               {% endfor %}
               </ul>
