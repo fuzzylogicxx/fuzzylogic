@@ -27,8 +27,9 @@
     {% if (post.page.excerpt) -%}
     <footer>
       {#- The title link is the entry's permalink when it is shown; otherwise this link is -#}
-      <a href="{{ post.url | url }}"{% if not showsTitle %} rel="bookmark" class="u-url"{% endif %}>
-        Continue reading <span class="u-visually-hidden">“{{ post.data.title }}”</span>
+      <a class="text-icon-pair{% if not showsTitle %} u-url{% endif %}" href="{{ post.url | url }}"{% if not showsTitle %} rel="bookmark"{% endif %}>
+        <span>Continue reading <span class="u-visually-hidden">“{{ post.data.title }}”</span></span>
+        <svg class="text-icon-pair-icon" aria-hidden="true" focusable="false" width="1em" height="1em"><use xlink:href="#icon-arrow-right"></use></svg>
       </a>
     </footer>
     {% endif -%}

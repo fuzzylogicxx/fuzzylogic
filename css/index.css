@@ -313,7 +313,7 @@
       regardless of what that next element is and what type of
       container/pattern the h1 is in */
       & + * {
-        margin-block-start: var(--space-l);
+        margin-block-start: var(--space-m-l);
       }
     }
 
@@ -860,12 +860,12 @@
   @layer components {
     /* Lists of articles */
     .post-list__item {
-      padding-top: var(--space-l);
+      padding-top: var(--space-m);
       border-top: var(--border-thin) solid var(--color-grey-mid);
     }
 
     .post-list__item + .post-list__item {
-      margin-top: var(--space-xl);
+      margin-top: var(--space-l);
     }
 
     /* Close the list with a divider only when pagination links follow it */
@@ -1017,6 +1017,7 @@
       .post__meta {
         flex-direction: column;
         align-items: flex-start;
+        gap: var(--space-3xs-2xs);
       }
 
       .post__type {
@@ -1125,7 +1126,8 @@
         But local server software sometimes injects script elements above
         and if the parent has a .flow class then the combination would give the header a margin we don’t want. */
       /* margin: 0; */
-      padding: var(--space-m) var(--space-s);
+      padding: var(--space-s) var(--space-s) var(--space-xs-s);
+      border-bottom: var(--border-thin) solid var(--color-grey-mid);
     }
   }
 
@@ -1141,15 +1143,13 @@
 
     .primary-content__intro {
       background-color: var(--color-grey-with-hue);
-      padding: var(--space-l) var(--space-s);
+      padding: var(--space-m-l) var(--space-s);
     }
 
     .primary-content__body {
-      padding: var(--space-s) var(--space-s) var(--space-3xl) var(--space-s);
-
-      .primary-content__intro + & {
-        padding-top: var(--space-l);
-      }
+      /* Pages and posts start with a title. It sits between the header keyline and what it
+        introduces, so it gets the same space above (this padding) and below (the h1 rule). */
+      padding: var(--space-m-l) var(--space-s) var(--space-3xl) var(--space-s);
     }
 
     .welcome-message {
@@ -1171,7 +1171,7 @@
       font-size: 1.7em;
       text-decoration: none;
       display: flex;
-      gap: 0.75rem;
+      gap: 0.5rem;
       align-items: center;
 
       &:hover {
@@ -1180,14 +1180,22 @@
     }
 
     .logo__mark {
-      margin-top: -0.35em;
+      /* Fluid from 52px at a 393px viewport to 64px at 1140px, which keeps the logomark
+        about 3.2 times the logotype's size, as the header had before. round() snaps it to
+        whole pixels, because the thin strokes at the logomark's edges blur when it lands
+        between pixels. */
+      width: round(clamp(3.25rem, calc(2.855rem + 1.607vw), 4rem), 1px);
     }
 
     .logo__text {
-      font-size: var(--step-1);
+      font-size: var(--step-0);
+      /* lowercase-heavy text looks high when its cap-height is centred on the logomark */
+      position: relative;
+      inset-block-start: 0.25em;
+      letter-spacing: -0.01em;
       /* font-size: 0.8em;
       margin-block-start: 14px;
-      letter-spacing: -0.0125em; */
+       */
     }
   }
 

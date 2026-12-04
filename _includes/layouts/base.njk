@@ -231,7 +231,12 @@
       <div class="l-center l-center--wrapper">
         <div class="l-cluster l-cluster--space-between">
           <a href="{{ '/' | url }}" class="logo">
-            <svg class="logo__mark" aria-hidden="true" focusable="false" width="2.125em" viewBox="0 0 185 186.5" xmlns="http://www.w3.org/2000/svg">
+            {#- The width attribute is a fallback for the fluid width set on .logo__mark in css/index.css,
+              for when that CSS is not loaded yet, fails to load or is not understood. It also stops the
+              logomark growing wildly in those cases. Keep it equal to the smallest width in that CSS
+              (3.25rem, which is 52px). It is a whole number of pixels so the thin strokes at the
+              logomark's edges stay sharp. -#}
+            <svg class="logo__mark" aria-hidden="true" focusable="false" width="52" viewBox="0 0 185 186.5" xmlns="http://www.w3.org/2000/svg">
               <path fill="currentColor" d="M184.8 80.7a5.18 5.18 0 0 0-2.7-4.6L51.6.7a5 5 0 0 0-2.7-.7 5.44 5.44 0 0 0-2.7.7l-43.4 25A5.31 5.31 0 0 0 0 30.4v100.5a5.18 5.18 0 0 0 2.7 4.6l43.6 25.2a5 5 0 0 0 2.7.7 5.44 5.44 0 0 0 2.7-.7l35.5-20.5v41a5.18 5.18 0 0 0 2.7 4.6 5 5 0 0 0 2.7.7 5.44 5.44 0 0 0 2.7-.7l87-50.2a5.29 5.29 0 0 0 2.7-4.6ZM50.2 103.6a2.75 2.75 0 0 0-2.5 0 2.48 2.48 0 0 0-1.3 2.2v45.9L7.9 129.5V34.8l82 47.4v44.5Zm37.3 27.3-36 20.8v-41.6Zm-8.3-60.8L10.5 30.4 49 8.2l82 47.4-38.5 22.2Zm54.3-10.2v45.9a2.61 2.61 0 0 0 1.3 2.2 2.66 2.66 0 0 0 1.2.3 3.08 3.08 0 0 0 1.3-.3L177 85v44.5l-82 47.4V82.2Zm5 41.6V59.9l36 20.8Z" />
             </svg>
             <span class="logo__text">Fuzzy Logic <span class="u-visually-hidden">Homepage</span></span>
@@ -282,6 +287,9 @@
     <svg width="0" height="0" style="display: none;">
       <symbol id="icon-offsite" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+      </symbol>
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 12h14M12 5l7 7-7 7"></path>
       </symbol>
       <symbol id="icon-bookmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
