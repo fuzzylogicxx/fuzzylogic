@@ -313,7 +313,7 @@
       regardless of what that next element is and what type of
       container/pattern the h1 is in */
       & + * {
-        margin-block-start: var(--space-l);
+        margin-block-start: var(--space-m-l);
       }
     }
 
@@ -860,12 +860,12 @@
   @layer components {
     /* Lists of articles */
     .post-list__item {
-      padding-top: var(--space-l);
+      padding-top: var(--space-m);
       border-top: var(--border-thin) solid var(--color-grey-mid);
     }
 
     .post-list__item + .post-list__item {
-      margin-top: var(--space-xl);
+      margin-top: var(--space-l);
     }
 
     /* Close the list with a divider only when pagination links follow it */
@@ -1142,15 +1142,13 @@
 
     .primary-content__intro {
       background-color: var(--color-grey-with-hue);
-      padding: var(--space-l) var(--space-s);
+      padding: var(--space-m-l) var(--space-s);
     }
 
     .primary-content__body {
-      padding: var(--space-s) var(--space-s) var(--space-3xl) var(--space-s);
-
-      .primary-content__intro + & {
-        padding-top: var(--space-l);
-      }
+      /* Pages and posts start with a title. It sits between the header keyline and what it
+        introduces, so it gets the same space above (this padding) and below (the h1 rule). */
+      padding: var(--space-m-l) var(--space-s) var(--space-3xl) var(--space-s);
     }
 
     .welcome-message {
