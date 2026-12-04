@@ -1017,6 +1017,7 @@
       .post__meta {
         flex-direction: column;
         align-items: flex-start;
+        gap: var(--space-3xs-2xs);
       }
 
       .post__type {
