@@ -414,12 +414,11 @@
       hyphenate-limit-last: always;
 
       /* prose spacing:
-      We make the space above each element relative to the line-height of the element.
-      So an h2 will get more space above it than a p, which is appropriate.
+      Set the space above each element.
       We also allow the default spacing to be overridden via a custom property.
       */
       & > *:not(h1) + * {
-        margin-block-start: var(--prose-space, 0.5lh);
+        margin-block-start: var(--prose-space, var(--space-xs));
       }
 
       /* Reduce the space above elements that immediately follow headings
