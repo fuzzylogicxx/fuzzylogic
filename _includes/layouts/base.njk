@@ -21,111 +21,17 @@
     <link rel="canonical" href="{{ metadata.url_base }}{{ page.url }}" />
     <meta name="robots" content="{{ pageSpecificRobotsDirective or 'index, follow' }}">
 
-    {#- I render the token-related custom properties here rather than in a CSS file #}
-    {#- because the source tokens are in an 11ty data file (JSON) and #}
-    {#- I can only work with that format in a templating language (like nunjucks) file. #}
-
+    {#-
+    Here, base.njk acts as a CSS manifest, i.e. the co-ordinator for a few partials.
+    I do this in Nunjucks rather than in CSS partly due to necessity and partly for a benefit.
+    Necessity: one of the partials (tokens) needs to be an .njk file so that it can work with 11ty data/JSON.
+    Benefit: 11ty resolves everything at build time. There's no runtime cost like there would be with CSS’s `@import`.
+    #}
     {#- Add CSS to the bundle #}
-    {%- css %}
-    /* ==========================================================================
-      # CASCADE LAYERS DEFINTION
-      ========================================================================== */
-
-      /**
-      * Establish a layer order up-front, from lowest to highest priority.
-      */
-      @layer base, layouts, links, components, utilities, thirdparty;
-
-
-    /* ==========================================================================
-      # FONTS
-      ========================================================================== */
-
-      @layer base {
-        /* Sans font for body text */
-
-        /* Clever ”matching” of a system font to our custom font so as to avoid CLS,
-            using Malte’s approach and tool:
-            https://www.industrialempathy.com/perfect-ish-font-fallback/?font=Source%20Sans%20Pro */
-
-        /* Regular */
-        @font-face {
-          font-family: Source Sans Pro-fallback;
-          size-adjust: 93.75%;
-          src: local("Arial");
-          font-weight: 400;
-          font-display: swap;
-        }
-
-        @font-face {
-          font-family: Source Sans Pro;
-          src: url(/fonts/sans/SourceSans3-Regular-subset.woff2) format("woff2");
-          font-weight: 400;
-          font-display: swap;
-        }
-
-        /* Serif font for headings */
-        @font-face {
-          font-family: Antonia;
-          src: url(/fonts/serif/AntoniaVariable-Roman-sub.woff2) format('woff2') tech(variations),
-              url(/fonts/serif/AntoniaVariable-Roman-sub.woff2) format('woff2-variations');
-          font-weight: 300 900;
-          font-stretch: 50% 200%;
-          font-style: normal;
-          font-display: swap;
-        }
-
-        /* Back to sans font for body text */
-
-        /* Regular Italic */
-        @font-face {
-          font-family: Source Sans Pro-fallback;
-          size-adjust: 93.75%;
-          src: local("Arial");
-          font-weight: 400;
-          font-style: italic;
-          font-display: swap;
-        }
-
-        @font-face {
-          font-family: Source Sans Pro;
-          src: url(/fonts/sans/SourceSans3-It-subset.woff2) format("woff2");
-          font-weight: 400;
-          font-style: italic;
-          font-display: swap;
-        }
-      }
-
-    /* ==========================================================================
-      # DESIGN TOKENS AS CUSTOM PROPERTIES
-      ========================================================================== */
-
-      @layer base {
-        :root {
-          /* Colours */
-          --color-dark: {{ tokens.colorDark }};
-          --color-light: {{ tokens.colorLight }};
-          --color-grey-with-hue: {{ tokens.colorGreyWithHue }};
-          --color-grey: {{ tokens.colorGrey }};
-          --color-grey-mid: {{ tokens.colorGreyMid }};
-          --color-grey-dark: {{ tokens.colorGreyDark }};
-          --color-grey-text: {{ tokens.colorGreyText }};
-          --color-link: {{ tokens.colorLink }};
-          --color-link-hover: {{ tokens.colorLinkHover }}; /* 40% darker. Less than 30% wasn’t noticeable on hover */
-
-          /* Measure */
-          --measure: {{ tokens.measure }};
-          --h1-measure: {{ tokens.h1Measure }};
-
-          /* Borders */
-          --border-thin: {{ tokens.borderThin }};
-          --border-thick: {{ tokens.borderThick }};
-        }
-      }
-    {% endcss %}
-
+    {%- css %}{% include "css/layers.css" %}{% endcss %}
+    {%- css %}{% include "css/fonts.css" %}{% endcss %}
+    {%- css %}{% include "css-tokens.njk" %}{% endcss %}
     {%- css %}{% include "css/index.css" %}{% endcss %}
-
     {%- css %}
       @layer components {
         {% include "node_modules/lite-youtube-embed/src/lite-yt-embed.css" %}

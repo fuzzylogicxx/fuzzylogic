@@ -1,0 +1,30 @@
+{#- I render the token-related custom properties in a template rather than in a CSS file #}
+{#- because the source tokens are in an 11ty data file (JSON) and #}
+{#- I can only work with that format in a templating language (like nunjucks) file. #}
+
+/* ==========================================================================
+  # DESIGN TOKENS AS CUSTOM PROPERTIES
+  ========================================================================== */
+
+  @layer base {
+    :root {
+      /* Colours */
+      --color-dark: {{ tokens.colorDark }};
+      --color-light: {{ tokens.colorLight }};
+      --color-grey-with-hue: {{ tokens.colorGreyWithHue }};
+      --color-grey: {{ tokens.colorGrey }};
+      --color-grey-mid: {{ tokens.colorGreyMid }};
+      --color-grey-dark: {{ tokens.colorGreyDark }};
+      --color-grey-text: {{ tokens.colorGreyText }};
+      --color-link: {{ tokens.colorLink }};
+      --color-link-hover: {{ tokens.colorLinkHover }}; /* 40% darker. Less than 30% wasn’t noticeable on hover */
+
+      /* Measure */
+      --measure: {{ tokens.measure }};
+      --h1-measure: {{ tokens.h1Measure }};
+
+      /* Borders */
+      --border-thin: {{ tokens.borderThin }};
+      --border-thick: {{ tokens.borderThick }};
+    }
+  }
