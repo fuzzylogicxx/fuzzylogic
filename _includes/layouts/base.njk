@@ -21,15 +21,17 @@
     <link rel="canonical" href="{{ metadata.url_base }}{{ page.url }}" />
     <meta name="robots" content="{{ pageSpecificRobotsDirective or 'index, follow' }}">
 
+    {#-
+    Here, base.njk acts as a CSS manifest, i.e. the co-ordinator for a few partials.
+    I do this in Nunjucks rather than in CSS partly due to necessity and partly for a benefit.
+    Necessity: one of the partials (tokens) needs to be an .njk file so that it can work with 11ty data/JSON.
+    Benefit: 11ty resolves everything at build time. There's no runtime cost like there would be with CSS’s `@import`.
+    #}
     {#- Add CSS to the bundle #}
     {%- css %}{% include "css/layers.css" %}{% endcss %}
-
     {%- css %}{% include "css/fonts.css" %}{% endcss %}
-
     {%- css %}{% include "css-tokens.njk" %}{% endcss %}
-
     {%- css %}{% include "css/index.css" %}{% endcss %}
-
     {%- css %}
       @layer components {
         {% include "node_modules/lite-youtube-embed/src/lite-yt-embed.css" %}
