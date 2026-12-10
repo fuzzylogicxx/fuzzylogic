@@ -28,18 +28,21 @@
     Benefit: 11ty resolves everything at build time. There's no runtime cost like there would be with CSS’s `@import`.
     #}
     {#- Add CSS to the bundle #}
-    {%- css %}{% include "css/layers.css" %}{% endcss %}
     {%- css %}{% include "css/fonts.css" %}{% endcss %}
     {%- css %}{% include "css-tokens.njk" %}{% endcss %}
     {%- css %}{% include "css/index.css" %}{% endcss %}
     {%- css %}
-      @layer components {
+      @layer thirdparty-protected {
         {% include "node_modules/lite-youtube-embed/src/lite-yt-embed.css" %}
       }
     {% endcss %}
 
 		{#- Grab the amalgamated CSS bundle for the page and render as inlined CSS (for fastest performance in production) #}
-		<style>{% getBundle "css" %}</style>
+		{#- css/layers.css declares the cascade layers, lowest priority first. Third-party styles go in one of two
+    layers: thirdparty-weak for those the site's own styles should be able to override, such as the syntax
+    theme, and thirdparty-protected for widgets that should work as shipped. The statement stays outside the bundle because child layouts add
+    to the bundle first, and the first mention of a layer fixes its priority #}
+		<style>{% include "css/layers.css" %}{% getBundle "css" %}</style>
 
     {#- Add the heading-anchors web component to the JavaScript bundle #}
 		{%- js %}{% include "node_modules/@zachleat/heading-anchors/heading-anchors.js" %}{% endjs %}

@@ -1,8 +1,1 @@
-/* ==========================================================================
-  # CASCADE LAYERS DEFINTION
-  ========================================================================== */
-
-  /**
-  * Establish a layer order up-front, from lowest to highest priority.
-  */
-  @layer base, layouts, links, components, utilities, thirdparty;
+@layer thirdparty-weak, base, layouts, links, components, utilities, thirdparty-protected;

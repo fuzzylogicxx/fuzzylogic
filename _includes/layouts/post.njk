@@ -3,7 +3,7 @@ layout: layouts/base.njk
 ---
 {# Only include the syntax highlighter CSS on blog posts. This’ll be included with the CSS per-page bundle #}
 {%- css %}
-  @layer thirdparty {
+  @layer thirdparty-weak {
     {% include "node_modules/prismjs/themes/prism-okaidia.css" %}
   }
 {% endcss %}
