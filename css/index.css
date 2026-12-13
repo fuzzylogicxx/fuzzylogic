@@ -38,17 +38,10 @@
     }
 
     body {
-      /* I used to also set font-size: 100% on the root. Effectively that
-      explicitly sets the root font size to the browser default of 16px
-      in all browsers. But it’s probably unnecessary to do that.
-      I probably also did it so that I could change top-level font-size within
-      a media query if I wanted to, but I’m no longer using media queries to
-      adapting font size; these days I use a Utopia-powered fluid type scale. 
-      Also, my understanding is that it’s better to set the top-level
-      font-size on body rather than root. If we changed `:root`’s font-size then
-      it would rescale every rem value, including my type and space scales. 
-      Whereas by setting font-size on body, rem follows the reader's browser setting.
-      */
+      /* I set the fluid font size on body, not :root, because my Utopia type
+      and space scales are in rem. Leaving the root font-size alone means that
+      1rem stays predictable, therefore making it easier for me to reason about
+      the likely values/effects of my scales. */
       font-size: var(--step-0);
       
       /* The Source Sans variable font lets us manipulate its weight, so exploit that. */
@@ -56,20 +49,25 @@
 
       line-height: 1.4;
 
+      /* Break a word only when it's too long to fit on a line by itself, such as
+      a long URL, so that it can't push past a narrow screen. 
+      Defined in <body> so that it’s inherited by all. */
+      overflow-wrap: break-word;
+
       text-decoration-skip-ink: auto;
       font-optical-sizing: auto;
       font-variant-ligatures: common-ligatures no-discretionary-ligatures no-historical-ligatures contextual;
       font-kerning: normal;
 
       /* ensure the footer displays at the bottom of the viewport
-      regardless of the amount of <main> or <footer> content */
-      min-height: 100vh;
+      regardless of the amount of content in <main> or <footer> */
+      min-block-size: 100dvh;
       display: flex;
       flex-direction: column;
     }
 
     .global-footer {
-      margin-top: auto;
+      margin-block-start: auto;
     }
 
     /* the following elements are either less readable,
@@ -80,7 +78,7 @@
     }
 
     h1 {
-      max-width: var(--h1-measure);
+      max-inline-size: var(--h1-measure);
     }
 
     ul, ol {
@@ -88,7 +86,8 @@
           don’t hang out in the margin on the narrowest screens.
           Note: it’s better to do it this way than set list-style-position
           to `inside`. This way avoids text wrapping underneath marker. */
-      margin: 0 0 0 var(--space-m);
+      margin-block: 0;
+      margin-inline: var(--space-m) 0;
       padding: 0;
 
       /* On wider screens we can allow hanging list bullets.
@@ -103,16 +102,16 @@
     ul[role='list'],
     ol[role='list'] {
       list-style: none;
-      margin-left: 0;
+      margin-inline-start: 0;
     }
 
     img,
     picture {
-      max-width: 100%;
+      max-inline-size: 100%;
     }
 
     input, textarea {
-      width: 100%;
+      inline-size: 100%;
       max-inline-size: var(--measure);
     }
 
@@ -208,25 +207,25 @@
     .u-visually-hidden:not(:focus):not(:active) {
       clip: rect(0 0 0 0);
       clip-path: inset(50%);
-      height: 1px;
+      block-size: 1px;
       overflow: hidden;
       position: absolute;
       white-space: nowrap;
-      width: 1px;
+      inline-size: 1px;
     }
 
     /* [3] */
     .u-hidden-until-focused {
-      left: -100vw;
+      inset-inline-start: -100vw;
       position: absolute;
     }
 
     .u-hidden-until-focused__item {
       z-index: 1;
-      left: 0;
+      inset-inline-start: 0;
       padding: 0.75em;
       position: fixed;
-      top: 0;
+      inset-block-start: 0;
       transform: translateY(-10em);
       &:focus {
         transform: translateY(0em);
@@ -255,11 +254,11 @@
       /* [2] */
       display: block;
       /* [3] */
-      max-width: 100%;
-      max-width: min(60rem, 100%);
+      max-inline-size: 100%;
+      max-inline-size: min(60rem, 100%);
       /* [4] */
       &[height] {
-        height: auto;
+        block-size: auto;
       }
     }
   }
@@ -267,7 +266,7 @@
   @layer utilities {
     /* [5] */
     .u-full-parent-width {
-      width: 100% !important;
+      inline-size: 100% !important;
     }
   }
 
@@ -339,9 +338,6 @@
     /* Box */
     .l-box {
       padding: var(--space-s);
-      * {
-        color: inherit;
-      }
     }
 
     .l-box--med {
@@ -377,7 +373,7 @@
     Narrow containers keep that order in normal flow. From 52rem (rail, gap and
     a 40rem content column) the item marked .l-rail__side (the metadata) moves
     into a column on the left */
-    @container (min-width: 52rem) {
+    @container (min-inline-size: 52rem) {
       .l-rail {
         --rail-width: 9.5rem;
         --rail-gap: 2.5rem;
@@ -480,8 +476,8 @@
       align-items: center;
       gap: 0.125em;
       & > svg {
-        width: 0.75em;
-        height: 0.75em;
+        inline-size: 0.75em;
+        block-size: 0.75em;
       }
     }
   }
@@ -519,7 +515,7 @@
   @layer components {
     .form__fields {
       > * + * {
-        margin-top: 1em;
+        margin-block-start: 1em;
       }
     }
   }
@@ -532,7 +528,7 @@
   @layer components {
     .search, .searchform-basic {
       /* min-height to reduce CLS during progressive enhancement */
-      min-height: 3.2em;
+      min-block-size: 3.2em;
     }
 
     .search {
@@ -550,16 +546,16 @@
   @layer components {
     /* Lists of articles */
     .post-list__item {
-      padding-top: var(--space-m);
+      padding-block-start: var(--space-m);
     }
 
     .post-list__item + .post-list__item {
-      margin-top: var(--space-l);
+      margin-block-start: var(--space-l);
     }
 
     /* Close the list with a divider only when pagination links follow it */
     .post-list:has(+ .traverse a) {
-      padding-bottom: var(--space-l);
+      padding-block-end: var(--space-l);
     }
 
     /* Sensible image max-widths for different image shapes and contexts. 
@@ -574,23 +570,23 @@
 
     .img-landscape,
     figure:has(.img-landscape) {
-      max-width: min(var(--measure), 100%);
+      max-inline-size: min(var(--measure), 100%);
     }
 
     /* With the side rail, landscape images may extend past the text into the space
     on the right, up to --img-wide, but never beyond the container's right edge.
     Images keep their natural size if smaller, but figures take the full width so captions line up */
-    @container (min-width: 52rem) {
+    @container (min-inline-size: 52rem) {
       .l-rail {
         --img-wide: 50rem;
 
         & .img-landscape,
         & figure:has(.img-landscape) {
-          max-width: min(var(--img-wide), 100cqi - var(--rail-width) - var(--rail-gap));
+          max-inline-size: min(var(--img-wide), 100cqi - var(--rail-width) - var(--rail-gap));
         }
 
         & figure:has(.img-landscape) {
-          width: min(var(--img-wide), 100cqi - var(--rail-width) - var(--rail-gap));
+          inline-size: min(var(--img-wide), 100cqi - var(--rail-width) - var(--rail-gap));
         }
       }
     }
@@ -598,7 +594,7 @@
     /* Lists have smaller headings, so their images stay closer to the text width.
     Trial: option 1 is the text width, option 2 is 44rem.
     This has the same specificity as the .l-rail rule above, so it must stay after it */
-    @container (min-width: 52rem) {
+    @container (min-inline-size: 52rem) {
       .post--summary {
         /* --img-wide: var(--measure); */
         --img-wide: 44rem;
@@ -607,12 +603,12 @@
 
     .img-square,
     figure:has(.img-square) {
-      max-width: min(var(--img-square-width, 31rem), 100%);
+      max-inline-size: min(var(--img-square-width, 31rem), 100%);
     }
 
     .img-portrait,
     figure:has(.img-portrait) {
-      max-width: min(22rem, 100%);
+      max-inline-size: min(22rem, 100%);
     }
 
     /* On post pages, a portrait image in the content moves into the space to the right of
@@ -621,7 +617,7 @@
     beside it. The text keeps column 1, and the portrait goes in column 2 from the first row.
     It spans many (mostly empty) rows so that its height is spread across them rather than
     stretching the paragraphs. The figure keeps its place in the source, so the reading order is unchanged */
-    @container (min-width: 73rem) {
+    @container (min-inline-size: 73rem) {
       .post:not(.post--summary) > .post__content:has(> figure .img-portrait) {
         grid-column: 2 / -1;
         display: grid;
@@ -664,7 +660,7 @@
     }
 
     /* Side-rail view: the same width at which .l-rail becomes two columns */
-    @container (min-width: 52rem) {
+    @container (min-inline-size: 52rem) {
       .post__meta {
         flex-direction: column;
         align-items: flex-start;
@@ -707,10 +703,11 @@
   @layer components {
     .banner {
       /* margin: 0; ensure there’s no margin-top arising by mistake from a parent .flow class */
-      padding: 1em 1.5em;
+      padding-block: 1em;
+      padding-inline: 1.5em;
 
       & > * {
-        max-width: unset;
+        max-inline-size: unset;
       }
     }
   }
@@ -727,7 +724,8 @@
         But local server software sometimes injects script elements above
         and if the parent has a .flow class then the combination would give the header a margin we don’t want. */
       /* margin: 0; */
-      padding: var(--space-s) var(--space-s) var(--space-xs-s);
+      padding-block: var(--space-s) var(--space-xs-s);
+      padding-inline: var(--space-s);
     }
   }
 
@@ -738,13 +736,15 @@
 
   @layer components {
     .primary-content__intro {
-      padding: var(--space-m-l) var(--space-s);
+      padding-block: var(--space-m-l);
+      padding-inline: var(--space-s);
     }
 
     .primary-content__body {
       /* Pages and posts start with a title. It sits between the header keyline and what it
         introduces, so it gets the same space above (this padding) and below (the h1 rule). */
-      padding: var(--space-m-l) var(--space-s) var(--space-3xl) var(--space-s);
+      padding-block: var(--space-m-l) var(--space-3xl);
+      padding-inline: var(--space-s);
     }
 
     .welcome-message {
@@ -772,7 +772,7 @@
         about 3.2 times the logotype's size, as the header had before. round() snaps it to
         whole pixels, because the thin strokes at the logomark's edges blur when it lands
         between pixels. */
-      width: round(clamp(3.25rem, calc(2.855rem + 1.607vw), 4rem), 1px);
+      inline-size: round(clamp(3.25rem, calc(2.855rem + 1.607vw), 4rem), 1px);
     }
   }
 
@@ -788,7 +788,8 @@
 
   @layer components {
     .global-footer {
-      padding: var(--space-m) var(--space-s);
+      padding-block: var(--space-m);
+      padding-inline: var(--space-s);
     }
 
     .global-footer__grid {
@@ -804,7 +805,7 @@
   @layer components {
     .ha {
       /* stop this “special inserted element” from getting stack margin */
-      margin-top: 0;
+      margin-block-start: 0;
     }
   }
 
