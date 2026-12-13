@@ -41,10 +41,10 @@
       /* I used to also set font-size: 100% on the root. Effectively that
       explicitly sets the root font size to the browser default of 16px
       in all browsers. But it’s probably unnecessary to do that.
-      I probably also did in the past so that I could change it within
-      a media query if I wanted to, but I’m no longer changing font-size
-      based on a media query. These days I’m using a Utopia-powered fluid
-      type scale. My understanding is that it’s also better to set the top-level
+      I probably also did it so that I could change top-level font-size within
+      a media query if I wanted to, but I’m no longer using media queries to
+      adapting font size; these days I use a Utopia-powered fluid type scale. 
+      Also, my understanding is that it’s better to set the top-level
       font-size on body rather than root. If we changed `:root`’s font-size then
       it would rescale every rem value, including my type and space scales. 
       Whereas by setting font-size on body, rem follows the reader's browser setting.
@@ -67,7 +67,64 @@
       display: flex;
       flex-direction: column;
     }
+
+    .global-footer {
+      margin-top: auto;
+    }
+
+    /* the following elements are either less readable,
+    or look wrong, if they stretch too wide. So we set
+    a sensible max-width on them */
+    p, li, blockquote, h4 {
+      max-inline-size: var(--measure);
+    }
+
+    h1 {
+      max-width: var(--h1-measure);
+    }
+
+    ul, ol {
+      /* Set margin and padding such that list markers
+          don’t hang out in the margin on the narrowest screens.
+          Note: it’s better to do it this way than set list-style-position
+          to `inside`. This way avoids text wrapping underneath marker. */
+      margin: 0 0 0 var(--space-m);
+      padding: 0;
+
+      /* On wider screens we can allow hanging list bullets.
+          It’s a nice typographic effect.
+          TODO: disabled until I update it to only happen where appropriate */
+
+      /* @media only screen and (min-width: 60em) {
+        margin-left: 0;
+      } */
+    }
+
+    ul[role='list'],
+    ol[role='list'] {
+      list-style: none;
+      margin-left: 0;
+    }
+
+    img,
+    picture {
+      max-width: 100%;
+    }
+
+    input, textarea {
+      width: 100%;
+      max-inline-size: var(--measure);
+    }
+
+    label {
+      display: block;
+    }
+
+    svg {
+      display: block;
+    }
   }
+
 
 /* ==========================================================================
   # LINKS
@@ -79,6 +136,42 @@
   ========================================================================== */
 
   @layer base {
+    h1 {
+      /* target space between an h1 and the next element,
+      regardless of what that next element is and what type of
+      container/pattern the h1 is in */
+      & + * {
+        margin-block-start: var(--space-m-l);
+      }
+    }
+
+    .prose {
+      /* prose spacing:
+      Set the space above each element.
+      We also allow the default spacing to be overridden via a custom property.
+      */
+      & > *:not(h1) + * {
+        margin-block-start: var(--prose-space, var(--space-xs));
+      }
+
+      /* Reduce the space above elements that immediately follow headings
+      (Use :where() on the .ha class to reduce selector specificity, to allow easier overridding by subsequent rules.)
+      */
+      & > h2 + *,
+      & > h3 + *,
+      & > h4 + *,
+      & > :where(.ha) + * {
+        --prose-space: var(--space-2xs);
+      }
+
+      /* Increase the space above headings */
+      & > *:not(h1) + h2,
+      & > * + h3,
+      & > * + h4 {
+        --prose-space: 1.25em;
+      }
+    }
+
     blockquote {
       border-inline-start: var(--border-thick) solid var(--color-grey);
       font-weight: 410;
@@ -96,45 +189,510 @@
   # HIDING
   ========================================================================== */
 
+  /*
+    * 1. Hide in all usage contexts
+    * 2. Hide visually only (but show it if it’s a focusable element that’s been focused/active by user via keyboard nav’n or screen reader.)
+    * Ref: Scott O’Hara’s best practice method https://www.scottohara.me/blog/2017/04/14/inclusively-hidden.html
+    * 3. Alternative visually hidden technique for special cases when we want to animate content into view on focus…
+    * …the most common example being the “Skip to content” pattern.
+  */
+
+  @layer utilities {
+    /* [1] */
+    .u-hidden-from-all,
+    [hidden] {
+      display: none !important;
+    }
+
+    /* [2] */
+    .u-visually-hidden:not(:focus):not(:active) {
+      clip: rect(0 0 0 0);
+      clip-path: inset(50%);
+      height: 1px;
+      overflow: hidden;
+      position: absolute;
+      white-space: nowrap;
+      width: 1px;
+    }
+
+    /* [3] */
+    .u-hidden-until-focused {
+      left: -100vw;
+      position: absolute;
+    }
+
+    .u-hidden-until-focused__item {
+      z-index: 1;
+      left: 0;
+      padding: 0.75em;
+      position: fixed;
+      top: 0;
+      transform: translateY(-10em);
+      &:focus {
+        transform: translateY(0em);
+      }
+    }
+  }
+
 
 /* ==========================================================================
   # MEDIA
   ========================================================================== */
+
+  /*
+    * 1. Remove the border on images in older browsers.
+    * 2. Set images to display block because we will never want to display them inline.
+    * 3. Prevent wide images from overflowing their parent, and cap their width sensibly.
+    * 4. Ensure an image’s aspect ratio is maintained when it has the HTML height attribute set AND also CSS max-width has been triggered.
+    * 5. Utility to set an image or other media to 100% container-width so that we know it will achieve that width even if
+         it has a width attribute (present for performance reasons) set to something narrower. Note: I have not included height: auto.
+         It’s only required when the image has the HTML height attribute set and I already have a previous rule handling that.
+  */
+
+  @layer base {
+    img {
+      /* [1] */
+      /* [2] */
+      display: block;
+      /* [3] */
+      max-width: 100%;
+      max-width: min(60rem, 100%);
+      /* [4] */
+      &[height] {
+        height: auto;
+      }
+    }
+  }
+
+  @layer utilities {
+    /* [5] */
+    .u-full-parent-width {
+      width: 100% !important;
+    }
+  }
 
 
 /* ==========================================================================
   # LAYOUTS
   ========================================================================== */
 
+  @layer layouts {
+
+    /* Stack
+    Usage notes:
+    - Use margin-top, not gap, because gap is less flexible to work with for this purpose.
+    You can’t unset or modify gap on an “exception” element. You also get situations when
+    there are other, non-gap styles acting on elements, and end up with gap and margin-top
+    combining in an undesirable way.
+    - When setting or overriding the --stack-gap value, always set it on the children.
+    Do not “hoist” it up. If we set it on the parent, it will get overridden if the parent
+    becomes a child in nesting.
+    */
+    .l-stack {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+
+      /* The child combinator (>) ensures the margins only apply
+      to children of the .l-stack element (and not more deeply nested elements). */
+      & > * + * {
+        margin-block-start: var(--stack-gap, var(--space-s));
+      }
+
+      /* Where the Stack is the only child of its parent, nothing forces it to stretch.
+      A height of 100% ensures the Stack's height matches the parent's, making
+      “splitting the stack” possible. */
+      &:only-child {
+        block-size: 100%;
+      }
+    }
+
+    .l-stack--large > * + * {
+      --stack-gap: var(--space-l);
+    }
+
+    /* Recursive stack
+    Notes:
+    1. Use when you want the same stack space at all nesting levels.
+    2. Use with caution, and on simple content, or it’s likely to lead to unwanted results.
+    3. This is a separate class rather than a modifier of the main Stack class,
+    in case the “child combinator” versus “without child combinator” approaches conflict.
+    */
+    .l-stack-recursive * + *  {
+      margin-block-start: var(--stack-gap, var(--space-s));
+    }
+
+    /* Exceptions:
+    Give one or more “stack item” elements within a stack a different “space above” value than
+    the others. Target that/those elements via an appropriate selector; perhaps a class.
+    Set the --stack-gap variable as desired.
+    (If the element is itself a stack, the customised --stack-gap variable should not propagate undesirably to its children,
+    so long as all stack styles that use the custom property always position it on _stack children_ like I mention in usage notes above.)
+    Note: you could also add `.stack-exception + *` to the selector, to apply the spacing below the element as well as above.
+    Example:
+    .stack-exception {
+      --stack-gap: var(--space-xl);
+    }
+    */
+
+
+    /* Box */
+    .l-box {
+      padding: var(--space-s);
+      * {
+        color: inherit;
+      }
+    }
+
+    .l-box--med {
+      padding: var(--space-m);
+    }
+
+     /* Center */
+    .l-center {
+      --center-max-inline-size: var(--measure);
+
+      box-sizing: content-box;
+      margin-inline: auto;
+      max-inline-size: var(--center-max-inline-size);
+    }
+
+    .l-center--wrapper {
+      /* Set in rem rather than em, so that elements with different font sizes
+      (such as the header and footer) get the same width */
+      --center-max-inline-size: 75rem;
+    }
+
+    .l-center--wrapper-narrow {
+      --center-max-inline-size: 42em;
+    }
+
+    /* The element whose width decides when .l-rail becomes two columns */
+    .l-rail-container {
+      container-type: inline-size;
+    }
+
+    /* Rail
+    Used on posts, whose source order is header (title), metadata, content.
+    Narrow containers keep that order in normal flow. From 52rem (rail, gap and
+    a 40rem content column) the item marked .l-rail__side (the metadata) moves
+    into a column on the left */
+    @container (min-width: 52rem) {
+      .l-rail {
+        --rail-width: 9.5rem;
+        --rail-gap: 2.5rem;
+
+        display: grid;
+        grid-template-columns: var(--rail-width) minmax(0, var(--measure)) 1fr;
+        /* The flexible last row takes any extra height when the metadata is
+        taller than the post, so the rows above stay together */
+        grid-template-rows: repeat(4, auto) 1fr;
+        column-gap: var(--rail-gap);
+
+        & > * {
+          grid-column: 2;
+        }
+
+        & > .l-rail__side {
+          grid-column: 1;
+          grid-row: 1 / span 5;
+          align-self: start;
+        }
+
+        /* Nothing before the side item (a post without a title): start the next
+        item level with it */
+        & > .l-rail__side:first-child + * {
+          margin-block-start: 0;
+        }
+      }
+    }
+
+    /* Cluster */
+    .l-cluster {
+      --cluster-justify-content: flex-start;
+
+      display: flex;
+      justify-content: var(--cluster-justify-content);
+      align-items: center;
+      flex-wrap: wrap;
+
+      /* if a --cluster-gap var is set, use that.
+        But we don’t set --cluster-gap with any default,
+        because (for now) when it’s passed in we want that value
+        to propagate to nested clusters too,
+        rather than the nested cluster resetting the gap to a default value. */
+      gap: var(--cluster-gap, var(--space-s));
+    }
+
+    .l-cluster--space-between {
+      --cluster-justify-content: space-between;
+    }
+
+    .l-cluster--xs {
+      --cluster-gap: var(--space-xs);
+    }
+
+    /* Switcher */
+    .l-switcher {
+      --switcher-threshold: 30rem;
+      --switcher-gap: var(--space-s, 1rem);
+
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--switcher-gap);
+      & > * {
+        flex-grow: 1;
+        flex-basis: calc((var(--switcher-threshold) - 100%) * 999);
+      }
+      & > :nth-last-child(n+4),
+      & > :nth-last-child(n+4) ~ * {
+        flex-basis: 100%;
+      }
+    }
+
+    /* Frame
+    https://every-layout.dev/layouts/frame */
+    .l-frame {
+      --n: 16;
+      --d: 9;
+      aspect-ratio: var(--n) / var(--d);
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      & > * {
+        inline-size: 100%;
+        block-size: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+
 
 /* ==========================================================================
   # ICONS
   ========================================================================== */
+
+  @layer components {
+    /* TODO: rename to .icon__with-text or similar  */
+    .text-icon-pair {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.125em;
+      & > svg {
+        width: 0.75em;
+        height: 0.75em;
+      }
+    }
+  }
 
 
 /* ==========================================================================
   # BUTTONS
   ========================================================================== */
 
+   /* TODO: the HTML should reuse .icon__with-text rather than reinventing. */
+  @layer components {
+    .btn-icon {
+      display: flex;
+      align-items: center;
+      gap: 0.125em;
+    }
+  }
+
 
 /* ==========================================================================
   # TAGS
   ========================================================================== */
+
+  @layer components {
+    .tags {
+      --cluster-gap: var(--space-2xs);
+    }
+  }
 
 
 /* ==========================================================================
   # FORMS
   ========================================================================== */
 
+  @layer components {
+    .form__fields {
+      > * + * {
+        margin-top: 1em;
+      }
+    }
+  }
+
 
 /* ==========================================================================
   # SEARCH
   ========================================================================== */
 
+  @layer components {
+    .search, .searchform-basic {
+      /* min-height to reduce CLS during progressive enhancement */
+      min-height: 3.2em;
+    }
+
+    .search {
+      max-inline-size: var(--measure);
+    }
+  }
+
 
 /* ==========================================================================
   # ARTICLES
   ========================================================================== */
+
+  /* this is horrible. TODO: sort the HTML out. */
+
+  @layer components {
+    /* Lists of articles */
+    .post-list__item {
+      padding-top: var(--space-m);
+    }
+
+    .post-list__item + .post-list__item {
+      margin-top: var(--space-l);
+    }
+
+    /* Close the list with a divider only when pagination links follow it */
+    .post-list:has(+ .traverse a) {
+      padding-bottom: var(--space-l);
+    }
+
+    /* Sensible image max-widths for different image shapes and contexts. 
+    Cropping to a fixed aspect ratio (CROP_RATIO), and the addition of img-* “shape classes” is done 
+    automatically at build time by _lib/image-shapes.mjs. 
+    Figures are capped along with their images, so captions line up.
+    Landscape images (including all cropped ones) stop at the text width; squares and
+    portraits are narrower */
+    .post-list {
+      --img-square-width: 28rem;
+    }
+
+    .img-landscape,
+    figure:has(.img-landscape) {
+      max-width: min(var(--measure), 100%);
+    }
+
+    /* With the side rail, landscape images may extend past the text into the space
+    on the right, up to --img-wide, but never beyond the container's right edge.
+    Images keep their natural size if smaller, but figures take the full width so captions line up */
+    @container (min-width: 52rem) {
+      .l-rail {
+        --img-wide: 50rem;
+
+        & .img-landscape,
+        & figure:has(.img-landscape) {
+          max-width: min(var(--img-wide), 100cqi - var(--rail-width) - var(--rail-gap));
+        }
+
+        & figure:has(.img-landscape) {
+          width: min(var(--img-wide), 100cqi - var(--rail-width) - var(--rail-gap));
+        }
+      }
+    }
+
+    /* Lists have smaller headings, so their images stay closer to the text width.
+    Trial: option 1 is the text width, option 2 is 44rem.
+    This has the same specificity as the .l-rail rule above, so it must stay after it */
+    @container (min-width: 52rem) {
+      .post--summary {
+        /* --img-wide: var(--measure); */
+        --img-wide: 44rem;
+      }
+    }
+
+    .img-square,
+    figure:has(.img-square) {
+      max-width: min(var(--img-square-width, 31rem), 100%);
+    }
+
+    .img-portrait,
+    figure:has(.img-portrait) {
+      max-width: min(22rem, 100%);
+    }
+
+    /* On post pages, a portrait image in the content moves into the space to the right of
+    the text, when the container is wide enough for the text plus at least 18rem.
+    The content becomes a two-column grid spanning the text column and the spare track
+    beside it. The text keeps column 1, and the portrait goes in column 2 from the first row.
+    It spans many (mostly empty) rows so that its height is spread across them rather than
+    stretching the paragraphs. The figure keeps its place in the source, so the reading order is unchanged */
+    @container (min-width: 73rem) {
+      .post:not(.post--summary) > .post__content:has(> figure .img-portrait) {
+        grid-column: 2 / -1;
+        display: grid;
+        grid-template-columns: minmax(0, var(--measure)) minmax(0, 1fr);
+        column-gap: var(--rail-gap);
+
+        /* Only has to be more rows than the portrait needs. The exact number has no meaning. */
+        --portrait-row-span: 100;
+
+        & > * {
+          grid-column: 1;
+        }
+
+        & > figure:has(.img-portrait) {
+          grid-column: 2;
+          grid-row: 1 / span var(--portrait-row-span);
+          align-self: start;
+          margin-block-start: 0;
+          max-inline-size: none;
+        }
+
+        /* When the image opens the content, the next block would otherwise
+        start lower than the image because of its top margin */
+        & > figure:first-child + * {
+          margin-block-start: 0;
+        }
+      }
+    }
+
+    .post__meta {
+      margin-block-start: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3xs);
+    }
+
+    /* Hidden until the side-rail layout, which shows it */
+    .post__type {
+      display: none;
+    }
+
+    /* Side-rail view: the same width at which .l-rail becomes two columns */
+    @container (min-width: 52rem) {
+      .post__meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-3xs-2xs);
+      }
+
+      .post__type {
+        display: block;
+        padding-inline: 0.6em;
+      }
+
+      /* Line pagination up with the content column */
+      .traverse {
+        margin-inline-start: 12rem;
+        max-inline-size: var(--measure);
+      }
+    }
+
+    .post__footer {
+      /* https://every-layout.dev/layouts/stack/#the-solution ("Exceptions" section) */
+      --flow-gap: var(--space-l, 1rem);
+    }
+
+    .traverse {
+      display: flex;
+      justify-content: space-between;
+    }
+  }
 
 
 /* ==========================================================================
@@ -146,20 +704,77 @@
   # BANNER
   ========================================================================== */
 
+  @layer components {
+    .banner {
+      /* margin: 0; ensure there’s no margin-top arising by mistake from a parent .flow class */
+      padding: 1em 1.5em;
+
+      & > * {
+        max-width: unset;
+      }
+    }
+  }
+
 
 /* ==========================================================================
   # GLOBAL HEADER
   ========================================================================== */
+
+  @layer components {
+    .global-header {
+      /* usually we want this to be the visually topmost element
+        (unless we’re showing a banner).
+        But local server software sometimes injects script elements above
+        and if the parent has a .flow class then the combination would give the header a margin we don’t want. */
+      /* margin: 0; */
+      padding: var(--space-s) var(--space-s) var(--space-xs-s);
+    }
+  }
 
 
 /* ==========================================================================
   # PRIMARY CONTENT
   ========================================================================== */
 
+  @layer components {
+    .primary-content__intro {
+      padding: var(--space-m-l) var(--space-s);
+    }
+
+    .primary-content__body {
+      /* Pages and posts start with a title. It sits between the header keyline and what it
+        introduces, so it gets the same space above (this padding) and below (the h1 rule). */
+      padding: var(--space-m-l) var(--space-s) var(--space-3xl) var(--space-s);
+    }
+
+    .welcome-message {
+      /* here, we want less than the typical space between a h1 and next paragraph */
+      & h1 + * {
+        margin-block-start: var(--space-xs);
+      }
+    }
+  }
+
 
 /* ==========================================================================
   # LOGO
   ========================================================================== */
+
+  @layer components {
+    .logo {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .logo__mark {
+      /* Fluid from 52px at a 393px viewport to 64px at 1140px, which keeps the logomark
+        about 3.2 times the logotype's size, as the header had before. round() snaps it to
+        whole pixels, because the thin strokes at the logomark's edges blur when it lands
+        between pixels. */
+      width: round(clamp(3.25rem, calc(2.855rem + 1.607vw), 4rem), 1px);
+    }
+  }
 
 
 /* ==========================================================================
@@ -171,12 +786,42 @@
   # GLOBAL FOOTER
   ========================================================================== */
 
+  @layer components {
+    .global-footer {
+      padding: var(--space-m) var(--space-s);
+    }
+
+    .global-footer__grid {
+      --switcher-gap: var(--space-m, 1rem);
+    }
+  }
+
 
 /* ==========================================================================
   # DEEP LINKING
   ========================================================================== */
 
+  @layer components {
+    .ha {
+      /* stop this “special inserted element” from getting stack margin */
+      margin-top: 0;
+    }
+  }
+
 
 /* ==========================================================================
   # MISC UTILITIES
   ========================================================================== */
+
+  @layer utilities {
+    .u-display\:block {
+      display: block;
+    }
+
+    /* When centring text you’ll almost always want
+    the text to be ‘balanced’, meaning roughly the
+    same number of characters on each line. */
+    .u-centered {
+      text-align: center;
+    }
+  }
