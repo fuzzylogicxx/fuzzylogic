@@ -1,12 +1,73 @@
 /* ==========================================================================
-  # FONTS
-  ========================================================================== */
-
-
-/* ==========================================================================
   # RESET
   ========================================================================== */
 
+  @layer base {
+    :root {
+      box-sizing: border-box;
+
+      /* Disable now-unnecessary iPhone behaviour
+          https://css-tricks.com/your-css-reset-needs-text-size-adjust-probably/ */
+      -moz-text-size-adjust: none;
+      -webkit-text-size-adjust: none;
+      text-size-adjust: none;
+
+      /*  Turn off subpixel-antialising.
+          Makes web browsers on a Mac OS render text just like everywhere else on a Mac OS.
+          Also results in more consistency across operating systems.
+      */
+      -webkit-font-smoothing: antialiased;
+
+      color: var(--color-dark);
+      font-family: "Source Sans Variable", system-ui, sans-serif;
+    }
+
+    /* Apply current state of all font-feature custom properties, defaulting to off */
+    * {
+        font-feature-settings: "case" var(--opentype-case, off), "sinf" var(--opentype-sinf, off);
+    }
+
+    *,
+    *:before,
+    *:after {
+      box-sizing: inherit;
+    }
+
+    body, h1, h2, h3, h4, p, figure, blockquote, dl, dd, pre {
+      margin: 0;
+    }
+
+    body {
+      /* I used to also set font-size: 100% on the root. Effectively that
+      explicitly sets the root font size to the browser default of 16px
+      in all browsers. But it’s probably unnecessary to do that.
+      I probably also did in the past so that I could change it within
+      a media query if I wanted to, but I’m no longer changing font-size
+      based on a media query. These days I’m using a Utopia-powered fluid
+      type scale. My understanding is that it’s also better to set the top-level
+      font-size on body rather than root. If we changed `:root`’s font-size then
+      it would rescale every rem value, including my type and space scales. 
+      Whereas by setting font-size on body, rem follows the reader's browser setting.
+      */
+      font-size: var(--step-0);
+      
+      /* The Source Sans variable font lets us manipulate its weight, so exploit that. */
+      font-weight: 420;
+
+      line-height: 1.4;
+
+      text-decoration-skip-ink: auto;
+      font-optical-sizing: auto;
+      font-variant-ligatures: common-ligatures no-discretionary-ligatures no-historical-ligatures contextual;
+      font-kerning: normal;
+
+      /* ensure the footer displays at the bottom of the viewport
+      regardless of the amount of <main> or <footer> content */
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+  }
 
 /* ==========================================================================
   # LINKS
@@ -16,6 +77,19 @@
 /* ==========================================================================
   # TYPOGRAPHY
   ========================================================================== */
+
+  @layer base {
+    blockquote {
+      border-inline-start: var(--border-thick) solid var(--color-grey);
+      font-weight: 410;
+      padding-inline-start: var(--space-xs);
+      font-style: italic;
+
+      & > * + * {
+        margin-block-start: var(--flow-gap, var(--space-s));
+      }
+    }
+  }
 
 
 /* ==========================================================================
