@@ -19,12 +19,12 @@
       -webkit-font-smoothing: antialiased;
 
       color: var(--color-dark);
-      font-family: "Source Sans Variable", system-ui, sans-serif;
+      font-family: "Source Sans Variable", Arial, system-ui, sans-serif;
     }
 
     /* Apply current state of all font-feature custom properties, defaulting to off */
     * {
-        font-feature-settings: "case" var(--opentype-case, off), "sinf" var(--opentype-sinf, off);
+      font-feature-settings: "case" var(--opentype-case, off), "sinf" var(--opentype-sinf, off);
     }
 
     *,
@@ -38,13 +38,20 @@
     }
 
     body {
-      /* I set the fluid font size on body, not :root, because my Utopia type
-      and space scales are in rem. Leaving the root font-size alone means that
-      1rem stays predictable, therefore making it easier for me to reason about
-      the likely values/effects of my scales. */
+      /* I set my target font size to a fluid scale value *on body*, not :root. 
+      My Utopia type and space scales are in rem, so by avoiding messing with the 
+      :root font-size, 1rem stays predictable, which makes it easier for me to 
+      reason about the likely values/effects of my scales. */
       font-size: var(--step-0);
+
+      /* Size fallback fonts so that their lowercase matches Source Sans, whose x-height
+      ratio is 0.486. This keeps text legible and limits reflow when it loads.
+      Headings inherit it, and it happens to suit their fallback too, as it makes
+      up for Antonia running wide at heading sizes. Recheck that if the heading
+      font or type scale changes. */
+      font-size-adjust: 0.486;
       
-      /* The Source Sans variable font lets us manipulate its weight, so exploit that. */
+      /* The Source Sans variable font lets us manipulate its weight, so let’s exploit that. */
       font-weight: 420;
 
       line-height: 1.4;
@@ -59,15 +66,14 @@
       font-variant-ligatures: common-ligatures no-discretionary-ligatures no-historical-ligatures contextual;
       font-kerning: normal;
 
-      /* ensure the footer displays at the bottom of the viewport
-      regardless of the amount of content in <main> or <footer> */
+      /* install a layout that allows us to ensure that the footer always displays
+      at the bottom of the viewport regardless of the amount of content in <main> or <footer>. 
+      Note: the remaining ingredient is to set the .global-footer’s margin-top to auto, which
+      we’ll do in its component styles.
+      */
       min-block-size: 100dvh;
       display: flex;
       flex-direction: column;
-    }
-
-    .global-footer {
-      margin-block-start: auto;
     }
 
     /* the following elements are either less readable,
@@ -83,17 +89,16 @@
 
     ul, ol {
       /* Set margin and padding such that list markers
-          don’t hang out in the margin on the narrowest screens.
-          Note: it’s better to do it this way than set list-style-position
-          to `inside`. This way avoids text wrapping underneath marker. */
+      don’t hang out in the margin on the narrowest screens.
+      Note: it’s better to do it this way than set list-style-position
+      to `inside`. This way avoids text wrapping underneath marker. */
       margin-block: 0;
       margin-inline: var(--space-m) 0;
       padding: 0;
 
       /* On wider screens we can allow hanging list bullets.
-          It’s a nice typographic effect.
-          TODO: disabled until I update it to only happen where appropriate */
-
+      It’s a nice typographic effect.
+      TODO: disabled until I update it to only happen where appropriate */
       /* @media only screen and (min-width: 60em) {
         margin-left: 0;
       } */
@@ -135,6 +140,15 @@
   ========================================================================== */
 
   @layer base {
+    h1, h2, h3, h4, h5, h6 {
+      font-family: Antonia, serif;
+      text-wrap: pretty;
+    }
+
+    h1, h2, h3, h4 {
+      font-variant-numeric: lining-nums;
+    }
+
     h1 {
       /* target space between an h1 and the next element,
       regardless of what that next element is and what type of
@@ -788,6 +802,7 @@
 
   @layer components {
     .global-footer {
+      margin-block-start: auto;
       padding-block: var(--space-m);
       padding-inline: var(--space-s);
     }

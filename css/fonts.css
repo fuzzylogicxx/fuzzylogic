@@ -2,10 +2,8 @@
   # FONTS
   ========================================================================== */
 
-
-
 @layer base {
-  /* Regular */
+  /* Sans, regular */
   @font-face {
     font-family: 'Source Sans Variable';
     src: url('/fonts/sans/SourceSans3VF-Upright.woff2') format('woff2') tech(variations),
@@ -16,7 +14,7 @@
     font-display: fallback;
   }
 
-  /* Italic */
+  /* Sans, italic */
   @font-face {
     font-family: 'Source Sans Variable';
     src: url('/fonts/sans/SourceSans3VF-Italic.woff2') format('woff2') tech(variations),
@@ -24,6 +22,17 @@
     font-weight: 1 1000;
     font-stretch: 50% 200%;
     font-style: italic;
+    font-display: swap;
+  }
+
+  /* Serif (headings) */
+  @font-face {
+    font-family: Antonia;
+    src: url(/fonts/serif/AntoniaVariable-Roman-sub.woff2) format('woff2') tech(variations),
+        url(/fonts/serif/AntoniaVariable-Roman-sub.woff2) format('woff2-variations');
+    font-weight: 300 900;
+    font-stretch: 50% 200%;
+    font-style: normal;
     font-display: swap;
   }
 }
