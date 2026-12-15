@@ -22,7 +22,12 @@
       font-family: "Source Sans Variable", Arial, system-ui, sans-serif;
     }
 
-    /* Apply current state of all font-feature custom properties, defaulting to off */
+    /* I have some “switches” for font-features that let me turn them on a per-element basis
+    using utility classes, which I define later. All switches default to off. I resolve these
+    on every element (via *), because if the rule sat on :root or body then every element would
+    inherit the already-resolved text "case off, sinf off". Then a .sinf class that sets
+    `--opentype-sinf: on` would do nothing, as no rule would re-read the variable on that element.
+    Whereas on *, every element re-reads the variables. */
     * {
       font-feature-settings: "case" var(--opentype-case, off), "sinf" var(--opentype-sinf, off);
     }
@@ -76,17 +81,6 @@
       flex-direction: column;
     }
 
-    /* the following elements are either less readable,
-    or look wrong, if they stretch too wide. So we set
-    a sensible max-width on them */
-    p, li, blockquote, h4 {
-      max-inline-size: var(--measure);
-    }
-
-    h1 {
-      max-inline-size: var(--h1-measure);
-    }
-
     ul, ol {
       /* Set margin and padding such that list markers
       don’t hang out in the margin on the narrowest screens.
@@ -110,9 +104,13 @@
       margin-inline-start: 0;
     }
 
-    img,
-    picture {
-      max-inline-size: 100%;
+    button, input, label {
+      line-height: 1.1;
+    }
+
+    input, button, textarea, select {
+      font-family: inherit;
+      font-size: inherit;
     }
 
     input, textarea {
@@ -127,6 +125,30 @@
     svg {
       display: block;
     }
+
+    /* Remove all animations, transitions and smooth scroll for people that prefer not to see them */
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    pre {
+      overflow-x: auto;
+    }
+
+    /* It’s worth noting that code looks smaller than the text around it, and that
+    is deliberate: the `font-size-adjust` on `body` also shrinks monospace fonts,
+    which have taller lowercase letters than Source Sans. So we don’t set any further
+    code font sizes here, as they’d compound the existing one from `body`. */
+    code {
+      font-variant-numeric: slashed-zero;
+    }
   }
 
 
@@ -140,6 +162,18 @@
   ========================================================================== */
 
   @layer base {
+    input, button, textarea, select {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    /* the following elements are either less readable,
+    or look wrong, if they stretch too wide. So we set
+    a sensible max-width on them */
+    p, li, blockquote, h4 {
+      max-inline-size: var(--measure);
+    }
+
     h1, h2, h3, h4, h5, h6 {
       font-family: Antonia, serif;
       text-wrap: pretty;
@@ -148,9 +182,11 @@
     h1, h2, h3, h4 {
       font-variant-numeric: lining-nums;
     }
-
+    
     h1 {
       font-size: var(--step-4);
+      font-variant-ligatures: discretionary-ligatures;
+      max-inline-size: var(--h1-measure);
 
       /* target space between an h1 and the next element,
       regardless of what that next element is and what type of
@@ -273,12 +309,16 @@
   */
 
   @layer base {
+    img,
+    picture {
+      max-inline-size: 100%;
+    }
+    
     img {
       /* [1] */
       /* [2] */
       display: block;
       /* [3] */
-      max-inline-size: 100%;
       max-inline-size: min(60rem, 100%);
       /* [4] */
       &[height] {
