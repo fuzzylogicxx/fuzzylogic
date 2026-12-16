@@ -45,11 +45,3 @@ pageSpecificRobotsDirective: noindex
     <tr><td>Greece</td><td class='nums'>131,957</td><td class='nums'>11,123,034</td><td class='nums'>176</td><td>Athens</td></tr>
 </tbody>
 </table>
-
-<h2 class="bookmania bookmania1">Chicken</h2>
-<h2 class="bookmania bookmania1 dlig">Chic<span class="swsh17">k</span>e<span class="ss17-18">n</span></h2>
-
-<h2 class="bookmania bookmania2">Huevos</h2>
-<h2 class="bookmania bookmania2"><span class="ss10-14-19">H</span>ue<span class="swsh20">v</span>o<span class="ss16">s</span></h2>
-
-<p>The heading above should be made up of contextual ligatures, discretionary ligatures and various swashes.</p>
