@@ -180,10 +180,13 @@
   h1, h2, h3, h4 {
     font-variant-numeric: lining-nums;
   }
+
+  h1, h2, h3 {
+    line-height: 1.1;
+  }
   
   h1 {
     font-size: var(--step-4);
-    font-variant-ligatures: discretionary-ligatures;
     max-inline-size: var(--h1-measure);
 
     /* the target space between an h1 and the next element,
@@ -200,6 +203,39 @@
 
   h3 {
     font-size: var(--step-1);
+  }
+
+  strong, b, th {
+    font-weight: bold;
+  }
+
+  figcaption {
+    color: var(--color-grey-text);
+    font-size: var(--step--1);
+    line-height: 1.2;
+    margin-block-start: var(--space-3xs);
+  }
+
+  td, math, time[datetime*=":"] {
+    font-variant-numeric: tabular-nums lining-nums slashed-zero;
+  }
+
+  /* Sup and sub */
+  @supports ( font-variant-position: sub ) {
+      sub, .sub {
+          vertical-align: baseline;
+          font-size: 100%;
+          line-height: inherit;
+          font-variant-position: sub;
+      }
+  }
+  @supports ( font-variant-position: super ) {
+      sup, .sup {
+          vertical-align: baseline;
+          font-size: 100%;
+          line-height: inherit;
+          font-variant-position: super;
+      }
   }
 
   .prose {
@@ -265,6 +301,49 @@
     & > * + * {
       margin-block-start: var(--space-s);
     }
+  }
+
+  /* British ‘style “for” inline quotes’, using single marks first. Browsers
+  already add the marks around q elements, but by default they use double marks
+  first. The `> *` means the language of the surrounding text decides the marks,
+  not the language of the quote itself. */
+  :where(:lang(en-GB)) > * {
+    quotes: '‘' '’' '“' '”';
+  }
+
+  /* Blockquotes get quote marks without needing a class. Double marks first,
+  then single for any quote inside. */
+  blockquote,
+  blockquote :is(p, q) {
+    quotes: '“' '”' '‘' '’';
+  }
+
+  /* Append quotes to the first and last paragraphs in the blockquote. */
+  blockquote > p:first-of-type::before {
+    content: open-quote;
+  }
+
+  blockquote > p:last-of-type::after {
+    content: close-quote;
+  }
+
+  table {
+    border-collapse: collapse;
+    border-spacing: 0;
+    font-size: 100%;
+    font-variant-numeric: tabular-nums;
+  }
+  
+  th, td {
+    padding: 0.5em;
+    border-bottom: 1px solid var(--color-grey-mid);
+    text-align: left;
+    /* line-height: var(--textgrid-sm); */
+    vertical-align: top;
+  }
+
+  thead th {
+    vertical-align: bottom;
   }
 }
 

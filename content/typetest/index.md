@@ -32,16 +32,16 @@ pageSpecificRobotsDirective: noindex
 <h3>Populations</h3>
 <p>Here is recent data on some European countries.</p>
 
-<table class="ex-alignment">
+<table>
 <thead>
-    <tr><th>Country</th><th class='nums'>Area</th><th class='nums'>Population</th><th class='nums'>GDP</th><th>Capital</th></tr>
+  <tr><th>Country</th><th>Area</th><th>Population</th><th>GDP</th><th>Capital</th></tr>
 </thead>
 <tbody>
-    <tr><td>Austria</td><td class='nums'>83,858</td><td class='nums'>8,169,929</td><td class='nums'>339</td><td>Vienna</td></tr>
-    <tr><td>Belgium</td><td class='nums'>30,528</td><td class='nums'>11,007,000</td><td class='nums'>410</td><td>Brussels</td></tr>
-    <tr><td>Denmark</td><td class='nums'>43,094</td><td class='nums'>5,564,219</td><td class='nums'>271</td><td>Copenhagen</td></tr>
-    <tr><td>France</td><td class='nums'>547,030</td><td class='nums'>66,104,000</td><td class='nums'>2,181</td><td>Paris</td></tr>
-    <tr><td>Germany</td><td class='nums'>357,021</td><td class='nums'>80,716,000</td><td class='nums'>3,032</td><td>Berlin</td></tr>
-    <tr><td>Greece</td><td class='nums'>131,957</td><td class='nums'>11,123,034</td><td class='nums'>176</td><td>Athens</td></tr>
+<tr><td>Austria</td><td>83,858</td><td>8,169,929</td><td>339</td><td>Vienna</td></tr>
+<tr><td>Belgium</td><td>30,528</td><td>11,007,000</td><td>410</td><td>Brussels</td></tr>
+<tr><td>Denmark</td><td>43,094</td><td>5,564,219</td><td>271</td><td>Copenhagen</td></tr>
+<tr><td>France</td><td>547,030</td><td>66,104,000</td><td>2,181</td><td>Paris</td></tr>
+<tr><td>Germany</td><td>357,021</td><td>80,716,000</td><td>3,032</td><td>Berlin</td></tr>
+<tr><td>Greece</td><td>131,957</td><td>11,123,034</td><td>176</td><td>Athens</td></tr>
 </tbody>
 </table>
