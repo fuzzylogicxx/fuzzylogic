@@ -209,9 +209,9 @@ export default async function(eleventyConfig) {
         // My guidance to the browser is:
         // Up to 52rem, the layout has no side rail and images fill the width.
         // Beyond that, wide landscape images can extend past the text into the space right of the rail,
-        // up to 52rem, but never beyond the viewport minus the rail and its gap (12rem).
+        // up to 50rem, but never beyond the viewport minus the rail and its gap (12rem).
         // Squares and portraits are narrower, so this over-estimates for them.
-        sizes: "(max-width: 52rem) 100vw, min(52rem, 100vw - 12rem)",
+        sizes: "(max-width: 52rem) 100vw, min(50rem, 100vw - 12rem)",
 			}
 		},
 

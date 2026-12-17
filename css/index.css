@@ -142,17 +142,14 @@
 
   /* It’s worth noting that code looks smaller than the text around it, and that
   is deliberate: the `font-size-adjust` on `body` also shrinks monospace fonts,
-  which have taller lowercase letters than Source Sans. So apart from `pre`,
-  we don’t set any further code font sizes here, as they’d compound the
-  existing one from `body`. */
+  which have taller lowercase letters than Source Sans. So we don’t set any further
+  code font sizes here, as they’d compound the existing one from `body`. */
   code {
     font-variant-numeric: slashed-zero;
   }
 
   /* code in code blocks, rather than inline in sentences etc */
   pre {
-    /* A little smaller than other code, so that longer lines fit */
-    font-size: 0.9em;
     overflow-x: auto;
   }
 
@@ -211,7 +208,7 @@
 
   figcaption {
     color: var(--color-grey-text);
-    font-size: var(--step--1);
+    font-size: var(--step--2);
     line-height: 1.2;
     
     /* A short keyline down the left-hand-side, in line with image left edge */
@@ -269,7 +266,7 @@
     We also allow the default spacing to be overridden via a custom property.
     */
     & > *:not(h1) + * {
-      margin-block-start: var(--prose-space, var(--space-s));
+      margin-block-start: var(--prose-space, var(--space-xs));
     }
 
     /* Reduce the space above elements that immediately follow headings
@@ -733,9 +730,31 @@
   # SEARCH
   ========================================================================== */
 
+@layer base {
+  @keyframes fadeIn {
+    /* For a two-step animation, defining only the start or the end is enough */
+    from {
+      opacity: 0;
+    }
+  }
+}
+
 @layer components {
+  .search,
+  .searchform-basic {
+    /* Reserve the height, to reduce layout shift while the search is enhanced */
+    min-block-size: 3.2em;
+  }
+
   .search {
     max-inline-size: var(--measure);
+  }
+
+  .searchform-basic {
+    /* Fade in the basic fallback form rather than showing it immediately. This
+    gives the Pagefind form time to load, so the swap is less jarring. If
+    Pagefind fails to load, the basic form still appears. */
+    animation: fadeIn 3s ease-in-out;
   }
 }
 
@@ -780,7 +799,7 @@
   Images keep their natural size if smaller, but figures take the full width so captions line up */
   @container (min-inline-size: 52rem) {
     .l-rail {
-      --img-wide: 52rem;
+      --img-wide: 50rem;
 
       & .img-landscape,
       & figure:has(.img-landscape) {
@@ -794,12 +813,12 @@
   }
 
   /* Lists have smaller headings, so their images stay closer to the text width.
-  Trial: option 1 is the text width, option 2 is 45.5rem.
+  Trial: option 1 is the text width, option 2 is 44rem.
   This has the same specificity as the .l-rail rule above, so it must stay after it */
   @container (min-inline-size: 52rem) {
     .post--summary {
       /* --img-wide: var(--measure); */
-      --img-wide: 45.5rem;
+      --img-wide: 44rem;
     }
   }
 
@@ -819,7 +838,7 @@
   beside it. The text keeps column 1, and the portrait goes in column 2 from the first row.
   It spans many (mostly empty) rows so that its height is spread across them rather than
   stretching the paragraphs. The figure keeps its place in the source, so the reading order is unchanged */
-  @container (min-inline-size: 74.5rem) {
+  @container (min-inline-size: 73rem) {
     .post:not(.post--summary) > .post__content:has(> figure .img-portrait) {
       grid-column: 2 / -1;
       display: grid;
@@ -847,6 +866,16 @@
         margin-block-start: 0;
       }
     }
+  }
+
+  .section-heading {
+    color: var(--color-grey-text);
+    font-family: "Source Sans Variable", Arial, system-ui, sans-serif;
+    font-size: var(--step--1);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    --opentype-case: on;
   }
 
   .post__meta {
