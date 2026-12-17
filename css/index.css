@@ -544,16 +544,18 @@
     --center-max-inline-size: 42em;
   }
 
+  /* Rail
+  Used on post pages and on each summary in post lists, whose source order is
+  header (title), metadata, content.
+  Narrow containers keep that order in normal flow. From 52rem (rail, gap and
+  a 40rem content column) the item marked .l-rail__side (the metadata) moves
+  into a column on the left */
+  
   /* The element whose width decides when .l-rail becomes two columns */
   .l-rail-container {
     container-type: inline-size;
   }
 
-  /* Rail
-  Used on posts, whose source order is header (title), metadata, content.
-  Narrow containers keep that order in normal flow. From 52rem (rail, gap and
-  a 40rem content column) the item marked .l-rail__side (the metadata) moves
-  into a column on the left */
   @container (min-inline-size: 52rem) {
     .l-rail {
       --rail-width: 9.5rem;
@@ -593,11 +595,9 @@
     align-items: center;
     flex-wrap: wrap;
 
-    /* if a --cluster-gap var is set, use that.
-      But we don’t set --cluster-gap with any default,
-      because (for now) when it’s passed in we want that value
-      to propagate to nested clusters too,
-      rather than the nested cluster resetting the gap to a default value. */
+    /* Use --cluster-gap if it’s set, otherwise fall back to --space-s.
+      We deliberately don’t declare --cluster-gap here, so that a value set on an
+      outer cluster is inherited by nested ones. */
     gap: var(--cluster-gap, var(--space-s));
   }
 
@@ -650,6 +650,22 @@
   # ICONS
   ========================================================================== */
 
+@layer components {
+  /* A link or label with a small icon beside it, such as “Continue reading →” */
+  .text-icon-pair {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.125em;
+
+    & > svg {
+      /* Don’t let long text squash the icon */
+      flex-shrink: 0;
+      inline-size: 0.75em;
+      block-size: 0.75em;
+    }
+  }
+}
+
 
 
 /* ==========================================================================
@@ -661,6 +677,14 @@
 /* ==========================================================================
   # TAGS
   ========================================================================== */
+
+@layer components {
+  /* The tags under a post. The nested list is also a cluster, so it inherits
+  this tighter gap */
+  .tags {
+    --cluster-gap: var(--space-2xs);
+  }
+}
 
 
 
@@ -679,8 +703,6 @@
 /* ==========================================================================
   # ARTICLES
   ========================================================================== */
-
-/* this is horrible. TODO: sort the HTML out. */
 
 @layer components {
   /* Lists of articles */
@@ -827,11 +849,6 @@
 
 /* ==========================================================================
   # PAGE FURNITURE
-  ========================================================================== */
-
-
-/* ==========================================================================
-  # BANNER
   ========================================================================== */
 
 
