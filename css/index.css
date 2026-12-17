@@ -165,8 +165,8 @@
     overflow-wrap: break-word;
   }
 
-  /* the following elements are either less readable,
-  or look wrong, if they stretch too wide. So we set
+  /* if the following elements stretch too wide they
+  become less readable, or look wrong. So we set
   a sensible max-width on them */
   p, li, blockquote, h4 {
     max-inline-size: var(--measure);
@@ -213,9 +213,10 @@
     color: var(--color-grey-text);
     font-size: var(--step--1);
     line-height: 1.2;
-    margin-block-start: 0.5em;
-    /* A short rule down the side, in line with the image’s left edge, as on BBC News */
+    
+    /* A short keyline down the left-hand-side, in line with image left edge */
     border-inline-start: var(--border-thin) solid var(--color-grey-dark);
+    margin-block-start: 0.5em;
     padding-inline-start: 0.5em;
   }
 
@@ -225,20 +226,20 @@
 
   /* Sup and sub */
   @supports ( font-variant-position: sub ) {
-      sub, .sub {
-          vertical-align: baseline;
-          font-size: 100%;
-          line-height: inherit;
-          font-variant-position: sub;
-      }
+    sub, .sub {
+        vertical-align: baseline;
+        font-size: 100%;
+        line-height: inherit;
+        font-variant-position: sub;
+    }
   }
   @supports ( font-variant-position: super ) {
-      sup, .sup {
-          vertical-align: baseline;
-          font-size: 100%;
-          line-height: inherit;
-          font-variant-position: super;
-      }
+    sup, .sup {
+        vertical-align: baseline;
+        font-size: 100%;
+        line-height: inherit;
+        font-variant-position: super;
+    }
   }
 
   .prose {
@@ -297,9 +298,9 @@
 
   blockquote {
     border-inline-start: var(--border-thick) solid var(--color-grey);
+    font-style: italic;
     font-weight: 410;
     padding-inline-start: var(--space-xs);
-    font-style: italic;
 
     & > * + * {
       margin-block-start: var(--space-s);
@@ -314,7 +315,7 @@
     quotes: '‘' '’' '“' '”';
   }
 
-  /* Blockquotes get quote marks without needing a class. Double marks first,
+  /* Give blockquotes quote marks without needing a class. Double marks first,
   then single for any quote inside. */
   blockquote,
   blockquote :is(p, q) {
@@ -341,7 +342,6 @@
     padding: 0.5em;
     border-bottom: 1px solid var(--color-grey-mid);
     text-align: left;
-    /* line-height: var(--textgrid-sm); */
     vertical-align: top;
   }
 
@@ -421,28 +421,21 @@
   ========================================================================== */
 
 /*
-  * 1. Remove the border on images in older browsers.
-  * 2. Set images to display block because we will never want to display them inline.
-  * 3. Prevent wide images from overflowing their parent, and cap their width sensibly.
-  * 4. Ensure an image’s aspect ratio is maintained when it has the HTML height attribute set AND also CSS max-width has been triggered.
-  * 5. Utility to set an image or other media to 100% container-width so that we know it will achieve that width even if
+  * 1. Set images to display block because we will never want to display them inline.
+  * 2. Prevent wide images from overflowing their parent, and cap their width sensibly.
+  * 3. Ensure an image’s aspect ratio is maintained when it has the HTML height attribute set AND also CSS max-width has been triggered.
+  * 4. Utility to set an image or other media to 100% container-width so that we know it will achieve that width even if
         it has a width attribute (present for performance reasons) set to something narrower. Note: I have not included height: auto.
         It’s only required when the image has the HTML height attribute set and I already have a previous rule handling that.
 */
 
 @layer base {
-  img,
-  picture {
-    max-inline-size: 100%;
-  }
-  
   img {
     /* [1] */
-    /* [2] */
     display: block;
-    /* [3] */
+    /* [2] */
     max-inline-size: min(60rem, 100%);
-    /* [4] */
+    /* [3] */
     &[height] {
       block-size: auto;
     }
@@ -450,7 +443,7 @@
 }
 
 @layer utilities {
-  /* [5] */
+  /* [4] */
   .u-full-parent-width {
     inline-size: 100% !important;
   }
@@ -469,7 +462,7 @@
   You can’t unset or modify gap on an “exception” element. You also get situations when
   there are other, non-gap styles acting on elements, and end up with gap and margin-block-start
   combining in an undesirable way.
-  - When setting or overriding the --stack-gap value, always set it on the children.
+  - When setting or overriding the --stack-space value, always set it on the children.
   Do not “hoist” it up. If we set it on the parent, it will get overridden if the parent
   becomes a child in nesting.
   */
@@ -481,7 +474,7 @@
     /* The child combinator (>) ensures the margins only apply
     to children of the .l-stack element (and not more deeply nested elements). */
     & > * + * {
-      margin-block-start: var(--stack-gap, var(--space-s));
+      margin-block-start: var(--stack-space, var(--space-s));
     }
 
     /* Where the Stack is the only child of its parent, nothing forces it to stretch.
@@ -493,7 +486,7 @@
   }
 
   .l-stack--large > * + * {
-    --stack-gap: var(--space-l);
+    --stack-space: var(--space-l);
   }
 
   /* Recursive stack
@@ -504,19 +497,21 @@
   in case the “child combinator” versus “without child combinator” approaches conflict.
   */
   .l-stack-recursive * + *  {
-    margin-block-start: var(--stack-gap, var(--space-s));
+    margin-block-start: var(--stack-space, var(--space-s));
   }
 
   /* Exceptions:
-  Give one or more “stack item” elements within a stack a different “space above” value than
-  the others. Target that/those elements via an appropriate selector; perhaps a class.
-  Set the --stack-gap variable as desired.
-  (If the element is itself a stack, the customised --stack-gap variable should not propagate undesirably to its children,
-  so long as all stack styles that use the custom property always position it on _stack children_ like I mention in usage notes above.)
-  Note: you could also add `.stack-exception + *` to the selector, to apply the spacing below the element as well as above.
+  Here’s how to give one or more “stack item” elements within a stack a different “space above”
+  value than the others. Target that/those elements via an appropriate selector; perhaps a class.
+  Within that, set the --stack-space variable as desired.
+  (If the element is itself a stack, the customised --stack-space variable should not propagate
+  undesirably to its children, as long as all stack styles that use the custom property always
+  position it on _stack children_ like I mention in usage notes above.)
+  Note: you could also add `.stack-exception + *` to the selector, to apply the different spacing
+  after the element as well as before.
   Example:
   .stack-exception {
-    --stack-gap: var(--space-xl);
+    --stack-space: var(--space-xl);
   }
   */
 
