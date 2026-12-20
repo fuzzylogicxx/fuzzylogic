@@ -1020,6 +1020,12 @@
     display: flex;
     gap: 0.5rem;
     align-items: center;
+    color: var(--color-dark);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--color-link-hover);
+    }
   }
 
   .logo__mark {
@@ -1028,6 +1034,14 @@
       whole pixels, because the thin strokes at the logomark's edges blur when it lands
       between pixels. */
     inline-size: round(clamp(3.25rem, calc(2.855rem + 1.607vw), 4rem), 1px);
+  }
+
+  .logo__text {
+    font-size: var(--step-0);
+    /* lowercase-heavy text looks high when its cap-height is centred on the logomark */
+    position: relative;
+    inset-block-start: 0.25em;
+    letter-spacing: -0.01em;
   }
 }
 
