@@ -145,7 +145,16 @@
   which have taller lowercase letters than Source Sans. So we don’t set any further
   code font sizes here, as they’d compound the existing one from `body`. */
   code {
+    font-style: normal;
     font-variant-numeric: slashed-zero;
+  }
+
+  /* Set inline code apart with a softer colour. Code in links and headings
+  keeps the colour around it */
+  :not(pre, a, h1, h2, h3, h4, h5, h6) > code {
+    color: var(--color-code);
+    /* Stop the monospace font making its line taller than the others */
+    line-height: 1;
   }
 
   /* code in code blocks, rather than inline in sentences etc */
@@ -277,6 +286,13 @@
     & > h4 + *,
     & > :where(.ha) + * {
       --prose-space: var(--space-2xs);
+    }
+
+    /* Space between list items, a little less than between paragraphs. Lists with
+    role="list", such as tags, lay out their own items */
+    & :where(ul, ol):not([role='list']) > li + li,
+    & li > :where(ul, ol) {
+      margin-block-start: var(--space-2xs);
     }
 
     /* Increase the space above headings */
