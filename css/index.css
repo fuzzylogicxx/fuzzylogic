@@ -231,6 +231,8 @@
   }
 
   /* Sup and sub */
+  /* Source Sans has subscript digits but no subscript letters, so a letter
+  in <sub> looks like normal text */
   @supports ( font-variant-position: sub ) {
     sub, .sub {
         vertical-align: baseline;
@@ -1177,6 +1179,4 @@
   .afrc { font-variant-numeric: stacked-fractions; }
   .ordn { font-variant-numeric: ordinal; }
   .smcp { font-variant-caps: small-caps; }
-  .c2sc { font-variant-caps: unicase; }
-  .hist { font-variant-alternates: historical-forms; }
 }

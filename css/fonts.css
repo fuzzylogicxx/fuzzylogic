@@ -6,8 +6,8 @@
   /* Sans, regular */
   @font-face {
     font-family: 'Source Sans Variable';
-    src: url('/fonts/sans/SourceSans3VF-Upright.woff2') format('woff2') tech(variations),
-       url('/fonts/sans/SourceSans3VF-Upright.woff2') format('woff2-variations');
+    src: url('/fonts/sans/SourceSans3VF-Upright-subset.woff2') format('woff2') tech(variations),
+       url('/fonts/sans/SourceSans3VF-Upright-subset.woff2') format('woff2-variations');
     font-weight: 1 1000;
     font-stretch: 50% 200%;
     font-style: normal;
@@ -17,8 +17,8 @@
   /* Sans, italic */
   @font-face {
     font-family: 'Source Sans Variable';
-    src: url('/fonts/sans/SourceSans3VF-Italic.woff2') format('woff2') tech(variations),
-        url('/fonts/sans/SourceSans3VF-Italic.woff2') format('woff2-variations');
+    src: url('/fonts/sans/SourceSans3VF-Italic-subset.woff2') format('woff2') tech(variations),
+        url('/fonts/sans/SourceSans3VF-Italic-subset.woff2') format('woff2-variations');
     font-weight: 1 1000;
     font-stretch: 50% 200%;
     font-style: italic;
