@@ -1,0 +1,67 @@
+/* ==========================================================================
+  # DESIGN TOKENS AS CUSTOM PROPERTIES
+  ========================================================================== */
+
+@layer base {
+  :root {
+    /* Colours */
+    --color-dark: #141414;
+    --color-light: #fff;
+    --color-grey-with-hue: #f0f0f0;
+    --color-grey: #eee;
+    --color-grey-mid: #ddd;
+    --color-grey-dark: #ccc;
+    --color-grey-text: #757575;
+    --color-code: #545454;
+    --color-link: rgb(14, 131, 123);
+    --color-link-hover: rgb(8,78,73); /* 40% darker. Less than 30% wasn’t noticeable on hover */
+
+    /* Measure */
+    --measure: 40.5rem;
+    --h1-measure: 43rem;
+
+    /* Borders */
+    --border-thin: 1px;
+    --border-thick: 4px;
+
+    /* Feature switches, flipped by utility classes */
+    --opentype-case: off;
+    --opentype-sinf: off;
+
+    /* Fluid type, moving between two modular scales (i) tighter; and ii) more expansive)
+        @link https://utopia.fyi/type/calculator?c=320,17,1.067,1140,20,1.125,5,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l */
+    --step--2: clamp(0.93rem, calc(0.91rem + 0.11vw), 0.99rem);
+    --step--1: clamp(1.00rem, calc(0.95rem + 0.23vw), 1.11rem);
+    --step-0: clamp(1.06rem, calc(0.99rem + 0.37vw), 1.25rem);
+    --step-1: clamp(1.13rem, calc(1.03rem + 0.53vw), 1.41rem);
+    --step-2: clamp(1.21rem, calc(1.06rem + 0.73vw), 1.58rem);
+    --step-3: clamp(1.29rem, calc(1.10rem + 0.95vw), 1.78rem);
+    --step-4: clamp(1.38rem, calc(1.13rem + 1.22vw), 2.00rem);
+    --step-5: clamp(1.47rem, calc(1.16rem + 1.53vw), 2.25rem);
+
+    /* Fluid space, moving between two modular scales (i) tighter; and ii) more expansive)
+        @link https://utopia.fyi/space/calculator?c=320,17,1.067,1140,20,1.125,5,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l */
+    --space-3xs: clamp(0.25rem, calc(0.23rem + 0.12vw), 0.31rem);
+    --space-2xs: clamp(0.56rem, calc(0.54rem + 0.12vw), 0.63rem);
+    --space-xs: clamp(0.81rem, calc(0.76rem + 0.24vw), 0.94rem);
+    --space-s: clamp(1.06rem, calc(0.99rem + 0.37vw), 1.25rem);
+    --space-m: clamp(1.63rem, calc(1.53rem + 0.49vw), 1.88rem);
+    --space-l: clamp(2.13rem, calc(1.98rem + 0.73vw), 2.50rem);
+    --space-xl: clamp(3.19rem, calc(2.97rem + 1.10vw), 3.75rem);
+    --space-2xl: clamp(4.25rem, calc(3.96rem + 1.46vw), 5.00rem);
+    --space-3xl: clamp(6.38rem, calc(5.94rem + 2.20vw), 7.50rem);
+
+    /* One-up pairs */
+    --space-3xs-2xs: clamp(0.25rem, calc(0.10rem + 0.73vw), 0.63rem);
+    --space-2xs-xs: clamp(0.56rem, calc(0.42rem + 0.73vw), 0.94rem);
+    --space-xs-s: clamp(0.81rem, calc(0.64rem + 0.85vw), 1.25rem);
+    --space-s-m: clamp(1.06rem, calc(0.75rem + 1.59vw), 1.88rem);
+    --space-m-l: clamp(1.63rem, calc(1.28rem + 1.71vw), 2.50rem);
+    --space-l-xl: clamp(2.13rem, calc(1.49rem + 3.17vw), 3.75rem);
+    --space-xl-2xl: clamp(3.19rem, calc(2.48rem + 3.54vw), 5.00rem);
+    --space-2xl-3xl: clamp(4.25rem, calc(2.98rem + 6.34vw), 7.50rem);
+
+    /* Custom pairs */
+    --space-s-l: clamp(1.06rem, calc(0.50rem + 2.80vw), 2.50rem);
+  }
+}

@@ -18,13 +18,13 @@ I have to admit that learning Grid did not come easy at first. Wrapped up in thi
 
 A turning point came while attending Rachel Andrew’s talk [Graduating to Grid](https://aneventapart.com/news/post/graduating-to-grid-by-rachel-andrew-aea-video) in which she advised that when things start to feel complicated, remember that:
 
-> “It’s all just _a grid of lines_.”
+> It’s all just _a grid of lines_.
 
 For me, concentrating primarily on the _grid-lines_ and not the stuff within and without helped simplify the overall concept and make all the supporting features click into place.
 
 At the same conference, [Eric Meyer](https://meyerweb.com/) acknowledged that a given layout challenge might be accomplished using either Flexbox _or_ Grid, so in order to standardise your team’s approach it can be useful to set a rule such as:
 
-> “Grid for general layout; Flexbox for components.”
+> Grid for general layout; Flexbox for components.
 
 [Jen Simmons](http://jensimmons.com/) also gave a presentation that included several code examples which used Grid at the layout level and Flexbox at the component level.
 

@@ -1,3 +1,5 @@
+{#- Set postTitleTag before including this, where an h2 would not suit the page -#}
+{% set titleTag = postTitleTag or "h2" %}
 <div class="post-list h-feed">
   {% for post in postslist %}
   <article class="post post--summary post-list__item prose l-rail h-entry">
@@ -5,7 +7,7 @@
     {% set showsTitle = (post.data.tags[1] !== 'note' or post.data.noteWithTitle) %}
     {% if showsTitle -%}
       <header class="post__header prose">
-        <h3 class="post__title"><a rel="bookmark" class="p-name u-url" href="{{ post.url | url }}">{{ post.data.title }}</a></h3>
+        <{{ titleTag }} class="post__title"><a rel="bookmark" class="p-name u-url" href="{{ post.url | url }}">{{ post.data.title }}</a></{{ titleTag }}>
       </header>
     {% endif -%}
     {% set metaType = post.data.postType %}
@@ -29,7 +31,7 @@
       {#- The title link is the entry's permalink when it is shown; otherwise this link is -#}
       <a class="text-icon-pair{% if not showsTitle %} u-url{% endif %}" href="{{ post.url | url }}"{% if not showsTitle %} rel="bookmark"{% endif %}>
         <span>Continue reading <span class="u-visually-hidden">“{{ post.data.title }}”</span></span>
-        <svg class="text-icon-pair-icon" aria-hidden="true" focusable="false" width="1em" height="1em"><use xlink:href="#icon-arrow-right"></use></svg>
+        <svg aria-hidden="true" width="1em" height="1em"><use href="#icon-arrow-right"></use></svg>
       </a>
     </footer>
     {% endif -%}

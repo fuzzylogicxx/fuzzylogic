@@ -16,15 +16,15 @@ eleventyNavigation:
     <div class="form__fields">
       <div class="form__field">
         <label for="name">Your name</label>
-        <input id="name" type="text" name="name" />
+        <input id="name" type="text" name="name" autocomplete="name" />
       </div>
       <div class="form__field">
         <label for="email">Your email address</label>
-        <input id="email" type="email" name="email" />
+        <input id="email" type="email" name="email" autocomplete="email" required />
       </div>
       <div class="form__field">
         <label for="message">Message</label>
-        <textarea id="message" name="message" rows="5" cols="20"></textarea>
+        <textarea id="message" name="message" rows="5" cols="20" required></textarea>
       </div>
       <div>
         <button type="submit">Send message</button>
