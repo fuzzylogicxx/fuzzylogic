@@ -1046,10 +1046,18 @@
     margin-block-start: auto;
     padding-block: var(--space-m);
     padding-inline: var(--space-s);
-  }
+    background-color: var(--color-grey-with-hue);
+    font-size: var(--step--1);
 
-  .global-footer__grid {
-    --switcher-gap: var(--space-m, 1rem);
+    /* the footer has a grey background against which our standard
+    link colour would have insufficient contrast, so darken links */
+    a {
+      color: var(--color-dark);
+
+      &:hover {
+        color: var(--color-link-hover);
+      }
+    }
   }
 }
 
