@@ -8,20 +8,10 @@ import { cp } from "node:fs/promises";
 
 // Filters and functions that deserve their own dedicated space
 import pluginFilters from "./_config/filters.js";
-import { imageShapes, prepareImages, CROPPED_DIR } from "./_lib/image-shapes.mjs";
+import { prepareImages, CROPPED_DIR } from "./_lib/image-shapes.mjs";
+import { configureMarkdownItPlugins } from "./_lib/markdown-plugins.mjs";
 
 // LH custom imports:
-
-// use markdown-it-anchors so I can add classes in my markdown posts,
-// like so {.post__intro}. If I were instead to write them as HTML (<p class="intro">),
-// any markdown (links etc) I put within the opening and closing HTML tags would
-// not get processed into HTML (annoyingly) unless I add silly empty lines above and below
-// the markdown content.
-import markdownItAttrs from 'markdown-it-attrs';
-
-// use markdown-it-anchors to turn the paragraphs that markdown-it automatically
-// wraps around images into <figure>s instead.
-import markdownItImplicitFigures from 'markdown-it-implicit-figures';
 
 // use cssnano (which is a configuration for postcss) to transform/minify the CSS we’ll bundle with 11ty Bundle
 import postCSS from "postcss";
@@ -53,22 +43,13 @@ export default async function(eleventyConfig) {
 	});
 
   // Add my own choice of plugins for markdown-it to 11ty’s provided markdown-it instance.
+  // The list, and why its order matters, lives in _lib/markdown-plugins.mjs, which the `md`
+  // filter also uses so that excerpts match.
   // Ref: https://www.11ty.dev/docs/languages/markdown/#add-your-own-plugins
-  // Note: I’m adding more than one, and the order matters.
-  // 'markdown-it-attrs' must run first, to turn a trailing `{.class}` into a class on the image
-  // and remove that text. 'markdown-it-implicit-figures' only creates a <figure> when an image
-  // is alone in its paragraph, so any leftover `{.class}` text would stop it doing so.
-  eleventyConfig.amendLibrary("md", (mdLib) => mdLib.use(markdownItAttrs));
-  eleventyConfig.amendLibrary("md", (mdLib) => mdLib.use(
-    markdownItImplicitFigures, {
-      figcaption: "title"
-    }
-  ));
+  eleventyConfig.amendLibrary("md", (mdLib) => mdLib.use(configureMarkdownItPlugins));
 
-  // Add classes describing each image’s shape, and swap in cropped copies where needed.
-  // The `md` filter in _config/filters.js does the same.
+  // Prepare the image classes and cropped copies that configureMarkdownItPlugins relies on.
   eleventyConfig.on("eleventy.before", () => prepareImages());
-  eleventyConfig.amendLibrary("md", (mdLib) => mdLib.use(imageShapes));
 
 	// Copy the contents of the `public` folder to the output folder
 	// For example, `./public/css/` ends up in `_site/css/`

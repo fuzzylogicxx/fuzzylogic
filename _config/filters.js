@@ -1,8 +1,6 @@
 import { DateTime } from "luxon";
 import markdownIt from "markdown-it";
-import markdownItAttrs from 'markdown-it-attrs';
-import markdownItImplicitFigures from 'markdown-it-implicit-figures';
-import { imageShapes } from '../_lib/image-shapes.mjs';
+import { configureMarkdownItPlugins } from '../_lib/markdown-plugins.mjs';
 
 export default function(eleventyConfig) {
 	// LH DIY’d.
@@ -18,16 +16,12 @@ export default function(eleventyConfig) {
   // per blog post in a list of posts, I want those excerpts rendered
   // as proper HTML – with bolding, italics, links etc – a string doesn’t cut it.
   // So I pass the excerpts through this.
-  // Note: the advanced markdown things I’m doing here (including <figure> around images etc)
-  // mirror the way I’ve configured 11ty’s own markdown parser in eleventy.config.js.
-  // I want the exact same HTML results when I generate HTML from markdown using this filter.
+  // Note: configureMarkdownItPlugins (also used by 11ty’s own markdown parser in eleventy.config.js)
+  // applies the same plugins in the same order, so that I get the exact same HTML results
+  // when I generate HTML from markdown using this filter.
   // Ref: https://github.com/11ty/eleventy/issues/1380#issuecomment-698457560
   eleventyConfig.addFilter("md", (content = "") => {
-    return markdownIt()
-      .use(markdownItAttrs)
-      .use(markdownItImplicitFigures, { figcaption: "title"})
-      .use(imageShapes)
-      .render(content);
+    return configureMarkdownItPlugins(markdownIt()).render(content);
   });
 
   // apply HTML `loading` and `decoding` attributes to images
