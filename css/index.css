@@ -767,6 +767,7 @@
   /* Lists of articles */
   .post-list__item {
     padding-block-start: var(--space-m);
+    border-block-start: var(--border-thin) solid var(--color-grey-mid);
   }
 
   .post-list__item + .post-list__item {
@@ -776,6 +777,7 @@
   /* Close the list with a divider only when pagination links follow it */
   .post-list:has(+ .traverse a) {
     padding-block-end: var(--space-l);
+    border-block-end: var(--border-thin) solid var(--color-grey-mid);
   }
 
   /* Sensible image max-widths for different image shapes and contexts. 
@@ -981,6 +983,7 @@
   .global-header {
     padding-block: var(--space-s) var(--space-xs-s);
     padding-inline: var(--space-s);
+    border-block-end: var(--border-thin) solid var(--color-grey-mid);
   }
 }
 
@@ -991,6 +994,7 @@
 
 @layer components {
   .primary-content__intro {
+    background-color: var(--color-grey-with-hue);
     padding-block: var(--space-m-l);
     padding-inline: var(--space-s);
   }
