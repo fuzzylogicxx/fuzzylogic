@@ -5,8 +5,9 @@ import test from 'node:test';
 import {siteDir} from './helpers/site-paths.mjs';
 
 // A cascade layer's priority is fixed by its first mention, so the order statement
-// has to come before any other CSS on the page. Child layouts add to the CSS bundle
-// before base.njk does, which is why the statement must not be part of the bundle.
+// has to come before any other CSS on the page. Nested 11ty layouts, such as post.njk,
+// add CSS (like the Prism theme) to the bundle before base.njk does, so the statement
+// must not be part of the bundle.
 const order =
   'thirdparty-weak,base,layouts,links,components,utilities,thirdparty-protected';
 

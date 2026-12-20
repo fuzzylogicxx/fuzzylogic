@@ -39,8 +39,11 @@
 		{#- Grab the amalgamated CSS bundle for the page and render as inlined CSS (for fastest performance in production) #}
 		{#- css/layers.css declares the cascade layers, lowest priority first. Third-party styles go in one of two
     layers: thirdparty-weak for those the site's own styles should be able to override, such as the syntax
-    theme, and thirdparty-protected for widgets that should work as shipped. The statement stays outside the bundle because child layouts add
-    to the bundle first, and the first mention of a layer fixes its priority #}
+    theme, and thirdparty-protected for widgets that should work as shipped.
+
+    The first mention of a layer fixes its priority. Nested 11ty layouts, such as post.njk, add CSS
+    (like the Prism theme for code blocks) to the bundle before this layout does. If that CSS were the
+    first to mention a layer, the order would be wrong. So the layers are declared first, outside the CSS bundle #}
 		<style>{% include "css/layers.css" %}{% getBundle "css" %}</style>
 
     {#- Add the heading-anchors web component to the JavaScript bundle #}
