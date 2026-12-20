@@ -1036,6 +1036,14 @@
   # PRIMARY NAV
   ========================================================================== */
 
+@layer components {
+  .primary-navigation [aria-current='page'] {
+    color: var(--color-link-hover);
+    /* A thicker underline, so that colour isn’t the only difference */
+    text-decoration-thickness: 0.15em;
+  }
+}
+
 
 /* ==========================================================================
   # GLOBAL FOOTER
