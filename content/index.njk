@@ -5,6 +5,8 @@ const bodyclass = "page-home";
 ---
 
 {% set postslist = collections.posts | head(-1 * numberOfLatestPostsToShow) | reverse %}
+{# These titles sit under the “Latest posts” h2 #}
+{% set postTitleTag = "h3" %}
 {% include "postslist.njk" %}
 
 {# List every content page in the project #}

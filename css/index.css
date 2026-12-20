@@ -681,12 +681,6 @@
 
 
 /* ==========================================================================
-  # BUTTONS
-  ========================================================================== */
-
-
-
-/* ==========================================================================
   # TAGS
   ========================================================================== */
 
@@ -794,6 +788,11 @@
   .post-list:has(+ .traverse a) {
     padding-block-end: var(--space-l);
     border-block-end: var(--border-thin) solid var(--color-grey-mid);
+  }
+
+  /* List titles look the same whether they are an h2 or an h3 */
+  .post--summary .post__title {
+    font-size: var(--step-1);
   }
 
   /* Sensible image max-widths for different image shapes and contexts. 
@@ -986,12 +985,6 @@
 
 
 /* ==========================================================================
-  # PAGE FURNITURE
-  ========================================================================== */
-
-
-
-/* ==========================================================================
   # GLOBAL HEADER
   ========================================================================== */
 
@@ -1109,6 +1102,14 @@
   ========================================================================== */
 
 @layer components {
+  /* Reserve room for the “#” links until the script adds them, so that headings
+  don’t shift */
+  heading-anchors:not(:defined) :is(h2, h3, h4, h5, h6)::after {
+    content: "#";
+    padding-inline: 0.25em;
+    opacity: 0;
+  }
+
   .ha {
     /* stop this “special inserted element” from getting stack space */
     margin-block-start: 0;
