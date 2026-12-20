@@ -395,19 +395,18 @@
 
   /* [3] */
   .u-hidden-until-focused {
-    inset-inline-start: -100vw;
-    position: absolute;
-  }
-
-  .u-hidden-until-focused__item {
-    z-index: 1;
-    inset-inline-start: 0;
-    padding: 0.75em;
     position: fixed;
     inset-block-start: 0;
-    transform: translateY(-10em);
+    inset-inline-start: 0;
+    z-index: 1;
+    padding: 0.75em;
+    background-color: var(--color-link-hover);
+    color: var(--color-light);
+    translate: 0 -10em;
+    transition: translate 0.2s ease-in-out;
+
     &:focus {
-      transform: translateY(0em);
+      translate: 0;
     }
   }
 }
