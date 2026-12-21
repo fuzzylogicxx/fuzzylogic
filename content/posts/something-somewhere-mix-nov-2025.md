@@ -24,9 +24,9 @@ Or [download the mix](https://drive.google.com/file/d/1fu7Mxvx4aaTqMPEa2tONsNd7O
 
 The tracklist is:
 
-1. Other Lands - The Caged Mind
-1. Reflection - Cube Loop (Morgan Geist mix)
-1. Suzanne Kraft - Dj Safety Track
+1. Other Lands – The Caged Mind
+1. Reflection – Cube Loop (Morgan Geist mix)
+1. Suzanne Kraft – Dj Safety Track
 1. DJ Joe Lewis – Midnight Dancing
 1. Ryan Spencer – Between Dreams
 1. Two the hardway – Who said?

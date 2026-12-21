@@ -22,7 +22,7 @@ draft: false
 ---
 [Max Böck just tweeted his excitement about htmx](https://twitter.com/mxbck/status/1581595524180094977):
 
-> htmx (and similar "HTML over the wire" approaches) could someday replace Javascript SPAs. Cool to see a real-world case study on that, and with promising results
+> htmx (and similar “HTML over the wire” approaches) could someday replace Javascript SPAs. Cool to see a real-world case study on that, and with promising results
 
 
 There’s similar excitement at my place of work (and among the Rails community in general) about [Turbo](https://turbo.hotwired.dev/). It promises:
@@ -37,7 +37,7 @@ However I have some concerns.
 
 I’m concerned about the “no javascript” language being used, for example in articles titled [Hotwire: reactive Rails with no JavaScript](https://evilmartians.com/chronicles/hotwire-reactive-rails-with-no-javascript). Let’s be clear about what Turbo and htmx are in simple material terms. As Reddit user nnuri puts it in [do Hotwire and htmx have a commitment to accessibility?](https://www.reddit.com/r/rails/comments/tx8lj7/does_hotwire_have_an_a11y_commitment/) the approach is based on:
 
-> a JavaScript library in the client's browser that manipulates the DOM.
+> a JavaScript library in the client’s browser that manipulates the DOM.
 
 Your UI that uses htmx or Turbo is dependent on that JS library. And JS is the most brittle part of the stack. So you need to think about resilience and access. The [htmx docs has a section on progressive enhancement](https://htmx.org/docs/#progressive_enhancement) but I’m not convinced it’s part of the design. 
 

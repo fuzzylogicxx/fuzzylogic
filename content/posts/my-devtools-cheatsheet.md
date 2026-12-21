@@ -64,4 +64,4 @@ Go to tab _Network_ then change _Throttling_ to your desired setting, for exampl
 
 ## References
 
-- [How to view and edit JavaScript in your browser's developer tools](https://gomakethings.com/how-to-view-and-edit-javascript-in-your-browsers-developer-tools/)
+- [How to view and edit JavaScript in your browser’s developer tools](https://gomakethings.com/how-to-view-and-edit-javascript-in-your-browsers-developer-tools/)

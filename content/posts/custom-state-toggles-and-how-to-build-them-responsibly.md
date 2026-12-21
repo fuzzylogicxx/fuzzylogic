@@ -40,7 +40,7 @@ Possible enhanced versions:
 
 > Radio buttons are … typically part of a larger form area of a document. It may be acceptable to use a pattern like this outside of the context of a form…
 >
-> Alternatively, a grouping of `button` elements that are aware of each other's state, and utilize `aria-pressed="true/false"` to indicate their own state, may be more appropriate and understandable to users.
+> Alternatively, a grouping of `button` elements that are aware of each other’s state, and utilize `aria-pressed="true/false"` to indicate their own state, may be more appropriate and understandable to users.
 
 How to implement a `<button>` with `aria-pressed` solution.
 

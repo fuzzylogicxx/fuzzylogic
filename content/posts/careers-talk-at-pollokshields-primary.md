@@ -28,7 +28,7 @@ I’m not the most confident public speaker these days. So I had mixed emotions 
 
 However, I liked the theme of helping the kids to expand their horizons. And I’m keen to be involved in the local community, so this was a good opportunity.
 
-I also had my fears dispelled somewhat when I heard that although there’d be lots of kids they were all around 11 years old. I’m working on my presenting and workshop facilitation skills at the moment so again, a good opportunity with – hopefully - a captive and gentle crowd!
+I also had my fears dispelled somewhat when I heard that although there’d be lots of kids they were all around 11 years old. I’m working on my presenting and workshop facilitation skills at the moment so again, a good opportunity with – hopefully – a captive and gentle crowd!
 
 I’m pleased to say it went well and generally gave me a warm glow. On reflection I think I prepared well, my nerves were manageable, and I communicated clearly. The kids were lovely and asked lots of questions! What characteristics do you need to be a good software engineer? Did my parents support my career choices? And so on.
 

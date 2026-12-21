@@ -43,4 +43,4 @@ McGarvey finishes by switching to his angry, in-your-face, baseball cap wearing 
 
 Again, I really enjoyed this show, and felt that McGarvey was just as powerful in the flesh as on paper, if not more so. There were maybe a few too many narrative devices and gimmicks going on than necessary, but he’s a really interesting voice and continually says things which make me think and challenge myself.
 
-I think his new BBC show, [Darren McGarvey's Scotland](https://www.bbc.co.uk/programmes/m00087lh) will definitely be one to watch.
+I think his new BBC show, [Darren McGarvey’s Scotland](https://www.bbc.co.uk/programmes/m00087lh) will definitely be one to watch.

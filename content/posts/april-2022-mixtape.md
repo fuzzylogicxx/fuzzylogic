@@ -46,9 +46,9 @@ I put together a fairly spacey and mellow selection of laidback electronic sound
 
 Here’s the tracklist:
 
-* Nale Sinephro - Space 1
-* Culross Close - To Belong
-* Other Lands - Matter (Reshaped)
+* Nale Sinephro – Space 1
+* Culross Close – To Belong
+* Other Lands – Matter (Reshaped)
 * Mato – Summer Madness
 * Desmond Chambers – Haly Gully
 * Tom Churchill – Cast adrift
@@ -57,7 +57,7 @@ Here’s the tracklist:
 * Fuga Ronto – Columbo De Domingo
 * dreamcastmoe — l foot right
 * Lord of the isles — Novwo
-* Kofi B - Mmobrowa (Hagan Edit)
+* Kofi B – Mmobrowa (Hagan Edit)
 * State of grace — That’s when we’ll be free
 
 This was a nice opportunity to get back into the rhythm of programming music of varying styles and tempos. Kit-wise, I used two Technics 1210s, a Pioneer XDJ-700, an Isonoe 420 mixer and an Eventide Timefactor delay.

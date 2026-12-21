@@ -55,7 +55,7 @@ However if still makes sense to use a background image and performance is import
 
 From [MDN’s preload docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Link_types/preload), preload allows:
 
-> specifying resources that your page will need very soon, which you want to start loading early in the page lifecycle, before browsers' main rendering machinery kicks in. This ensures they are available earlier and are less likely to block the page's render, improving performance.
+> specifying resources that your page will need very soon, which you want to start loading early in the page lifecycle, before browsers’ main rendering machinery kicks in. This ensures they are available earlier and are less likely to block the page’s render, improving performance.
 
 The benefits are most clearly seen on large and late-discovered resources. For example:
 

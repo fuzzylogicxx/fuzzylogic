@@ -22,7 +22,7 @@ Here’s what I played.
 
 1. New Order – Confusion (instrumental) – Factory
 2. Karen Young – Hot for you (dub two) – Sunshine
-3. Benedek – Doodat - L.I.E.S.
+3. Benedek – Doodat – L.I.E.S.
 4. Newcleus – Cyborg Dance – Sunnyview
 5. Neil Landstrumm – Sahara – CPU
 6. Candy Flip – Evolution – Debut

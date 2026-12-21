@@ -27,7 +27,7 @@ Clair and I, along with our pal Fiona, just went to see [Banksy’s Cut and run 
 
 He mentions that one of the main reasons he chose Glasgow’s GOMA is because the ever-present cone on the head of the Duke of Wellington statue outside is his favourite work of art in the UK.
 
-> …the statue out the front has had a cone on its head continuously for the past 40 odd years. Despite the best efforts of the council and the police, every time one is removed another takes its place."
+> …the statue out the front has had a cone on its head continuously for the past 40 odd years. Despite the best efforts of the council and the police, every time one is removed another takes its place.”
 
 I really enjoyed the way the exhibition was arranged and presented with the various use of corridors, rooms, concourses and other objects such as elevators and phone booths.
 

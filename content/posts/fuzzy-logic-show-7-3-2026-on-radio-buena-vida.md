@@ -37,7 +37,7 @@ Here’s what I played:
 13. The Cool Notes – Natural Energy (Abstract Dance)
 14. Abacus – Music for table tennis (D3 Elements)
 15. Kyle Hall – Ghost Dog (Forget the clock)
-16. Psyance - Andromeda’s Dance
+16. Psyance – Andromeda’s Dance
 17. Larry P. Rauson – Music Mental #4 (New Generation)
 18. Romaal Kultan – Lock (Self-released) 
 

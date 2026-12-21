@@ -39,7 +39,7 @@ Full details:
 
 Heydon (https://inclusive-components.design/menus-menu-buttons/): 
 
-makes the distinction between i) TOC-style navigation, ii) "hamburger button"-based menu toggling; and iii) true menus i.e. for choosing actions from a list of controls.
+makes the distinction between i) TOC-style navigation, ii) “hamburger button”-based menu toggling; and iii) true menus i.e. for choosing actions from a list of controls.
 
 i) a navigation submenu (or dropdown) is a table of contents rather than a true menu.
 

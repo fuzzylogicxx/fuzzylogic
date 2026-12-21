@@ -12,7 +12,7 @@ Some points of note:
 - Accessible (WCAG AA)
 - uses the h-resume Microformat
 - uses a Spellcheck Linter
-- Search Engine Optimized (meta, JSON-LD, etc...)
+- Search Engine Optimized (meta, JSON-LD, etc…)
 - Built with Eleventy
 - Netlify-ready (although hosting choice is up to you)
 - Critical CSS Inlined

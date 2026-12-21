@@ -24,21 +24,21 @@ Thanks once again to Matt Hobbs and GOV.UK for sharing their website visitor sta
 
 > [GOV.UK](https://t.co/CcU3PLPTpj) stats for January (1-31): 
 >
-> \- Chrome - 45.08% 
+> \- Chrome – 45.08% 
 >
-> \- Safari - 36.82% 
+> \- Safari – 36.82% 
 >
-> \- Edge - 7.38% 
+> \- Edge – 7.38% 
 >
-> \- Samsung Internet - 7.08% 
+> \- Samsung Internet – 7.08% 
 >
-> \- Firefox - 1.35% 
+> \- Firefox – 1.35% 
 >
-> \- Android Webview - 0.72% 
+> \- Android Webview – 0.72% 
 >
-> \- Safari (in-app) - 0.61% 
+> \- Safari (in-app) – 0.61% 
 >
-> \- Internet Explorer - 0.5% 
+> \- Internet Explorer – 0.5% 
 >
 > 100% = 187,969,863
 >

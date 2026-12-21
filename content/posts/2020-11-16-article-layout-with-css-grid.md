@@ -7,7 +7,7 @@ linkTarget: "https://mastery.games/post/article-grid-layout/"
 ---
 Very clever responsive `<article>` layout  (with gutters and breakout images) achieved using CSS Grid, `minmax()`, the `ch` unit and a minimum of fuss. It scales automatically from narrow to wide viewports with no `auto` margins, `max-width` or media query manual overrides in sight.
 
-> For the blog post page (the page you're looking at right now) I wanted a mobile-friendly layout where the text was centered and readable, where the images/code examples are wide.
+> For the blog post page (the page you’re looking at right now) I wanted a mobile-friendly layout where the text was centered and readable, where the images/code examples are wide.
 
 The gist of it is this:
 

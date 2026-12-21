@@ -5,7 +5,7 @@ description: "Dramatic reconstruction, combined with previously classified cockp
 tags: [link, moon, lunar, space]
 linkTarget: "https://www.bbc.co.uk/iplayer/episode/m0006p5f/8-days-to-the-moon-and-back"
 ---
-> Previously classified cockpit audio, recorded by the astronauts themselves, gives a unique insight into their fears and excitement as they undertake the mission. And dramatic reconstruction brings those recordings to life, recreating the crucial scenes that were never filmed - the exhilarating launch, the first sight of the moon, the dramatic touchdown and nail-biting journey home.
+> Previously classified cockpit audio, recorded by the astronauts themselves, gives a unique insight into their fears and excitement as they undertake the mission. And dramatic reconstruction brings those recordings to life, recreating the crucial scenes that were never filmed – the exhilarating launch, the first sight of the moon, the dramatic touchdown and nail-biting journey home.
 
 Original archive footage from the Apollo programme is combined with newly shot film and cinematic CGI to create the ultimate documentary of the ultimate human adventure.
 

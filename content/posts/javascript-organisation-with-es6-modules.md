@@ -50,7 +50,7 @@ It also keeps modules within their own scope so no chance of leaks or clashes.
 -- slight variant: Use `<script type="module">` and `<script nomodule="true">` in combination. Take advantage of the fact that `type="module"` support also means modern JS support to safely include only modern code for modern browsers (`async/await` etc), and avoid shipping the weight of workarounds and polyfills to browsers that don’t need it. Use `<script nomodule="true">` for fallback code. One or other script will be used but not both. Set up your bundler to output both scripts automatically from your single codebase.
 -- Luke Jackson https://formidable.com/blog/2019/no-build-step/
 --- Use ES6 modules natively and stop using module bundlers like Webpack. We don’t even need `node_modules` because we can get npm packages (in es6 rather than CommonJS versions) elsewhere (e.g. from CDNs).
-- Phillip Walton: "You should deploy native JavaScript modules". Use a bundler (e.g. Rollup), setting "modules" as output format (https://philipwalton.com/articles/using-native-javascript-modules-in-production-today/)
+- Phillip Walton: “You should deploy native JavaScript modules”. Use a bundler (e.g. Rollup), setting “modules” as output format (https://philipwalton.com/articles/using-native-javascript-modules-in-production-today/)
 -- Use a bundler, but make sure your output format is ES2015 modules
 -- Code-split aggressively (all the way down to the node package if possible)
 -- Preload all the modules in your static dependency graph (via modulepreload)
@@ -99,7 +99,7 @@ Note that import and export are not supported in node.js which is why we use req
 Browser support for Include and export:
 - Good but no IE11
 
-Although the syntax is widely supported,  that doesn’t mean the effect will just work without the browser being told what to expect. if you want to use a script which uses  'include' you can either:
+Although the syntax is widely supported,  that doesn’t mean the effect will just work without the browser being told what to expect. if you want to use a script which uses  ‘include’ you can either:
 - Place a <script type=module> in your HTML
 - Or avoid that by bundling (combine the including file and the stuff it includes) everything into a single file so there’s no longer any include statements therefore it no longer needs to be type=module. Then include that as a normal script on your HTML page. 
 

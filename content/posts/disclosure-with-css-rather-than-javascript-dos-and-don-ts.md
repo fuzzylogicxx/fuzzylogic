@@ -59,4 +59,4 @@ Personally I’m inclined to be pretty cautious about this approach. In particul
 
 Notes:
 
-* Why `aria-expanded` works when the content element is directly adjacent to the trigger: so long as the section’s content follows the button in the source order, `aria-controls` isn't needed, which is a good thing because support is limited. The user will (immediately) encounter the expanded content as they move down the page. (adapted from [https://inclusive-components.design/collapsible-sections/](https://inclusive-components.design/collapsible-sections/ "https://inclusive-components.design/collapsible-sections/"))
+* Why `aria-expanded` works when the content element is directly adjacent to the trigger: so long as the section’s content follows the button in the source order, `aria-controls` isn’t needed, which is a good thing because support is limited. The user will (immediately) encounter the expanded content as they move down the page. (adapted from [https://inclusive-components.design/collapsible-sections/](https://inclusive-components.design/collapsible-sections/ "https://inclusive-components.design/collapsible-sections/"))

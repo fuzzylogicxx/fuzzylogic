@@ -16,13 +16,13 @@ mainImage.isAnchor: false
 draft: false
 
 ---
-> Getting to profitability is no longer a distant, post-IPO nice-to-have, but a short-term necessity for survival. But how to do that without cutting off the legs of the product team? By using better tools and techniques, that's how.
+> Getting to profitability is no longer a distant, post-IPO nice-to-have, but a short-term necessity for survival. But how to do that without cutting off the legs of the product team? By using better tools and techniques, that’s how.
 
 DHH of 37 Signals and Basecamp offers three pieces of advice for productivity and profitability.
 
 <blockquote>
   <p>1: Unless market conditions demand otherwise, delay native app development for as long as possible.</p>
-  <p>2: Hire full-stack developers, and don't let them split the frontend and backend into separate jurisdictions.</p>
+  <p>2: Hire full-stack developers, and don’t let them split the frontend and backend into separate jurisdictions.</p>
   <p>3: Hire designers who work natively with the web.</p>
 </blockquote>
 

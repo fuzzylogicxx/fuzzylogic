@@ -35,7 +35,7 @@ Here’s what I played.
 7. Wally Badarou – Chief Inspector (Precinct 13) – Island
 8. YAYA – My Diner (remix) – Shinjuku tracks
 9. La Fe – 77 – xpq?
-10. Loose Ends – Hangin' On A String (Frankie Knuckles Club Mix) – South Street
+10. Loose Ends – Hangin’ On A String (Frankie Knuckles Club Mix) – South Street
 11. Sounds of Blackness – Optimistic – Perspective
 12. Telephones – Sensei (5378 Exchange Mix) – European Carryall
 13. Funk Masters – Love Money – Siamese

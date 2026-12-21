@@ -73,4 +73,4 @@ Our lovely hosts at Hotel L’Esprit D’Azur passed on a digital map guide for 
 
 [La Petite Garoupe](https://www.lapetitegaroupe.com/) restaurant in Antibes – a stunning location on a stormy night. We had [just received bad news](https://fuzzylogic.me/posts/rip-kerso/) and raised a glass to our friend.
 
-[L’Elephant Bleu](https://www.l-elephantbleu.com/antibes/) in Antibes, a Thai restaurant on Boulevard d'Aguillon
+[L’Elephant Bleu](https://www.l-elephantbleu.com/antibes/) in Antibes, a Thai restaurant on Boulevard d’Aguillon

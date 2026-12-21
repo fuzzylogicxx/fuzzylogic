@@ -26,7 +26,7 @@ draft: false
 ---
 [Scott Jehl recently tweeted:](https://twitter.com/scottjehl/status/1478919359070445568)
 
-> Browser devtools have made redesigning a site such a pleasure. I love writing and adjusting a CSS file right in the sources panel and seeing design changes happen as I type, and saving it back to the file. (…) Designing against live HTML allows happy accidents and discoveries to happen that I wouldn't think of in an unconstrained design mockup
+> Browser devtools have made redesigning a site such a pleasure. I love writing and adjusting a CSS file right in the sources panel and seeing design changes happen as I type, and saving it back to the file. (…) Designing against live HTML allows happy accidents and discoveries to happen that I wouldn’t think of in an unconstrained design mockup
 
 <!-- excerpt -->
 

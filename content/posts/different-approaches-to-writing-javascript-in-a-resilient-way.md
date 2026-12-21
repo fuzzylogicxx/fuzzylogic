@@ -19,7 +19,7 @@ Lorem
 
 [Remy Sharp](https://remysharp.com/2019/07/24/progressive-enhancement) explains how that due to JS not being fault-tolerant like HTML the combination of a syntax error plus the (good) practice of “all JS combined in one file” means…: 
 
-> if the arrow function is encountered by a browser that doesn't support ES6 arrows, it'll cause a syntax error. If the site is following best practice and combining all their JavaScript into a single file, this means that all their JavaScript just broke.
+> if the arrow function is encountered by a browser that doesn’t support ES6 arrows, it’ll cause a syntax error. If the site is following best practice and combining all their JavaScript into a single file, this means that all their JavaScript just broke.
 
 ## Recurring question: in progressively enhanced approaches, how to avoid layout shift caused by enhancing?
 

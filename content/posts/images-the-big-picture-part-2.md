@@ -34,7 +34,7 @@ Note that you can now avoid layout shifts after images load by specifying `width
 Jake’s lazy and long/proper approaches: https://jakearchibald.com/2021/serving-sharp-images-to-high-density-screens/
 
 Lazy:
-> Here's the technique I use for most images on this blog: I take the maximum size the image can be displayed in CSS pixels, and I multiply that by two, and I encode it at a lower quality, as it'll always be displayed at a 2x density or greater. Yep. That's it. For 'large' images in blog posts like this, they're at their biggest when the viewport is 799px wide, where they take up the full viewport width. So I encode the image 1,598 pixels wide.
+> Here’s the technique I use for most images on this blog: I take the maximum size the image can be displayed in CSS pixels, and I multiply that by two, and I encode it at a lower quality, as it’ll always be displayed at a 2x density or greater. Yep. That’s it. For ‘large’ images in blog posts like this, they’re at their biggest when the viewport is 799px wide, where they take up the full viewport width. So I encode the image 1,598 pixels wide.
 
 ```
 <picture>
@@ -44,9 +44,9 @@ Lazy:
 </picture>
 ```
 
-> So, if you want your images to be as sharp as possible, you need to target images at the user's device pixels, rather than their CSS pixels.
+> So, if you want your images to be as sharp as possible, you need to target images at the user’s device pixels, rather than their CSS pixels.
 
-> To encode a 2x image, I throw it into Squoosh.app, and zoom it out until it's the size it'll be displayed on a page. Then I just drag the quality slider as low as it'll go before it starts looking bad.
+> To encode a 2x image, I throw it into Squoosh.app, and zoom it out until it’s the size it’ll be displayed on a page. Then I just drag the quality slider as low as it’ll go before it starts looking bad.
 
 ## Fitting images into spaces
 

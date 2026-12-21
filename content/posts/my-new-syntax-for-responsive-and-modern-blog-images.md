@@ -33,7 +33,7 @@ My new approach is based on advice in Jake Archibald’s brilliant article [Halv
 
 Jake offers a “lazy but generally good enough” approach:
 
-> Here's the technique I use for most images on this blog: I take the maximum size the image can be displayed in CSS pixels, and I multiply that by two, and I encode it at a lower quality, as it'll always be displayed at a 2x density or greater. Yep. That's it. For 'large' images in blog posts like this, they're at their biggest when the viewport is 799px wide, where they take up the full viewport width. So I encode the image 1,598 pixels wide.
+> Here’s the technique I use for most images on this blog: I take the maximum size the image can be displayed in CSS pixels, and I multiply that by two, and I encode it at a lower quality, as it’ll always be displayed at a 2x density or greater. Yep. That’s it. For ‘large’ images in blog posts like this, they’re at their biggest when the viewport is 799px wide, where they take up the full viewport width. So I encode the image 1,598 pixels wide.
 
 <figure>
   
@@ -47,7 +47,7 @@ Jake offers a “lazy but generally good enough” approach:
   
 </figure>
   
-> So, if you want your images to be as sharp as possible, you need to target images at the user's device pixels, rather than their CSS pixels. To encode a 2x image, I throw it into Squoosh.app, and zoom it out until it's the size it'll be displayed on a page. Then I just drag the quality slider as low as it'll go before it starts looking bad.
+> So, if you want your images to be as sharp as possible, you need to target images at the user’s device pixels, rather than their CSS pixels. To encode a 2x image, I throw it into Squoosh.app, and zoom it out until it’s the size it’ll be displayed on a page. Then I just drag the quality slider as low as it’ll go before it starts looking bad.
 
 Taking Jake’s guidance and tweaking it for my Cloudinary-based context, my recent post [April 2022 mixtape](https://fuzzylogic.me/posts/april-2022-mixtape/) included its image like so:
 

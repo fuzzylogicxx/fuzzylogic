@@ -69,7 +69,7 @@ A link…
 
 A button…
 
-* _does something_ (i.e. performs an action, such as “Add”, “Update” or "Show")
+* _does something_ (i.e. performs an action, such as “Add”, “Update” or “Show")
 * can be used as `<button type=submit>` within a form to submit the form. This is a modern replacement for `<input type=submit />` and much better as it’s easier to style, allows nested HTML and supports CSS pseudo-elements
 * can be used as `<button type=button>` to trigger JavaScript. This type of button is different to the one used for submitting a `<form>`. It can be used for any type of functionality that happens in-place rather than taking the user somewhere, such as expanding and collapsing content, or performing a calculation.
 * historically and by default appears in a pill or rounded rectangle

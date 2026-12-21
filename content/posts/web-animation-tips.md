@@ -20,7 +20,7 @@ mainImage.srcsetWidths: ''
 mainImage.sizes: ''
 mainImage.isAnchor: false
 ---
-Warning: this entry is a work-in-progress and incomplete. That said, it's still a useful reference to me which is why I've published it. I’ll flesh it out soon!
+Warning: this entry is a work-in-progress and incomplete. That said, it’s still a useful reference to me which is why I’ve published it. I’ll flesh it out soon!
 
 There are lots of different strands of web development. You try your best to be good at all of them, but there’s only so much time in the day! Animation is an area where I know _a little_ but would love to know more, and from a practical perspective I’d certainly benefit from having some road-ready solutions to common challenges. As ever I want to favour web standards over libraries where possible, and take an approach that’s lean, accessible, progressively-enhanced and performance-optimised.
 
@@ -151,7 +151,7 @@ The CSS properties `transform` and `opacity` are very cheap to animate. Also, br
 
 CSS properties which affect layout such as `height` are very expensive to animate. Animating height causes a chain reaction where sibling elements have to move too. Use `transform` over layout-affecting properties such as `width` or `left` if you can.
 
-Some other CSS properties are less expensive but still not ideal, for example `background-color`. It doesn't affect layout but requires a repaint per frame.
+Some other CSS properties are less expensive but still not ideal, for example `background-color`. It doesn’t affect layout but requires a repaint per frame.
 
 Test your animations on a popular low-end device.
 
