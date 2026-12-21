@@ -31,9 +31,12 @@ export default function(eleventyConfig) {
     let isMatch = false;
 
     if (typeof postContent === 'string') {
-      // Don’t count the <abbr> tags that smallCaps adds, as they could push the image
-      // past the limit
-      const relevantPart = postContent.replace(/<\/?abbr\b[^>]*>/g, '').slice(0, 450);
+      // Don’t count the tags that smallCaps and ordinals add, as they could push the
+      // image past the limit
+      const relevantPart = postContent
+        .replace(/<\/?abbr\b[^>]*>/g, '')
+        .replace(/<span class="u-ordinal">(.*?)<\/span>/g, '$1')
+        .slice(0, 450);
       if (relevantPart.includes('<img ') && relevantPart.includes('<img eleventy:ignore') === false) {
         isMatch = true;
       }
