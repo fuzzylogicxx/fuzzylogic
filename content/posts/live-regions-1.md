@@ -31,7 +31,7 @@ A dynamic character count (like when writing a tweet). Users can continue to typ
 
 Note: might not need both role=status AND aria-live="polite”. Check this on MDN or similar.
 
-Autocomplete. As the menu is populated with options matching what the user types, we’ll also populate a live region div with how many results are available; for example, “13 results available. With this information at hand, users can continue typing to narrow the results further, or they can select a suggestion from the menu. The feedback is only useful to screen reader users, so it’s hidden with visually-hidden. Sighted users will see the suggestions appear in the menu as they type.
+Autocomplete. As the menu is populated with options matching what the user types, we’ll also populate a live region div with how many results are available; for example, ‘13 results available’. With this information at hand, users can continue typing to narrow the results further, or they can select a suggestion from the menu. The feedback is only useful to screen reader users, so it’s hidden with visually-hidden. Sighted users will see the suggestions appear in the menu as they type.
 
     <div aria-live="polite" role="status" class="visually-hidden">13 results available.</div>
 

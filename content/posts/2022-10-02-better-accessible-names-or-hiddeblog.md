@@ -13,7 +13,7 @@ My summary of Hidde’s top tips is:
 
 - Name after function rather than form (‘Open navigation’ over ‘Hamburger’)
 - Put the most unique part first as this makes it more easy to distinguish between elements (so ‘Midnight Marauders – Album’ rather than ‘Album – Midnight Marauders’)
-- Be concise – keep a name to the most important 1-3 words
+- Be concise – keep a name to the most important 1–3 words
 - No roles as part of the name (for example don’t include the word ‘button’ or `nav`. The browser already handles this part so it’d be redundant and annoying)
 - Start names with a capital letter and don’t end with a full stop, because a name is not a sentence
 - Avoid ARIA if you can just use good element text content

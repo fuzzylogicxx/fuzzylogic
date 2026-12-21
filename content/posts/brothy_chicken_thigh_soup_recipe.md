@@ -20,7 +20,7 @@ A tasty and healthy asian-style recipe from Gousto, which I enjoyed cooking and 
 - Diced chicken thigh (250g)
 - Dried chilli flakes (0.5 tbsp)
 - Fine egg noodle nests (2)
-- Ginger and garilc paste (15g)
+- Ginger and garlic paste (15g)
 - Pho broth base (25g)
 - Soy sauce (8ml)
 - Spinach (80g)
@@ -35,7 +35,7 @@ Boil a full kettle.
 
 Heat a large, wide-based pan with a drizzle of veg oil over a high heat.
 
-Once hot add your diced chicken thigh with your soy sauce and cook for an initial 5-6 min or until beginning to brown.
+Once hot add your diced chicken thigh with your soy sauce and cook for an initial 5–6 min or until beginning to brown.
 
 Was your spinach and pat it dry with kitchen paper.
 
@@ -45,7 +45,7 @@ Reboil a kettle.
 
 Add your fine egg noodles to a large bowl, cover them with boiled water and stir for 10 secs to separate the noodles. Set aside to soak for 4 min.
 
-Once te chicken as ad an initial 5-6 min, add your ginger and garilc paste and half your chilli flakes and cook for a further 2-3 min or until fragrant.
+Once the chicken has had an initial 5–6 min, add your ginger and garlic paste and half your chilli flakes and cook for a further 2–3 min or until fragrant.
 
 Once fragrant add the stock to the pan with the chicken and bring to the boil over a high heat.
 

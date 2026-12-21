@@ -22,7 +22,7 @@ First stop of the afternoon was a visit to Greater Govanhill’s office to colle
 
 On Fridays, Gomo Kimchi is open so I popped in for lunch and out of the rain. I resisted my usual urge to order everything on the menu, going for a kimchi toastie which was delicious.
 
-During my work’s “summer Fridays off“ period I try to fit in one short trip and overnight stay outside the city, and this weekend was my chance. So I made the one hour drive to Kippen, stopping in at the lovely [Woodhouse farm shop and café](https://www.thewoodhousekippen.co.uk) en route for coffee and a slice of apple pie.
+During my work’s ‘summer Fridays off’ period I try to fit in one short trip and overnight stay outside the city, and this weekend was my chance. So I made the one hour drive to Kippen, stopping in at the lovely [Woodhouse farm shop and café](https://www.thewoodhousekippen.co.uk) en route for coffee and a slice of apple pie.
 
 Kippen is a gorgeous little village situated between Fintry and Callendar, near the Gargunnock and Fintry hills. Although not far to drive, it’s far enough outside the city that you might find yourself standing beside a pony outside the local coffee shop, as I did! With an hour to kill before check-in at my hotel, I enjoyed a stoat around the main street, some residential parts, the parish church and the local tennis club. I also stopped in at The Inn at Kippen for a half-pint.
 

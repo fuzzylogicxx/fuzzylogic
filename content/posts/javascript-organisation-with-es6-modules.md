@@ -40,22 +40,22 @@ It also keeps modules within their own scope so no chance of leaks or clashes.
 ## Competing philosophies/options
 
 - ‘Don’t do it’ https://medium.com/@david.gilbertson/es6-modules-in-the-browser-are-they-ready-yet-715ca2c94d09. He says:
--- because while the benefits are: i) it’s vanilla JS; and ii) you don’t need a build pipeline, so your application will much be less complex.
--- the downsides are you give up: i)  minified output (or at least would need to set up a toolchain for it so why not bundle too then?); the ability to write super-modern JavaScript (like the optional chaining operator), likewise non-JavaScript syntax (React, TypeScript, etc.), npm modules, and you lose improved performance via hash-in-filename-based caching (you’d need to move to header-based with ETags); ii) 
--- instead he suggests just bundling, and he uses Parcel. 
+  - because while the benefits are: i) it’s vanilla JS; and ii) you don’t need a build pipeline, so your application will much be less complex.
+  - the downsides are you give up: i)  minified output (or at least would need to set up a toolchain for it so why not bundle too then?); the ability to write super-modern JavaScript (like the optional chaining operator), likewise non-JavaScript syntax (React, TypeScript, etc.), npm modules, and you lose improved performance via hash-in-filename-based caching (you’d need to move to header-based with ETags); ii) 
+  - instead he suggests just bundling, and he uses Parcel. 
 - At the lean / progressive-enhancement end: 
--- Heydon
---- use ES6 modules natively using script type=module. This means you don’t need to mess around with bundlers, transpilers etc
---- if you really need to, you could also create a script including polyfills and transpiled JS, and include using `script nomodule`
--- slight variant: Use `<script type="module">` and `<script nomodule="true">` in combination. Take advantage of the fact that `type="module"` support also means modern JS support to safely include only modern code for modern browsers (`async/await` etc), and avoid shipping the weight of workarounds and polyfills to browsers that don’t need it. Use `<script nomodule="true">` for fallback code. One or other script will be used but not both. Set up your bundler to output both scripts automatically from your single codebase.
--- Luke Jackson https://formidable.com/blog/2019/no-build-step/
---- Use ES6 modules natively and stop using module bundlers like Webpack. We don’t even need `node_modules` because we can get npm packages (in es6 rather than CommonJS versions) elsewhere (e.g. from CDNs).
+  - Heydon
+    - use ES6 modules natively using script type=module. This means you don’t need to mess around with bundlers, transpilers etc
+    - if you really need to, you could also create a script including polyfills and transpiled JS, and include using `script nomodule`
+  - slight variant: Use `<script type="module">` and `<script nomodule="true">` in combination. Take advantage of the fact that `type="module"` support also means modern JS support to safely include only modern code for modern browsers (`async/await` etc), and avoid shipping the weight of workarounds and polyfills to browsers that don’t need it. Use `<script nomodule="true">` for fallback code. One or other script will be used but not both. Set up your bundler to output both scripts automatically from your single codebase.
+  - Luke Jackson https://formidable.com/blog/2019/no-build-step/
+    - Use ES6 modules natively and stop using module bundlers like Webpack. We don’t even need `node_modules` because we can get npm packages (in es6 rather than CommonJS versions) elsewhere (e.g. from CDNs).
 - Phillip Walton: ‘You should deploy native JavaScript modules’. Use a bundler (e.g. Rollup), setting ‘modules’ as output format (https://philipwalton.com/articles/using-native-javascript-modules-in-production-today/)
--- Use a bundler, but make sure your output format is ES2015 modules
--- Code-split aggressively (all the way down to the node package if possible)
--- Preload all the modules in your static dependency graph (via modulepreload)
--- Use a polyfill to support browsers that don’t support dynamic import()
--- Use <script nomodule> to support browsers that don’t support modules at all
+  - Use a bundler, but make sure your output format is ES2015 modules
+  - Code-split aggressively (all the way down to the node package if possible)
+  - Preload all the modules in your static dependency graph (via modulepreload)
+  - Use a polyfill to support browsers that don’t support dynamic import()
+  - Use <script nomodule> to support browsers that don’t support modules at all
 - Use ES6 modules but don’t include natively. Instead bundle (inc outputting as ES5) because of the benefits bundlers bring vis-a-vis performance and outputting code for old browsers. Include your built output using a standard `<script>` rather than `<script type="module">`.
 
 
@@ -119,11 +119,10 @@ What about writing JavaScript across multiple files and shipping it to productio
 - discussed on https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
 
 https://medium.com/@david.gilbertson/es6-modules-in-the-browser-are-they-ready-yet-715ca2c94d09
-“here’s the things that you’ll give up:
-* Minified output
-* Super-modern JavaScript
-* Non-JavaScript syntax (React, TypeScript, etc.)
-* npm modules
-* Caching
-
-
+> here’s the things that you’ll give up:
+>
+> * Minified output
+> * Super-modern JavaScript
+> * Non-JavaScript syntax (React, TypeScript, etc.)
+> * npm modules
+> * Caching

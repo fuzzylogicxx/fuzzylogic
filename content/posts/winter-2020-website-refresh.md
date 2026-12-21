@@ -35,7 +35,7 @@ Added [11ty-base-blog](https://github.com/11ty/eleventy-base-blog). I started fr
 
 Checked my lighthouse score manually in Chrome.
 
-Netlify > Domain Management > Branch Subdomains > create ”v4” subdomain for branch v4 deploys (and blocked search engine robots) https://v4.fuzzylogic.me/
+Netlify > Domain Management > Branch Subdomains > create ‘v4’ subdomain for branch v4 deploys (and blocked search engine robots) https://v4.fuzzylogic.me/
 
 Deployed Zach’s speedlify to Netlify which also creates a new Github repo.
 

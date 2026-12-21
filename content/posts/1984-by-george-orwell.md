@@ -18,4 +18,4 @@ I also loved the language in general and the appendix, _The Principles of Newspe
 
 And even though it was heart-wrenching and pretty harrowing, I loved the final descent into brainwashing (or ‘re-education’) and ultimately, betrayal.
 
-This was an amazing book that I loved reading, while not necessarily always being ”enjoyable”.
+This was an amazing book that I loved reading, while not necessarily always being ‘enjoyable’.

@@ -40,6 +40,6 @@ Did you miss us? The Nuclear Family – Tom Churchill and Laurence Hughes – ar
 
 Surface Noise, on side A, is the first of the Family’s recent studio jams to see the light of day, with its classic 808 drums and analogue bass underpinning warm pads, twinkling melodies and some subtle vocoder flourishes.
 
-On the flipside, we’re honoured to present a killer track from Other Lands – AKA Edinburgh’s veteran DJ/producer Gavin Sutherland, fresh from the success of his recent Pattern Transform 12” for Firecracker and all manner of other exciting studio and live projects. See Thru Time is a masterclass for the heads, with mellifluous chord progressions and a timeless groove.
+On the flipside, we’re honoured to present a killer track from Other Lands – AKA Edinburgh’s veteran DJ/producer Gavin Sutherland, fresh from the success of his recent Pattern Transform 12″ for Firecracker and all manner of other exciting studio and live projects. See Thru Time is a masterclass for the heads, with mellifluous chord progressions and a timeless groove.
 
 TNF 003 will be available on vinyl via Rubadub in November, along with a digital version via Bandcamp.
