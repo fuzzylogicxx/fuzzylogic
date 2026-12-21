@@ -27,7 +27,7 @@ We had a great position up near the front, and it was a treat to once again enjo
 
 Jeff played for what felt like a couple of hours and at this point the night had delivered [exactly what it said on the tin](https://youtu.be/e7dx2Z9G7Mk?si=gZSb9rN02UfnX7sZ) and most folks would have gone home happy. However this was the night that kept giving.
 
-Next, local DJ and good guy Mark Maxwell (aka *Mother*) took to the decks, giving Jeff a one-hour break. I can’t think of a much harder act to follow but Mark managed it. In delivering a serious set of heads-down techno he held the crowd and the mood brilliantly. No lazy selections, either. I can’t say I knew much of what I heard but at least one track sounded a bit like the *Ancient Methods* label. Bravo, Mark.
+Next, local DJ and good guy Mark Maxwell (AKA *Mother*) took to the decks, giving Jeff a one-hour break. I can’t think of a much harder act to follow but Mark managed it. In delivering a serious set of heads-down techno he held the crowd and the mood brilliantly. No lazy selections, either. I can’t say I knew much of what I heard but at least one track sounded a bit like the *Ancient Methods* label. Bravo, Mark.
 
 When Jeff returned to the decks he shifted to a different sound from his previous set: more stripped back and hypnotic, building layers upon layers of sound. It was less his nineties vibe and more the one he’d settled into in the 2000s. When he gets this right it’s just different gravy. The combination of rhythms and tones and the way it’s mixed burrows deep into your head and under your skin. This section was sublime.
 

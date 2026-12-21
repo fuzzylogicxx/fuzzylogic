@@ -24,9 +24,9 @@ I just made a first visit to Chicago. It was primarily to attend [An Event Apart
 
 Firstly I want to thank all the friends who provided tips for things to do and see in The Windy City – Aleks, Susan, Jenny, Lucy, Alan and Karen, Collette etc – cheers!
 
-Thanks also to [Davie](https://www.instagram.com/daviec7/) for jetting in from <abbr>NYC</abbr> to join me and [Liam](https://twitter.com/liamjnugent) for a couple of days. I doff my cap to your knowledge of beautifully designed restaurants with really expensive menus 😉.
+Thanks also to [Davie](https://www.instagram.com/daviec7/) for jetting in from NYC to join me and [Liam](https://twitter.com/liamjnugent) for a couple of days. I doff my cap to your knowledge of beautifully designed restaurants with really expensive menus 😉.
 
-I also got the chance to catch up with old friend Nick Calingaert <abbr>AKA</abbr> <a href="https://www.discogs.com/artist/173-Common-Factor">Common Factor</a>, a lovely guy and talented producer who DJed for me and my friends at a couple of our club nights back in the early 00s.
+I also got the chance to catch up with old friend Nick Calingaert AKA <a href="https://www.discogs.com/artist/173-Common-Factor">Common Factor</a>, a lovely guy and talented producer who DJed for me and my friends at a couple of our club nights back in the early 00s.
 
 We only had a few days, but I felt we managed to cram in some good stuff. Here’s a summary of the highlights.
 
@@ -62,7 +62,7 @@ We only had a few days, but I felt we managed to cram in some good stuff. Here�
 ## Things to do
 
 * [Millenium Park](https://www.tripsavvy.com/chicagos-millennium-park-1492258)
-* [Cloud Gate (<abbr>AKA</abbr> The Bean)](https://millenniumparkfoundation.org/art-architecture/cloud-gate/)
+* [Cloud Gate (AKA The Bean)](https://millenniumparkfoundation.org/art-architecture/cloud-gate/)
 
 ## And if we’d had more time…
 

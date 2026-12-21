@@ -150,6 +150,18 @@ I add `markdown-it-implicit-figures` to turn the paragraphs that `markdown-it` a
 
 I have a filter (`md`) which I ceeated for outlier situations where I need a tool that parses markdown into HTML on-demand. This is needed to work with 11ty’s `post.page.excerpt`, since it delivers raw markdown (underscores and all).
 
+#### Small caps for acronyms
+
+Acronyms of three or more letters are set in small caps automatically, so I just type CSS or NYC in plain capitals.
+
+#### A class for ordinals
+
+Ordinals such as 1st and 2nd are given a class automatically, ready for when I want to style them.
+
+#### Typography check
+
+`npm run typography` lists places in posts where the typography could be better, and can fix them.
+
 #### Controlling feed and search engine content
 
 I have a custom frontmatter key named `pageSpecificRobotsDirective` allowing me to set certain posts to `noindex, nofollow`. I also generate [a custom 11ty collection](https://www.11ty.dev/docs/collections-api/) named `feedPosts` from this and use this as the collection for my RSS feed. This lets me control which posts are amplified.

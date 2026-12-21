@@ -11,7 +11,7 @@ tags:
 ---
 Last Tuesday, 20/8/19 I made the train trip east for a day at the Edinburgh Festival Fringe.
 
-There are always a variety of interesting shows to catch in the month-long festival and this year I was particularly looking foward to Darren McGarvey <abbr>AKA</abbr> Loki’s _Scotland Today_. Having <a href="{{ '/posts/poverty-safari-by-darren-mcgarvey/' | url }}">read and enjoyed</a> McGarvey’s book _Poverty Safari_ last year I was keen to see and hear him in the flesh.
+There are always a variety of interesting shows to catch in the month-long festival and this year I was particularly looking foward to Darren McGarvey AKA Loki’s _Scotland Today_. Having <a href="{{ '/posts/poverty-safari-by-darren-mcgarvey/' | url }}">read and enjoyed</a> McGarvey’s book _Poverty Safari_ last year I was keen to see and hear him in the flesh.
 
 Another reason for the trip was that during a recent stint working with [Bright Signals](https://brightsignals.co.uk/) I developed the _FringeMaker_ web app – a Pokémon Go style game where you win points by “checking into” Fringe gig venues – so I was excited to hit the Edinburgh streets to give it a spin for real.
 
@@ -33,7 +33,7 @@ Onwards to Darren McGarvey’s show at The Stand’s New Town Theatre, and he un
 
 There’s the pre- _Poverty Safari_, lower working class _CDE2_ Darren; and the new, “poster child for working class politics”, middle-class, _ABC1_ Darren.
 
-During the show he mostly speaks as the “new Darren”, describing how his situation has improved and priorities changed since no longer having to constantly worry about financial security. He is still angry about the injustices of life in the <abbr>UK</abbr> – citing the inadequate response to the Grenfell Tower Disaster as an example – but also realises that he has become a contradiction given his new status.
+During the show he mostly speaks as the “new Darren”, describing how his situation has improved and priorities changed since no longer having to constantly worry about financial security. He is still angry about the injustices of life in the UK – citing the inadequate response to the Grenfell Tower Disaster as an example – but also realises that he has become a contradiction given his new status.
 
 He moves on to suggest that the ABC1 group are in a privileged position, uniquely placed to get ahead in life while others can’t; and that because they don’t properly understand the circumstances of the CDE2s they are therefore not in a position to be making the decisions that affect them.
 

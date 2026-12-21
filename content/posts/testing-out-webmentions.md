@@ -10,7 +10,7 @@ tags:
 ---
 Note: I wrote this article back in 2018 when I had a PHP-based site and used Perch as my CMS. I haven’t implemented webmentions on my current, 11ty-based site (end of note).
 
-I’ve recently added [webmention](https://indieweb.org/Webmention) capability in my <abbr>CMS</abbr>. Webmention is one of the building blocks of the [Indieweb](https://indieweb.org/) movement. The idea is that if my article links to another person’s article then my website will notify theirs and if their site also supports webmention then they can show beside their article that I’ve linked to it.
+I’ve recently added [webmention](https://indieweb.org/Webmention) capability in my CMS. Webmention is one of the building blocks of the [Indieweb](https://indieweb.org/) movement. The idea is that if my article links to another person’s article then my website will notify theirs and if their site also supports webmention then they can show beside their article that I’ve linked to it.
 
 Likewise, other sites can notify mine if they’ve linked to mine. In this way, I eventually hope to have likes, comments etc from sites such as Facebook and Twitter fed back to here so that I can display them beside the source article.
 

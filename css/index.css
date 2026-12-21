@@ -1161,6 +1161,10 @@
     font-variant-numeric: oldstyle-nums;
   }
 
+  /* The build puts this class on ordinals such as 1st and 2nd (_lib/ordinals.mjs).
+     Uncomment to raise their letters. */
+  /* .u-ordinal { font-variant-numeric: ordinal; } */
+
   /* TODS OpenType utility classes */
   .dlig { font-variant-ligatures: discretionary-ligatures; }
   .hlig { font-variant-ligatures: historical-ligatures; }
@@ -1177,6 +1181,5 @@
   .tnum.lnum.zero { font-variant-numeric: tabular-nums lining-nums slashed-zero; }
   .frac { font-variant-numeric: diagonal-fractions; }
   .afrc { font-variant-numeric: stacked-fractions; }
-  .ordn { font-variant-numeric: ordinal; }
   .smcp { font-variant-caps: small-caps; }
 }
