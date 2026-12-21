@@ -167,7 +167,7 @@ They range from 320px wide to 2560px wide.
 For each image we also explicitly tell the browser how wide it is (for example 320w means 320px wide).
 320px makes sense because there are/were mobile phone viewports that width which were non-HD/retina, so serving that size of image would be ideal for them.
 	These type of phones may be dying out. Perhaps adding an image (or replacing as lowest-width-image with one) that’s ~414px or 480px wide would be better.
-640px makes sense because that’s (kind of) the widest my centre column goes (34rem at 1rem=19px assuming user hasn’t resized text = 646). It’s also 2x320 so works for 320px viewports that are HD/retina displays.
+640px makes sense because that’s (kind of) the widest my centre column goes (34rem at 1rem=19px assuming user hasn’t resized text = 646). It’s also 2×320 so works for 320px viewports that are HD/retina displays.
 	So actually it’d make more sense for me to set that at 646
 There’s also a high chance of a need for a 612px image (non-HD) because that’s the max-width of the column before the final media query which bumps the font-size and therefore the column width.
 One at ~828 (2x414px (or 480px, whichever I choose as my lowest)) would make sense.

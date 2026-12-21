@@ -22,7 +22,7 @@ Recently, during a period when pandemic woes were taking their toll and likely m
 
 On sustaining a happy marriage, [Buxton said](https://www.adam-buxton.co.uk/podcasts/wmcgmfe7zj7chps-89fa4-2e48e-rwzy8-824b8-4mdjd-2hcs8-chrb2-7y8jj-5pcse-2wtsh-cz8zd-e3cdy-g68s7-3dezn-7k5mw):
 
-> Every now and then you think “they’re not doing what I _want_ them to do and I think it’s important that they _do_ do this thing that I want them to do! (But) you have to think really hard: is this thing actually _important_? Is it worth getting bent out of shape about?
+> Every now and then you think ‘they’re not doing what I _want_ them to do and I think it’s important that they _do_ do this thing that I want them to do!’ (But) you have to think really hard: is this thing actually _important_? Is it worth getting bent out of shape about?
 
 It’s good advice. He mentioned that he’s slowly getting better at that, and I’m trying my best to, too.
 

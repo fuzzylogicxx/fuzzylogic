@@ -22,7 +22,7 @@ draft: false
 ---
 Thanks once again to Matt Hobbs and GOV.UK for sharing their website visitor stats publicly so that we can learn from them. As ever, lots of juicy detail in Matt’s thread.
 
-> [GOV.UK](https://t.co/CcU3PLPTpj) stats for January (1-31): 
+> [GOV.UK](https://t.co/CcU3PLPTpj) stats for January (1–31): 
 >
 > \- Chrome – 45.08% 
 >

@@ -154,7 +154,7 @@ So I could:
 
 A while ago I received the following security notification about a vulnerability affecting a side-project repo.
 
-> dot-prop < 4.2.1 “Prototype pollution vulnerability in dot-prop npm package before versions 4.2.1 and 5.1.1 allows an attacker to add arbitrary properties to JavaScript language constructs such as objects.
+> dot-prop < 4.2.1 Prototype pollution vulnerability in dot-prop npm package before versions 4.2.1 and 5.1.1 allows an attacker to add arbitrary properties to JavaScript language constructs such as objects.
 
 I wasn’t familar with `dot-prop` but saw that it’s a library that lets you ‘Get, set, or delete a property from a nested object using a dot path’. This is not something I explicitly installed but rather a sub-dependency—a lower-level library that my top-level packages (or their dependencies) use.
 

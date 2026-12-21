@@ -5,7 +5,7 @@ description: "Get started, and think of accessibility as an ongoing journey with
 tags: [link, accessibility, progress]
 linkTarget: "https://meryl.net/accessibility-progress-over-perfection/"
 ---
-This post from earlier this year offers a similar encouraging message to Henny Swan’s recent [_The only accessibility specialist in the room_](https://fuzzylogic.me/posts/the-only-accessibility-practitioner-in-the-room/). It contains advice that’s worth remembering when we have one of those ”what’s the point?’ moments! 
+This post from earlier this year offers a similar encouraging message to Henny Swan’s recent [_The only accessibility specialist in the room_](https://fuzzylogic.me/posts/the-only-accessibility-practitioner-in-the-room/). It contains advice that’s worth remembering when we have one of those ‘what’s the point?’ moments! 
 
 Advice like:
 
