@@ -38,7 +38,7 @@ Some of Web Components’ historical marketing problems are now behind them, sin
 
 Firstly, the Shadow DOM (which is both powerful and frustrating). The Shadow DOM provides _encapsulation_ but furthermore in progressive enhancement terms it enables the final, _enhanced_ component output which serves as an upgrade from the baseline _Light DOM_ HTML we provided in our custom element instance. It can be a little tricky or confusing to style, however, although there are ways.
 
-Secondly, you can use web components _standalone_, i.e. natively, without any frameworks, build tools, or package managers. All that’s required to use a “standalone” is to load the `<script type=module …>` element for it and then use the relevant custom element HTML on your page. This gets us closer to just writing HTML rather than wrestling with tools.
+Secondly, you can use web components _standalone_, i.e. natively, without any frameworks, build tools, or package managers. All that’s required to use a ‘standalone’ is to load the `<script type=module …>` element for it and then use the relevant custom element HTML on your page. This gets us closer to just writing HTML rather than wrestling with tools.
 
 Dave highlights an education gap where developers focused on HTML, CSS, and Design Systems don’t tend to use Web Components. He suggests that this is likely as a result of most web component tutorials focusing on JavaScript APIs for JavaScript developers. However we can instead frame Web Component authoring as involving a layered approach that starts with HTML, adds some CSS, then _ends_ by applying JavaScript.
 

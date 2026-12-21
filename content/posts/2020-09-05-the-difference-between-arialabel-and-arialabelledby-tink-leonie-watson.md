@@ -9,7 +9,7 @@ linkTarget: "https://tink.uk/the-difference-between-aria-label-and-aria-labelled
 
 The key takeaways for me were:
 
-- Many HTML elements have an _accessible name_ (which we can think of as its “label”) and this can be derived from the element’s content, an attribute, or from an associated element; 
+- Many HTML elements have an _accessible name_ (which we can think of as its ‘label’) and this can be derived from the element’s content, an attribute, or from an associated element; 
 - for `aria-labelledby`, use the `id` of another element and that will then use that element’s text as your first element’s accessible name;
 - use native HTML over ARIA where possible, but when you need ARIA it’s better to reuse than duplicate so if an appropriate label already exists in the document use `aria-labelledby`; otherwise use `aria-label`;
 - an ARIA attribute will trump any other accessible name (such as the element’s content)

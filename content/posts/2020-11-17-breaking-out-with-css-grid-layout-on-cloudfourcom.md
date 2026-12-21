@@ -7,7 +7,7 @@ linkTarget: "https://cloudfour.com/thinks/breaking-out-with-css-grid-layout/"
 ---
 While [bookmarking the mastery.games article](https://fuzzylogic.me/posts/2020-11-16-article-layout-with-css-grid/) yesterday, I started getting the feeling that something was awfully familiar. It was! I’ve seen this layout before – from Tyler Sticka back in 2017 to be precise – but failed to bookmark it at the time.
 
-Here, then, is the original and still the best CSS Grid “article with breakout images” layout! 
+Here, then, is the original and still the best CSS Grid ‘article with breakout images’ layout! 
 
 I particularly love the way that, by naming the lines and appending `-start` and `-end` as appropriate you can then target the area between those lines using its short name.
 

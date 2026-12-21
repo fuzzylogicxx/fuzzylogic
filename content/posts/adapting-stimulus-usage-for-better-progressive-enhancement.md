@@ -12,7 +12,7 @@ tags:
 ---
 A while back, [Jake Archibald tweeted](https://twitter.com/jaffathecake/status/1230388412806520833):
 
-> Don't render buttons on the server that require JS to work.
+> Don’t render buttons on the server that require JS to work.
 
 The idea is that user interface elements which depend on JavaScript (such as buttons) should be rendered _on the client-side_, i.e. with JavaScript.
 
@@ -24,7 +24,7 @@ This is how I used to build JavaScript interactions as standard, however sadly d
 
 At work, we use [Stimulus](https://stimulus.hotwired.dev/). Stimulus has a pretty appealing philosophy:
 
-> Stimulus is designed to enhance _static_ or _server-rendered_ HTML—the “HTML you already have”
+> Stimulus is designed to enhance _static_ or _server-rendered_ HTML—the ‘HTML you already have’
 
 However in [their examples](https://stimulus.hotwired.dev/handbook/hello-stimulus) they always render buttons on the server; they always assume the JavaScript-powered experience is the baseline experience. I’ve been pondering whether that could easily be adapted toward better progressive enhancement and it seems it can.
 

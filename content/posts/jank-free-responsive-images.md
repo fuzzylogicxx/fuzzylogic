@@ -43,7 +43,7 @@ Also, if we use the modern `srcset` and `sizes` syntax to offer the browser diff
 
 There’s no solution at present for the [Art Direction use case](https://cloudfour.com/thinks/responsive-images-101-definitions/#artdirection) – where we want to provide different aspect ratios dependent on viewport size – but hopefully that will come along next.
 
-I just tested this new feature in Firefox Nightly 72, using the Inspector’s Network tab to set “throttling” to 2G to simulate a slow-loading connection, and it worked really well!
+I just tested this new feature in Firefox Nightly 72, using the Inspector’s Network tab to set ‘throttling’ to 2G to simulate a slow-loading connection, and it worked really well!
 
 ## Lazy Loading
 

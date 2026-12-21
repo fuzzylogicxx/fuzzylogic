@@ -22,7 +22,7 @@ In terms of UI design, I was interested to read Erik Kennedy’s recent newslett
 <ol reversed>
   <li>Hide the least important columns</li>
   <li>Cards with rows of Label-Value pairs</li>
-  <li>More radical “remix” as a “Mobile List”</li>
+  <li>More radical ‘remix’ as a ‘Mobile List’</li>
 </ol>
 
 Another article worth checking is Andrew Coyle’s [The Responsive Table](https://coyleandrew.medium.com/the-responsive-table-44d533fde1e9). He describes the following approaches:

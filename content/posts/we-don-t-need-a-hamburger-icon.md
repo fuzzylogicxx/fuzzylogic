@@ -7,11 +7,11 @@ linkTarget: https://mailchi.mp/smashingmagazine.com/we-dont-need-a-hamburger-ico
 draft: true
 ---
 
-Smashing Magazine have recently been making the point that “hamburger menus” are proven to be problematic and violate Luke Wroblewski’s _Obvious Always Wins_ mantra.
+Smashing Magazine have recently been making the point that ‘hamburger menus’ are proven to be problematic and violate Luke Wroblewski’s _Obvious Always Wins_ mantra.
 
 It includes this assertion:
 
-> But not in a single usability session did they help users navigate faster than a boring, dull yet remarkably efficient **“Menu” button**.
+> But not in a single usability session did they help users navigate faster than a boring, dull yet remarkably efficient **‘Menu’ button**.
 
 That’s interesting, but there’s no citation and I don’t like that. However they could have listed:
 

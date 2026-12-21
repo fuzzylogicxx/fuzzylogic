@@ -212,7 +212,7 @@ render_user_profile(user)
 
 ## blank? versus empty?
 
-If you want to test whether something is “empty” you might use `empty?` if you’re testing a string, however it’s not appropriate for testing object properties (such as `person.nickname`) because objects can be `nil` and the `nil` object has no `empty?` method. (Run `nil.empty?` at the console for proof.) Instead use `blank?` e.g. `person.nickname.blank?`.
+If you want to test whether something is ‘empty’ you might use `empty?` if you’re testing a string, however it’s not appropriate for testing object properties (such as `person.nickname`) because objects can be `nil` and the `nil` object has no `empty?` method. (Run `nil.empty?` at the console for proof.) Instead use `blank?` e.g. `person.nickname.blank?`.
 
 ## frozen_string_literal: true
 
@@ -364,7 +364,7 @@ attr_reader :size, :full_height, :data
 
 </figure>
 
-Using `attr_reader` like this automatically generate a “getter” for a given instance variable so that you can refer to that instead of the instance variable inside your class methods. My understanding is that doing so is better than accessing the instance variable direct because, among other benefits, it provides better error messages. [More about using attr_reader](https://ivoanjo.me/blog/2017/09/20/why-i-always-use-attr_reader-to-access-instance-variables). 
+Using `attr_reader` like this automatically generate a ‘getter’ for a given instance variable so that you can refer to that instead of the instance variable inside your class methods. My understanding is that doing so is better than accessing the instance variable direct because, among other benefits, it provides better error messages. [More about using attr_reader](https://ivoanjo.me/blog/2017/09/20/why-i-always-use-attr_reader-to-access-instance-variables). 
 
 [The ViewComponent docs also use attr_reader](https://viewcomponent.org/guide/slots.html#component-slots).
 
@@ -390,7 +390,7 @@ Also: keep your public interface small.
 
 ### Naming conventions
 
-The convention I have worked with is that any method that returns a `boolean` should end with a question mark. This saves having to add prefixes like “is-” to method names. If a method does not return a boolean, its name should not end with a question mark.
+The convention I have worked with is that any method that returns a `boolean` should end with a question mark. This saves having to add prefixes like ‘is-’ to method names. If a method does not return a boolean, its name should not end with a question mark.
 
 ### Parameters
 
@@ -525,7 +525,7 @@ The `**aria_role` argument resolves to the `hash` output by the `aria_role` meth
 
 ## Blocks
 
-The `do…end` structure in Ruby is called a “block”, and more specifically a multi-line block.
+The `do…end` structure in Ruby is called a ‘block’, and more specifically a multi-line block.
 
 <figure>
 
@@ -574,7 +574,7 @@ expect(rendered_component).to have_css(".fe-CardV2", text: "Content")
 
 </figure>
 
-The above two lines really just construct a “string” of the component and let you test for the presence of things in it.
+The above two lines really just construct a ‘string’ of the component and let you test for the presence of things in it.
 
 ## Rendering HTML
 

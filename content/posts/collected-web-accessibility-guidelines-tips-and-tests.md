@@ -70,7 +70,7 @@ Check your page for any long passages of text with no structure. Ensure that suf
 
 While there are generic HTML elements like `div` and `span`, there are many more HTML elements that perform a specific role and convey that role to browers and other technologies. Choosing and using semantic HTML elements appropriately is a very good practice.
 
-Also, using semantic HTML elements is preferable to bolting on semantics via attributes since the semantics are conveyed natively avoiding redundancy and duplication. As Bruce Lawson says, “Built-in beats bolt-on, bigly”.
+Also, using semantic HTML elements is preferable to bolting on semantics via attributes since the semantics are conveyed natively avoiding redundancy and duplication. As Bruce Lawson says, ‘Built-in beats bolt-on, bigly’.
 
 Apply ARIA carefully. [No ARIA is better than bad ARIA.](https://www.w3.org/WAI/ARIA/apg/practices/read-me-first/#x2-1-no-aria-is-better-than-bad-aria)
 
@@ -78,7 +78,7 @@ Apply ARIA carefully. [No ARIA is better than bad ARIA.](https://www.w3.org/WAI/
 
 Create a small number of [landmarks](https://developer.mozilla.org/en-US/blog/aria-accessibility-html-landmark-roles/) using the appropriate HTML elements. 
 
-For some landmark-generating elements it’s appropriate to bolster them with a label or _accessible name_. For example with `nav` and `aside`, i) there’s a decent chance there might be multiple on the page; and ii) each instance creates a landmark even when it’s nested within a deeper HTML element. So it’s helpful to distinguish each different landmark of the same type by using sensible accessible names otherwise you’d get multiple navigation menus all represented by the same “navigation” in the _Landmarks_ menu. In the case of the `section` element it _needs_ an acessible name in order for it to act as a `region` landmark. For all of these you can use `aria-labelledby` set to the `id` of an inner heading, or use `aria-label`.
+For some landmark-generating elements it’s appropriate to bolster them with a label or _accessible name_. For example with `nav` and `aside`, i) there’s a decent chance there might be multiple on the page; and ii) each instance creates a landmark even when it’s nested within a deeper HTML element. So it’s helpful to distinguish each different landmark of the same type by using sensible accessible names otherwise you’d get multiple navigation menus all represented by the same ‘navigation’ in the _Landmarks_ menu. In the case of the `section` element it _needs_ an acessible name in order for it to act as a `region` landmark. For all of these you can use `aria-labelledby` set to the `id` of an inner heading, or use `aria-label`.
 
 Note that when using multiple `<header>` (or `footer`) elements on a page, where one and one only is a direct child of `body` while the others are used within `article` or similar elements, there’s perhaps less need to add custom accessible names. That’s because only a direct child of `body` will be treated as a landmark and the others won’t, therefore they won’t be butting against each other in a screen reader’s _Landmarks_ menu and need distinguished.
 
@@ -108,7 +108,7 @@ Using a `<form>` provides additional semantics allowing additional accessibility
 
 By putting form fields inside a form we also ensure we match user expectations. We support the functionality (such as the different ways of submitting a form) that users expect when presented with form fields. 
 
-If you’re thinking “but what about form fields that don’t _look like_ form fields?” then you’ve entered the problem territory of “deceptive user interfaces” – the situation where perceived affordances don’t match actual functionality, which causes confusion for some people. This is to be avoided. We shouldn’t use form fields (nor a `<form>`) when they are _not_ appropriate. A checkbox, radio button, or select menu is meant to _gather information_. So if your goal is instead [to let the user manipulate the current view, use a `button` rather than checkboxes or radio buttons](https://fuzzylogic.me/posts/2022-07-15-perceived-affordances-and-the-functionality-mismatch-by-leonie-watson/).
+If you’re thinking ‘but what about form fields that don’t _look like_ form fields?’ then you’ve entered the problem territory of ‘deceptive user interfaces’ – the situation where perceived affordances don’t match actual functionality, which causes confusion for some people. This is to be avoided. We shouldn’t use form fields (nor a `<form>`) when they are _not_ appropriate. A checkbox, radio button, or select menu is meant to _gather information_. So if your goal is instead [to let the user manipulate the current view, use a `button` rather than checkboxes or radio buttons](https://fuzzylogic.me/posts/2022-07-15-perceived-affordances-and-the-functionality-mismatch-by-leonie-watson/).
 
 References: 
 - [Why use a form element when submitting fields with JavaScript](https://gomakethings.com/why-use-a-form-element-when-submitting-fields-with-javascript/)
@@ -147,11 +147,11 @@ Content must resize and be available and legible. Everything should reflow.
 
 Relative font settings and responsive design techniques are helpful in effectively handling this requirement. 
 
-Relatedly, setting font-sizes in `px` should be avoided because although a user can override the “fixed-ness” with zoom, it breaks the user’s ability to choose a larger or smaller _default font size_ (which users often prefer over having to zoom every single page).
+Relatedly, setting font-sizes in `px` should be avoided because although a user can override the ‘fixed-ness’ with zoom, it breaks the user’s ability to choose a larger or smaller _default font size_ (which users often prefer over having to zoom every single page).
 
 ## Better link text
 
-Blind and visually impaired users use a [screen reader](https://en.wikipedia.org/wiki/Screen_reader) to browse web pages, and screen readers provide user-friendly access to all the links on the page via a Links menu. When links are encountered in that context, link text like “Click here” and “Read more” are useless. 
+Blind and visually impaired users use a [screen reader](https://en.wikipedia.org/wiki/Screen_reader) to browse web pages, and screen readers provide user-friendly access to all the links on the page via a Links menu. When links are encountered in that context, link text like ‘Click here’ and ‘Read more’ are useless. 
 
 Check your web page to ensure that links clearly describe the content they link to when read out of context.
 
@@ -161,13 +161,13 @@ Better link text also improves the flow and clarity of your content and so impro
 
 Some people find it easier to read content when it’s in a particular colour against a specific background colour. Operating systems provide options to allow users to configure this to their preference. Websites must support support the user’s ability to apply this.
 
-On a Windows computer go to Settings > Ease of access and turn on High contrast mode. On macOS go to System preferences > Accessibility settings > Display and select “Invert colours”.
+On a Windows computer go to Settings > Ease of access and turn on High contrast mode. On macOS go to System preferences > Accessibility settings > Display and select ‘Invert colours’.
 
 Having changed the contrast, check that your web page’s content is fully visible and understandable, that images are still visible and that buttons are still discernible.
 
 ## Skip links
 
-Websites should provide a “Skip to content” link because this provides an important accessibility aid to keyboard users and those who use specialised input devices. For these users, having to step through (typically via the tab key) all of the navigation links on every page would be tiring and frustrating. Providing a skip link allows them to bypass the navigation and skip to the page’s main content.
+Websites should provide a ‘Skip to content’ link because this provides an important accessibility aid to keyboard users and those who use specialised input devices. For these users, having to step through (typically via the tab key) all of the navigation links on every page would be tiring and frustrating. Providing a skip link allows them to bypass the navigation and skip to the page’s main content.
 
 To test that a website contains a skip link, visit a page then press the tab key and the skip link should appear. Then activate it using the enter key and check that focus moves to the main content area. Press tab again to ensure that focus moves to the first actionable element in the main content.
 

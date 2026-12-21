@@ -5,7 +5,7 @@ description: "Léonie tackles the prickly subject of “element re-purposing” 
 tags: [link, accessibility, buttons, affordance, repurposing]
 linkTarget: "https://tink.uk/perceived-affordances-and-the-functionality-mismatch/"
 ---
-Léonie tackles the prickly subject of “element re-purposing” in web development. This post follows a [fantastic Twitter exchange started by Lea Verou](https://twitter.com/LeaVerou/status/1545712667515654144) regarding whether the common visual design request for “adjacent but mututally exclusive buttons” should be built as radio buttons or using `<button>` elements.
+Léonie tackles the prickly subject of ‘element re-purposing’ in web development. This post follows a [fantastic Twitter exchange started by Lea Verou](https://twitter.com/LeaVerou/status/1545712667515654144) regarding whether the common visual design request for ‘adjacent but mututally exclusive buttons’ should be built as radio buttons or using `<button>` elements.
 
 > Using one element or set of elements (usually because of their functionality) and styling them to look like something else is a common pattern […but…] it creates a mismatch between the actions people expect they can take and the ones they actually can.
 
@@ -29,6 +29,6 @@ I just had a twitter conversation with Adrian Roselli where I suggested that the
 
 Takeaways: 
 - Pick the HTML solution that is generally intended for your use case.
-- Use a form if you’re gathering information but if you’re not, don’t. There will be exceptions like “filter forms” but that’s an edge case and most forms are not like that. 
-- Forms are ideally things that users intentionally submit, via a submit button. This helps rule out “clever forms” as an option. 
+- Use a form if you’re gathering information but if you’re not, don’t. There will be exceptions like ‘filter forms’ but that’s an edge case and most forms are not like that. 
+- Forms are ideally things that users intentionally submit, via a submit button. This helps rule out ‘clever forms’ as an option. 
 - Use a button to cause a change on, or manipulate, the current page.

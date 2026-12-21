@@ -49,7 +49,7 @@ Food-wise I now tend to make a breakfast of eggs with seeded toast on days when 
 
 I used to hit the snooze button on my alarm clock every morning – a terrible habit. It made me late which is a bad start to the day. Worse still, appparently the start-stop-start action also plays badly with your brain and your chances of productivity that day.
 
-[Listening to Mel Robbins](https://www.tiktok.com/@feedambition/video/7334760705893108997) who espouses the “action first” mantra gave me a nudge to exert some control over the impulse and [change the bad habit](https://youtu.be/HSn-L9IXbOY?si=xuKuSsGqdbgfH_N0&t=846).
+[Listening to Mel Robbins](https://www.tiktok.com/@feedambition/video/7334760705893108997) who espouses the ‘action first’ mantra gave me a nudge to exert some control over the impulse and [change the bad habit](https://youtu.be/HSn-L9IXbOY?si=xuKuSsGqdbgfH_N0&t=846).
 
 Since deciding to stop hitting the snooze button several months back, I’ve got up straight away _every single day_. I’ve surprised myself!
 

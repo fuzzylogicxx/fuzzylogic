@@ -10,7 +10,7 @@ tags:
   - my-mixes
   - music
 ---
-![The front cover of the LP “past present (tone poems across time)” by Mark de Clive-Lowe. It depicts a scene in Japan where a businessman in a suit stands in front of the entrance to a traditional building or temple.](/img/uploads/past_present_square_1800.jpg "The excellent “past present” LP by Mark de Clive-Lowe")
+![The front cover of the LP ‘past present (tone poems across time)’ by Mark de Clive-Lowe. It depicts a scene in Japan where a businessman in a suit stands in front of the entrance to a traditional building or temple.](/img/uploads/past_present_square_1800.jpg "The excellent ‘past present’ LP by Mark de Clive-Lowe")
 
 I was back playing in the RBV cafe window for the first time since 2023, and it was a blast!
 
@@ -23,7 +23,7 @@ For this mix I went from Japanese electronics and reggae into blissed out new Wa
 Here’s what I played:
 
 1. Mark de Clive-Lowe – Present Past (Impressive Collective)
-2. Izumi “Mimi” Kobayashi & Tokyo Riddim Band – Lazy Love (Time Capsule)
+2. Izumi ‘Mimi’ Kobayashi & Tokyo Riddim Band – Lazy Love (Time Capsule)
 3. Man Prince – Everyone has got to go (Snowball)
 4. Officer John – Handle (Wah Wah Wino)
 5. Tokio Ono – Mr Maric (Accidental)
@@ -37,7 +37,7 @@ Here’s what I played:
 13. The Cool Notes – Natural Energy (Abstract Dance)
 14. Abacus – Music for table tennis (D3 Elements)
 15. Kyle Hall – Ghost Dog (Forget the clock)
-16. Psyance - Andromeda’s Dance
+16. Psyance – Andromeda’s Dance
 17. Larry P. Rauson – Music Mental #4 (New Generation)
 18. Romaal Kultan – Lock (Self-released) 
 

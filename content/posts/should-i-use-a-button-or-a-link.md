@@ -20,7 +20,7 @@ mainImage.isAnchor: false
 draft: false
 
 ---
-I’ve written previously about the [important differences between buttons and links](https://fuzzylogic.me/posts/buttons-versus-links-differences-and-tips/). While reviewing some “component refresh” design mocks at work yesterday I noticed the designs were a bit unclear in this regard so I sent the designers a little decision-tree, which I’m noting here for future reference.
+I’ve written previously about the [important differences between buttons and links](https://fuzzylogic.me/posts/buttons-versus-links-differences-and-tips/). While reviewing some ‘component refresh’ design mocks at work yesterday I noticed the designs were a bit unclear in this regard so I sent the designers a little decision-tree, which I’m noting here for future reference.
 
 <!-- excerpt -->
 
@@ -39,7 +39,7 @@ If it’s a link (`<a>`):
 
 * it should be underlined so people know it’s a link
 * it should have a hover state, for example stay underlined but change colour
-* in cases where it’s a CTA you might _choose_ to design it to look button-like and remove some standard link affordances. Just be aware you’re only “calling” it a button. In real user-experienced terms, it’s still a link.
+* in cases where it’s a CTA you might _choose_ to design it to look button-like and remove some standard link affordances. Just be aware you’re only ‘calling’ it a button. In real user-experienced terms, it’s still a link.
 * it does not natively have a disabled state. We shouldn’t be disabling links.
 
 If it’s a button (`<button>`):
@@ -54,7 +54,7 @@ Let’s take the example of a control for launching a modal dialogue.
 
 The obvious choice is a button, because the control causes something to change on the current page. In this case it causes a dialogue to appear on the current page.
 
-Some might argue that it could be a link. This is usually influenced by the fact that dialogues are often (perhaps inadvisably) used as a kind of “fake page”. And to get someone to a “page” we use a link, right? Advocates of the link option might also have progressive enhancement in mind. If they present a link either to a named fragment further down the page or to a separate page, that offers a resilient baseline experience regardless of whether or not JavaScript is available. The idea is that they also have JavaScript to enhance the link when the user’s environment supports it, perhaps adding `role=button`.
+Some might argue that it could be a link. This is usually influenced by the fact that dialogues are often (perhaps inadvisably) used as a kind of ‘fake page’. And to get someone to a ‘page’ we use a link, right? Advocates of the link option might also have progressive enhancement in mind. If they present a link either to a named fragment further down the page or to a separate page, that offers a resilient baseline experience regardless of whether or not JavaScript is available. The idea is that they also have JavaScript to enhance the link when the user’s environment supports it, perhaps adding `role=button`.
 
 However a `button` is the more accessible and user-friendly approach for launching the modal.
 

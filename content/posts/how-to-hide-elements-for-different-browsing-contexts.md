@@ -35,9 +35,9 @@ For basic, non-animated show-and-hide interactions you can either:
 1. toggle a class which applies `display: none` in CSS; or
 2. toggle the boolean `hidden` attribute, which has the same effect but is native to HTML5.
 
-Both options work well but for me using the `hidden` attribute feels a little simpler and more purposeful. My approach is to ensure resilience by making the content available in the first instance in case JavaScript should fail. Then, per [Inclusive Components’ Tabs example](https://inclusive-components.design/tabbed-interfaces/), JavaScript applies both the “first hide” and all subsequent toggling.
+Both options work well but for me using the `hidden` attribute feels a little simpler and more purposeful. My approach is to ensure resilience by making the content available in the first instance in case JavaScript should fail. Then, per [Inclusive Components’ Tabs example](https://inclusive-components.design/tabbed-interfaces/), JavaScript applies both the ‘first hide’ and all subsequent toggling.
 
-Here’s some CSS that supports both methods. (The `hidden` attribute doesn’t strictly need this but it’s handy to regard both options as high-specifity, “trump-everything-else” overrides.)
+Here’s some CSS that supports both methods. (The `hidden` attribute doesn’t strictly need this but it’s handy to regard both options as high-specifity, ‘trump-everything-else’ overrides.)
 
 <figure>
 
@@ -50,7 +50,7 @@ Here’s some CSS that supports both methods. (The `hidden` attribute doesn’t 
 
 </figure>
   
-For cases where you are animating or sliding the hidden content into view, toggle the application of CSS `visibility: hidden` because this also removes the element from the accessibility tree but unlike `display`, can be animated. Note that with `visibility: hidden` the physical space occupied by the element is still retained, therefore it’s best to pair it with `position: absolute` or `max-height: 0px; overflow: hidden` to prevent that “empty space while hidden” effect. For example:
+For cases where you are animating or sliding the hidden content into view, toggle the application of CSS `visibility: hidden` because this also removes the element from the accessibility tree but unlike `display`, can be animated. Note that with `visibility: hidden` the physical space occupied by the element is still retained, therefore it’s best to pair it with `position: absolute` or `max-height: 0px; overflow: hidden` to prevent that ‘empty space while hidden’ effect. For example:
 
 <figure>
 
@@ -72,7 +72,7 @@ For cases where you are animating or sliding the hidden content into view, toggl
 
 ## Hide visually (i.e. from sighted people)
 
-We’ll usually want to hide something visually (only) when its purpose is solely to provide extra context to Assistive Technologies. An example would be appending additional, visually-hidden text to a “Read more” link such as “about Joe Biden” since that would be beneficial to screen reader users.
+We’ll usually want to hide something visually (only) when its purpose is solely to provide extra context to Assistive Technologies. An example would be appending additional, visually-hidden text to a ‘Read more’ link such as ‘about Joe Biden’ since that would be beneficial to screen reader users.
 
 We can achieve this with a `visually-hidden` class in CSS and by applying that class to our element.
 
@@ -102,9 +102,9 @@ There are other CSS approaches to hiding visually. One approach is to not only a
 
 ## Hide from Assistive Technologies (such as screen readers)
 
-We sometimes hide _visual elements_ from Assistive Technologies because they are decorative and have accompanying text, for example a “warning” icon with the text “warning” alongside. If we did not intervene then Assistive Technologies would read out “warning” twice which is redundant.
+We sometimes hide _visual elements_ from Assistive Technologies because they are decorative and have accompanying text, for example a ‘warning’ icon with the text ‘warning’ alongside. If we did not intervene then Assistive Technologies would read out ‘warning’ twice which is redundant.
 
-To achieve this we can apply `aria-hidden="true"` to our element so that screen readers know to ignore it. In the following examples we hide the SVG icons within buttons and links, safe in the knowledge that the included “Search” text is providing each interactive element with its _accessible name_.
+To achieve this we can apply `aria-hidden="true"` to our element so that screen readers know to ignore it. In the following examples we hide the SVG icons within buttons and links, safe in the knowledge that the included ‘Search’ text is providing each interactive element with its _accessible name_.
 
 <figure>
 

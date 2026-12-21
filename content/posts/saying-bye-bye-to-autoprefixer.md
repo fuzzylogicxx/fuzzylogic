@@ -26,7 +26,7 @@ But I always felt it was a necessary evil.
 However, I’ve just removed `gulp-autoprefixer` from my boilerplate. Why? Because:
 
 1. Browsers are no longer shipping any new CSS with prefixes, and as at 2019, they haven’t been for years;
-2. With the browsers that _do_ require prefixed CSS now old and in the minority, it feels like progressive enhancement rather than “kitchen sink” autoprefixing should take care of them. (Those browsers might not get the enhanced experience but what they’ll get will be fine.)
+2. With the browsers that _do_ require prefixed CSS now old and in the minority, it feels like progressive enhancement rather than ‘kitchen sink’ autoprefixing should take care of them. (Those browsers might not get the enhanced experience but what they’ll get will be fine.)
 
 [Jen Simmons’ tweet on this topic](https://twitter.com/jensimmons/status/1067833878025564163) was the push I needed.
 

@@ -9,7 +9,7 @@ This post from earlier this year offers a similar encouraging message to Henny S
 
 Advice like:
 
-- Get started; don't wait until everything is done and perfect 
+- Get started; don’t wait until everything is done and perfect 
 - Small steps make a big difference
-- Educate, don't berate
+- Educate, don’t berate
 - Think of accessibility as an ongoing journey with no finish line

@@ -33,7 +33,7 @@ SVG is an amazing technology which I regularly use for icons and occasionally fo
 
 ## Introduction to SVG
 
-It’s an image format (like jpg and png) but also an XML-based markup language. So it’s a bit like HTML in that you can “compose a whole from a bunch of parts” – but it is focused on graphics. As a web graphics technology it has many benefits, for example:
+It’s an image format (like jpg and png) but also an XML-based markup language. So it’s a bit like HTML in that you can ‘compose a whole from a bunch of parts’ – but it is focused on graphics. As a web graphics technology it has many benefits, for example:
 
 - scalable,
 - manipulable by CSS and JS,
@@ -117,7 +117,7 @@ There are a variety of flavours and uses of SVG, including:
 - SVG that include text
 - SVG that include animation.
 
-As Sara Souidean covers in her talk “A Smashing Case Study”, your choice of SVG embedding technique depends on the nature of the project and the specific use case.
+As Sara Souidean covers in her talk ‘A Smashing Case Study’, your choice of SVG embedding technique depends on the nature of the project and the specific use case.
 
 To do: summarise Sara’s technique for SVG with illustration and accessible text.
 
@@ -127,7 +127,7 @@ When you’re tasked with coding an illustration-based image, it’s tempying to
 
 ## Exporting and optimising SVG in design tools
 
-To export an SVG in Figma, right-click it (or select it on the left hand side) then select “copy as SVG”. There’s also an “export as SVG” option on the right.
+To export an SVG in Figma, right-click it (or select it on the left hand side) then select ‘copy as SVG’. There’s also an ‘export as SVG’ option on the right.
 
 
 ## References

@@ -25,7 +25,7 @@ I’ve started reading some entries from Manuel Matuzovic’s [100 days of (more
 
 The syntax is pretty close to what we’re used to doing with Sass, which is great! 
 
-Also, I’m now also clear that nested selectors must always start with a symbol rather than a letter. Often they would naturally do so anyway, for example when nesting a class since that already starts with a symbol (a full stop). But in cases where they wouldn’t – essentially only when nesting an “element selector” – we start it with an “&”. So:
+Also, I’m now also clear that nested selectors must always start with a symbol rather than a letter. Often they would naturally do so anyway, for example when nesting a class since that already starts with a symbol (a full stop). But in cases where they wouldn’t – essentially only when nesting an ‘element selector’ – we start it with an ‘&’. So:
 
     main {
       & article { ... }

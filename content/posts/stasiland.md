@@ -19,6 +19,6 @@ draft: false
 
 {% endif %}
 
-I've just finished reading *Stasiland* by Anna Funder, having received the recommendation from a friend.
+I’ve just finished reading *Stasiland* by Anna Funder, having received the recommendation from a friend.
 
 It tells a series of extraordinary and often heart-wrenching stories from the underbelly of the former East Germany. I thought it was fantastic and highly recommend it.

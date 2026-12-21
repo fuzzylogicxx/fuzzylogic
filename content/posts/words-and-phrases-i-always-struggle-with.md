@@ -33,5 +33,5 @@ I’m not sure if it‘s just me, but there are certain words and phrases which�
   <dt>Single point of failure</dt>
   <dd>a part of a system that, if it fails, the whole system fails. It’s generally a bad thing.</dd>
   <dt>Non-zero-sum game</dt>
-  <dd>in game theory, a situation where one player's gain is not necessarily another player's loss. There are actions from which everyone can benefit.</dd>
+  <dd>in game theory, a situation where one player’s gain is not necessarily another player’s loss. There are actions from which everyone can benefit.</dd>
 </dl>

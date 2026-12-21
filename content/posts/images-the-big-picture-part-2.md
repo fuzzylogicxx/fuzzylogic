@@ -34,7 +34,7 @@ Note that you can now avoid layout shifts after images load by specifying `width
 Jake’s lazy and long/proper approaches: https://jakearchibald.com/2021/serving-sharp-images-to-high-density-screens/
 
 Lazy:
-> Here's the technique I use for most images on this blog: I take the maximum size the image can be displayed in CSS pixels, and I multiply that by two, and I encode it at a lower quality, as it'll always be displayed at a 2x density or greater. Yep. That's it. For 'large' images in blog posts like this, they're at their biggest when the viewport is 799px wide, where they take up the full viewport width. So I encode the image 1,598 pixels wide.
+> Here’s the technique I use for most images on this blog: I take the maximum size the image can be displayed in CSS pixels, and I multiply that by two, and I encode it at a lower quality, as it’ll always be displayed at a 2x density or greater. Yep. That’s it. For ‘large’ images in blog posts like this, they’re at their biggest when the viewport is 799px wide, where they take up the full viewport width. So I encode the image 1,598 pixels wide.
 
 ```
 <picture>
@@ -44,9 +44,9 @@ Lazy:
 </picture>
 ```
 
-> So, if you want your images to be as sharp as possible, you need to target images at the user's device pixels, rather than their CSS pixels.
+> So, if you want your images to be as sharp as possible, you need to target images at the user’s device pixels, rather than their CSS pixels.
 
-> To encode a 2x image, I throw it into Squoosh.app, and zoom it out until it's the size it'll be displayed on a page. Then I just drag the quality slider as low as it'll go before it starts looking bad.
+> To encode a 2x image, I throw it into Squoosh.app, and zoom it out until it’s the size it’ll be displayed on a page. Then I just drag the quality slider as low as it’ll go before it starts looking bad.
 
 ## Fitting images into spaces
 
@@ -76,7 +76,7 @@ We can make an `img` fill its parent as follows:
 
 </figure>
 
-Declaring `object-fit: cover` on an image allows us to make it _cover_ all or some of its parent’s shape. Under the hood the image is dynamically recropped around a given point (its middle, by default) to the target size, with its aspect ratio unchanged. So, rather than setting the image’s width and height to some unnatural shape which would squash or distort it, we instead in effect make its parent a “window” onto the undistorted image.
+Declaring `object-fit: cover` on an image allows us to make it _cover_ all or some of its parent’s shape. Under the hood the image is dynamically recropped around a given point (its middle, by default) to the target size, with its aspect ratio unchanged. So, rather than setting the image’s width and height to some unnatural shape which would squash or distort it, we instead in effect make its parent a ‘window’ onto the undistorted image.
 
 Flexbox Gallery example (inspired by Stephanie Eckles) https://codepen.io/fuzzylogicx/pen/QWKmBOp
 
@@ -103,9 +103,9 @@ img {
 
 [Here‘s a Codepen example.](https://codepen.io/fuzzylogicx/pen/XWjEPWo)
 
-Here, we’re setting a sensible height for each logo. We’re then fitting (or scaling) the logo within its dimensions which are the parent’s width and that aforementioned sensible height. And because `object-fit` can cause an image to act like it’s a container for its inner content, we can also add `padding` to ensure space around the logo (the image “contents”) to avoid it being placed flush against the card edges.
+Here, we’re setting a sensible height for each logo. We’re then fitting (or scaling) the logo within its dimensions which are the parent’s width and that aforementioned sensible height. And because `object-fit` can cause an image to act like it’s a container for its inner content, we can also add `padding` to ensure space around the logo (the image ‘contents’) to avoid it being placed flush against the card edges.
 
-### Dictate the aspect ratio “frame”
+### Dictate the aspect ratio ‘frame’
 
 Following on from the previous section…
 
@@ -118,7 +118,7 @@ Then, that we can now use (as a prog.enh) CSS `aspect-ratio` to set the aspect r
 
 ## Using new CSS on images
 
-On [Picalilli](https://piccalil.li/quick-tip/use-css-clamp-to-create-a-more-flexible-wrapper-utility) Andy Bell uses the CSS `min` function “for setting sensible image sizes” in his blog posts. The image gets a `max-width` of either 100% or 55rem, whichever is smaller. That means it’ll never overflow the container, and on wide screens it’ll not stretch too wide.
+On [Picalilli](https://piccalil.li/quick-tip/use-css-clamp-to-create-a-more-flexible-wrapper-utility) Andy Bell uses the CSS `min` function ‘for setting sensible image sizes’ in his blog posts. The image gets a `max-width` of either 100% or 55rem, whichever is smaller. That means it’ll never overflow the container, and on wide screens it’ll not stretch too wide.
 
 <figure>
 
@@ -201,7 +201,7 @@ It can be difficult to know when to use the CSS stuff and when to use the HTML s
 Here’s what I’m using:
 
 - allow basic, fixed-size, narrow images by default, because ocassionally you need them
-- max-width by default, because I can see no reason not to (it affords “flexibility with security”)
+- max-width by default, because I can see no reason not to (it affords ‘flexibility with security’)
 - when I know an image’s dimensions in advance (for example when it’s not hosted elsewhere, or not within a grid of uneven photos) I’ll add the HTML size attributes. I can’t add them when I don’t know them (but this should be the minority of ocassions)
 - ?? class that applies width: 100% and height: auto ??
 - Cloudinary for hosting
@@ -209,9 +209,9 @@ Here’s what I’m using:
 - Otherwise when the original image is large, Resolution Switching syntax at least for single images.
 - Lean on Cloudinary for formats (webp etc), resizing, compression. To achieve this I use Cloudinary’s URL syntax when constructing my responsive image elements.
 - I try to avoid allowing an image to scale up from its intrinsic size in case of a bad result (although browsers probably handle this better than I think and it wouldn’t be the end of the world).
-- The “Lint Images” browser plugin, to check that my `sizes` code specifications actually match the widths images need to be at for the given viewport sizes
+- The ‘Lint Images’ browser plugin, to check that my `sizes` code specifications actually match the widths images need to be at for the given viewport sizes
 - Art Direction syntax pretty sparingly
-- a frame, allowing me to easily create a “window” of any aspect ratio onto any given image. Handy for fitting images into responsive layouts.
+- a frame, allowing me to easily create a ‘window’ of any aspect ratio onto any given image. Handy for fitting images into responsive layouts.
   - although `aspect-ratio` on the image container is the leaner way forward here. Can I use it with PE? Probably.
 - other manual `object-fit` only where required over and above what frame provides.
 - `loading=lazy`

@@ -14,8 +14,8 @@ tags:
 Manuel sensed a general misunderstanding of what an interactive element is and what *focusable* really means. He wasn’t totally sure himself either, so did some research. It’s a long post but the summary is that:
 
 - an important characteristic of all interactive elements is they are natively focusable;
-- focusable doesn't necessarily mean sequentially focusable (_tabbable_). Some interactive elements including `dialog` are click-focusable, and these are not tabbable but can be focused programmatically or via click.
-- it’s also worth knowing that it's perfectly acceptable to place `tabindex` on a non-interactive element [to aid with accessibility](https://fuzzylogic.me/posts/using-the-tabindex-attribute/). But prefer applying it to semantic elements rather than `div`s.
+- focusable doesn’t necessarily mean sequentially focusable (_tabbable_). Some interactive elements including `dialog` are click-focusable, and these are not tabbable but can be focused programmatically or via click.
+- it’s also worth knowing that it’s perfectly acceptable to place `tabindex` on a non-interactive element [to aid with accessibility](https://fuzzylogic.me/posts/using-the-tabindex-attribute/). But prefer applying it to semantic elements rather than `div`s.
 
 <!-- excerpt -->
 

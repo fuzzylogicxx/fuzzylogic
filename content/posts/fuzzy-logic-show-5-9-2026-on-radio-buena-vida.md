@@ -10,7 +10,7 @@ tags:
   - my-mixes
   - music
 ---
-![The cover of The Speaking Clock’s Sodium Yellow Night LP, which features a blue evening sky and street lights](/img/uploads/datassette_1680.jpg "The Speaking Clock’s “Sodium Yellow Night” LP")
+![The cover of The Speaking Clock’s Sodium Yellow Night LP, which features a blue evening sky and street lights](/img/uploads/datassette_1680.jpg "The Speaking Clock’s ‘Sodium Yellow Night’ LP")
 
 In the run-up to this radio show I had recently moved house, so hadn’t had much time for new record shopping. I’m also approaching the big half-century. So it felt timely to go for a theme rather than a selection of new records. Since I was feeling nostalgic I decided to anchor the mix around some early inspirations (New Order and 808 State) and let it flow from there.
 
@@ -22,7 +22,7 @@ Here’s what I played.
 
 1. New Order – Confusion (instrumental) – Factory
 2. Karen Young – Hot for you (dub two) – Sunshine
-3. Benedek – Doodat - L.I.E.S.
+3. Benedek – Doodat – L.I.E.S.
 4. Newcleus – Cyborg Dance – Sunnyview
 5. Neil Landstrumm – Sahara – CPU
 6. Candy Flip – Evolution – Debut

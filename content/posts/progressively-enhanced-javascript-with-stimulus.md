@@ -17,7 +17,7 @@ We don’t always need a nuclear solution that:
 - manages state in JavaScript objects or Redux; or
 - requires a proprietary templating language.
 
-Instead, Simulus suggests a more “modest” solution – using an existing server-rendered HTML document as its basis (either from the initial HTTP response or from an AJAX call), and then progressively enhancing.
+Instead, Simulus suggests a more ‘modest’ solution – using an existing server-rendered HTML document as its basis (either from the initial HTTP response or from an AJAX call), and then progressively enhancing.
 
 It advocates _readable markup_ – being able to read a fragment of HTML which includes sprinkles of Stimulus and easily understand what’s going on.
 
@@ -39,7 +39,7 @@ The key elements are:
 
 ## Some nice touches
 
-I like the way you can use the `connect()` method – a _lifecycle callback_ invoked whenever a given controller is connected to the DOM - as a place to test browser support for a given feature before applying a JS-based enhancement.
+I like the way you can use the `connect()` method – a _lifecycle callback_ invoked whenever a given controller is connected to the DOM – as a place to test browser support for a given feature before applying a JS-based enhancement.
 
 Stimulus also readily supports the ability to have multiple instances of a controller on the page.
 

@@ -18,7 +18,7 @@ You have two selves. Self 1 is your ego. Self 2 is your body and unconscious bra
 
 Tension with negative impact comes from *trying* and overthinking – characteristics of Self 1. Let’s avoid this.
 
-Self 2 is amazing. Let it do its thing without ego interference. Don’t “try hard”. 
+Self 2 is amazing. Let it do its thing without ego interference. Don’t ‘try hard’. 
 
 Observe what’s happening during a game without attributing good or bad, criticism or praise.
 
@@ -29,7 +29,7 @@ During training or before matches, *program* self 2. This involves visualising (
 When programming Self 2 you can program for: 
 
 * results: (visualise the ball arcing over net and onto other side); or 
-* form: shadow the stroke inc proper start and finish position. Pause and store the visual. Shut eyes and imagine the visual. Do it again and notice how it feels. Then play but don’t “ask” Self 2 to do it, let it happen. Or 
+* form: shadow the stroke inc proper start and finish position. Pause and store the visual. Shut eyes and imagine the visual. Do it again and notice how it feels. Then play but don’t ‘ask’ Self 2 to do it, let it happen. Or 
 * identity: in training pretend I’m an actor playing the role of, say, Timo Boll. Don’t worry about the ball going out. Just play like them and go for it.
 
 Without ego interference, Self 2 will automatically correct things so that the results match the programming.

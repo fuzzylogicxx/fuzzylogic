@@ -22,7 +22,7 @@ mainImage.sizes: ''
 mainImage.isAnchor: false
 ---
 
-“Dark mode” has been a buzz-phrase in web development since around 2019. It refers to the ability provided by modern operating systems to set the user interface’s appearance to either light or dark. Web browsers and technologies support this by allowing developers to detect whether or not the OS provides such settings, and if so which mode the user prefers. Developers can create alternate light and dark _themes_ for their websites and switch between these intelligently (responsively?) to fit with the user’s system preference.
+‘Dark mode’ has been a buzz-phrase in web development since around 2019. It refers to the ability provided by modern operating systems to set the user interface’s appearance to either light or dark. Web browsers and technologies support this by allowing developers to detect whether or not the OS provides such settings, and if so which mode the user prefers. Developers can create alternate light and dark _themes_ for their websites and switch between these intelligently (responsively?) to fit with the user’s system preference.
 
 I’ve been meaning to do some work on this front for a while and finally got around to it. (You might even be reading this post with your computer’s dark colour scheme enabled and seeing the fruits of my labour.) Here’s how I set things up and the lessons I learned along the way.
 
@@ -54,7 +54,7 @@ In Chromium-based browsers you can open DevTools, then open the `Rendering` tool
 
 You can use the `theme-color` HTML meta tag to indicate to the browser a colour it can use to customise the display of the page and surrounding elements such as the address bar. The reason we have a meta tag solution to this rather than leaving it to CSS is _performance_; it allows the browser to make the relevant updates immediately.
 
-In practice you might specify your “highlight colour”—[Clearleft](https://clearleft.com/) currently use their signature green. Alternatively you could specify both your _light theme_ and _dark theme_ background colours, using the `media` attribute to associate each with the user colour scheme preference it is optimised for. This is the approach I chose.
+In practice you might specify your ‘highlight colour’—[Clearleft](https://clearleft.com/) currently use their signature green. Alternatively you could specify both your _light theme_ and _dark theme_ background colours, using the `media` attribute to associate each with the user colour scheme preference it is optimised for. This is the approach I chose.
 
 <figure>
 
@@ -69,7 +69,7 @@ In practice you might specify your “highlight colour”—[Clearleft](https://
 
 [The theme-color meta tag has mixed support](https://caniuse.com/?search=meta%20theme-color). It works well in Safari and iOS Safari. Meanwhile Chrome only applies the colour on installed progressive web apps (PWAs).
 
-This had me considering PWA matters again for the first time in a while. I previously definined a PWA “theme colour” for my website in my `manifest.manifest` file. However unlike in the `theme-color` meta tag approach, the manifest allows defining one theme colour only. While I don’t think there’d be any issue in having both the meta tag and manifest value in play simultaneously (my understanding is that the [HTML would take priority over the manifest](https://github.com/w3c/manifest/issues/975#issuecomment-859986496)), I decided to keep things simple and removed `theme_color` from my manifest file for now.
+This had me considering PWA matters again for the first time in a while. I previously definined a PWA ‘theme colour’ for my website in my `manifest.manifest` file. However unlike in the `theme-color` meta tag approach, the manifest allows defining one theme colour only. While I don’t think there’d be any issue in having both the meta tag and manifest value in play simultaneously (my understanding is that the [HTML would take priority over the manifest](https://github.com/w3c/manifest/issues/975#issuecomment-859986496)), I decided to keep things simple and removed `theme_color` from my manifest file for now.
 
 Note: [the w3c manifest spec may support multiple theme colours in future.](https://github.com/w3c/manifest/issues/975)
 
@@ -99,9 +99,9 @@ While working on a new dark colour palette and tweaking my light palette I made 
 
 Useful tools on this front include:
 
-- Activating Chrome’s element inspector (the “box with arrow at bottom-right” icon) enables hovering an element to check the contrast of text against background;
+- Activating Chrome’s element inspector (the ‘box with arrow at bottom-right’ icon) enables hovering an element to check the contrast of text against background;
 - Erik Kennedy’s [Accessible Color Generator](https://learnui.design/tools/accessible-color-generator.html) provides slightly modified colour alternatives when contrast is insufficient—really handy and I used this a couple of times;
-- [Are my colors accessible?](https://www.aremycolorsaccessible.com/) is another great “check contrast, digest results, then tweak” tool which provides more detailed information than the Chrome inspector, especially regarding the impact of small text on contrast.
+- [Are my colors accessible?](https://www.aremycolorsaccessible.com/) is another great ‘check contrast, digest results, then tweak’ tool which provides more detailed information than the Chrome inspector, especially regarding the impact of small text on contrast.
 
 ## Design Tokens
 
@@ -190,15 +190,15 @@ Let’s break that down.
 
 The `color-scheme` property allows us to specify one or more colour schemes/modes with which an element is compatible. I’m defining it on the root element i.e. for the whole page. My approach was to start by specifying support for a light colour scheme only, then define background and text colour custom properties with values optimised for light colour scheme.
 
-Using `@media (prefers-color-scheme: dark) {…}` we can check the user’s colour scheme preference. When the user prefers dark, I change `color-scheme` to `dark` to let the browser do its “set sensible defaults” thing, and I update the custom property values to those optimised to blend with a dark appearance.
+Using `@media (prefers-color-scheme: dark) {…}` we can check the user’s colour scheme preference. When the user prefers dark, I change `color-scheme` to `dark` to let the browser do its ‘set sensible defaults’ thing, and I update the custom property values to those optimised to blend with a dark appearance.
 
 The reusable, theme-sensitive custom properties I’ve plumped for are:
 
 - highlight colour: really just my brand colour, although lightened a touch in dark mode for better contrast;
 - page background colour;
-- “band” background colour: something I’d use as a band of alternative background colour to distinguish special sections like the header or footer;
+- ‘band’ background colour: something I’d use as a band of alternative background colour to distinguish special sections like the header or footer;
 - ink colour: my default text colour;
-- “offset” ink colour: a grey for little bits of meta text like dates and categories.
+- ‘offset’ ink colour: a grey for little bits of meta text like dates and categories.
 
 I’m sure I’ll evolve these over time.
 
@@ -214,8 +214,8 @@ Having read Jim Nielsen’s brilliant article on [CSS System Colors](https://blo
 
 I love this idea in principle! However in practice:
 
-- only Safari’s colour palette looks consistent with the rest of the Mac OS. The palette applied by Chrome doesn’t; it has its own, different “black”. So for the control you’ve given away, you don’t necessarily achieve that nice “consistency with the OS” reward in return;
-- as far as I know you can’t lighten or darken the system colours so it’s hard to create a multi-tone, complimentary palette, and also be confident in achieving sufficient colour contrast. That’s fine if you only need a single background colour for the entire page with no alternate bands of colour (like on [Jim’s blog](https://blog.jim-nielsen.com/)) however I think that’s a little restrictive. (Maybe I’m getting too hung up on control here though, and introducing additional arbitrary colours would work fine alongside a variable “system black”);
+- only Safari’s colour palette looks consistent with the rest of the Mac OS. The palette applied by Chrome doesn’t; it has its own, different ‘black’. So for the control you’ve given away, you don’t necessarily achieve that nice ‘consistency with the OS’ reward in return;
+- as far as I know you can’t lighten or darken the system colours so it’s hard to create a multi-tone, complimentary palette, and also be confident in achieving sufficient colour contrast. That’s fine if you only need a single background colour for the entire page with no alternate bands of colour (like on [Jim’s blog](https://blog.jim-nielsen.com/)) however I think that’s a little restrictive. (Maybe I’m getting too hung up on control here though, and introducing additional arbitrary colours would work fine alongside a variable ‘system black’);
 - Firefox and iOS Safari are a little problematic in their support for the technologies involved, leading to writing a few hacky workarounds.
 
 For the combined reasons above I’m sticking with manually defined colours for now (however I have [a pull request](https://github.com/fuzzylogicxx/fuzzylogic/pull/33) I can revisit later if the mood takes).

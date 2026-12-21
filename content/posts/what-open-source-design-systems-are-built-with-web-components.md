@@ -32,7 +32,7 @@ And there are lots of interesting examples in the replies.
 
 I plan to read up on some of the stories behind these systems.
 
-I really like Web Components but given that I don’t take a “JavaScript all the things” approach to development and design system components, I’ve been reluctant to consider that web components should be used for _every component_ in a system. They would certainly offer a lovely, HTML-based interface for component consumers and offer interoperability benefits such as Figma integration. But if we shift all the business logic that we currently manage on the server to client-side JavaScript then:
+I really like Web Components but given that I don’t take a ‘JavaScript all the things’ approach to development and design system components, I’ve been reluctant to consider that web components should be used for _every component_ in a system. They would certainly offer a lovely, HTML-based interface for component consumers and offer interoperability benefits such as Figma integration. But if we shift all the business logic that we currently manage on the server to client-side JavaScript then:
 
 - the user pays the price of downloading that additional code; 
 - you’re writing client-side JavaScript even for those of your components that aren’t interactive; and

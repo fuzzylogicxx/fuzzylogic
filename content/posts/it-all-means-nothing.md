@@ -29,7 +29,7 @@ In this talk at State of the Browser, Amy offers some suggestions for making wor
 
 Don’t treat work like an end in itself; treat it as a means to the end of fulfilling your purpose.
 
-What are your key skills, experiences and values? Write them down, them summarise how these come together as your “core perspective” or _purpose_.
+What are your key skills, experiences and values? Write them down, them summarise how these come together as your ‘core perspective’ or _purpose_.
 
 Now, we want to find ways to fulfil that purpose, and to do that we can set _goals_. 
 

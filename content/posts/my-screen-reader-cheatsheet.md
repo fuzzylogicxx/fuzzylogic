@@ -13,7 +13,7 @@ Here’s a list of useful Screen Reader commands and tips for my reference and y
 ### Initial setup:
 
 1. Open Safari > Preferences > Advanced; then 
-1. check the checkbox “Press tab to highlight each item on a webpage”.
+1. check the checkbox ‘Press tab to highlight each item on a webpage’.
 
 ### Usage
 
@@ -21,7 +21,7 @@ Here’s a list of useful Screen Reader commands and tips for my reference and y
 - <kbd>Cmd-F5</kbd> to turn VoiceOver on.
 - <kbd>Cmd-F5</kbd> (again) to turn VoiceOver off.
 
-Get <kbd>Cmd-F5</kbd> for “toggling on and off” into your muscle memory!
+Get <kbd>Cmd-F5</kbd> for ‘toggling on and off’ into your muscle memory!
 
 Then:
 
@@ -31,7 +31,7 @@ Then:
 
 #### Tabbing
 
-Tab through items on the page using the tab key. This will move to the next focusable item (button, link, input). You can verify all interactive elements have a focus style, all interactive elements are reachable by keyboard, all off-screen or hidden elements don’t get focused when they shouldn’t and that the spoken label for each interactive element has sufficient context to understand it (“click here” and “menu” isn’t sufficient). 
+Tab through items on the page using the tab key. This will move to the next focusable item (button, link, input). You can verify all interactive elements have a focus style, all interactive elements are reachable by keyboard, all off-screen or hidden elements don’t get focused when they shouldn’t and that the spoken label for each interactive element has sufficient context to understand it (‘click here’ and ‘menu’ isn’t sufficient). 
 
 #### Navigating with the right-pointing arrow key
 

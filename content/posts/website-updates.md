@@ -32,7 +32,7 @@ Here’s what the *Features* section of my readme currently says:
 * Code block syntax highlighting via [prism.js](https://prismjs.com/)
 * Supports deep-linking to headings via Zach Leatherman’s [heading-anchors](https://github.com/zachleat/heading-anchors) web component
 * RSS feed using 11ty’s [RSS plugin](https://www.11ty.dev/docs/plugins/rss/). I created [a custom collection](https://www.11ty.dev/docs/collections-api/) named `feedPosts` to let me control which posts are shared
-* Tags page which lists all tags as links; plus “Posts tagged with x” pages
+* Tags page which lists all tags as links; plus ‘Posts tagged with x’ pages
 * Uses [JavaScript modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules) for both client-side JS and on the server
 * Pure modern CSS with no pre- or post- processing dependencies. Layers, native nesting, etc.
 * Bundling (CSS and JS) via [11ty Bundle plugin](https://www.11ty.dev/docs/plugins/bundle/)

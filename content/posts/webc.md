@@ -31,7 +31,7 @@ With WebC, web components are the consumer developer’s authoring interface. So
 
 Using web components is great – especially for Design Systems – because unlike with proprietary component frameworks, components are not coupled to a single technology stack but rather are platform and stack-agnostic, meaning they could be reused across products.
 
-From the component creator perspective: whereas normally web components frustratingly require writing accompanying JavaScript and depending on JavaScript availability even for “JavaScript-free” components, with WebC this is not the case. You can create “HTML-only” components and rely on them to be rendered to screen. This is because WebC takes your `.webc` component file and compiles it to the simplest output HTML required.
+From the component creator perspective: whereas normally web components frustratingly require writing accompanying JavaScript and depending on JavaScript availability even for ‘JavaScript-free’ components, with WebC this is not the case. You can create ‘HTML-only’ components and rely on them to be rendered to screen. This is because WebC takes your `.webc` component file and compiles it to the simplest output HTML required.
 
 WebC is progressive enhancement friendly. As mentioned above, your no-JS HTML foundation will render. But going further, you can also colocate your foundational baseline beside the scripts and CSS that enhance it within the same file.
 

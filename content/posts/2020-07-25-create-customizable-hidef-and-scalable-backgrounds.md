@@ -6,7 +6,7 @@ tags: [link, tools, web, development, svg, background]
 linkTarget: "https://www.svgbackgrounds.com/"
 ---
 > SVGs enable full-screen hi-res visuals with a file-size near 5KB and
-are well-supported by all modern browsers. What's not to love?
+are well-supported by all modern browsers. What’s not to love?
 
 <!-- excerpt -->
 

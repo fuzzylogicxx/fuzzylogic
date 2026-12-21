@@ -12,7 +12,7 @@ draft: true
 ---
 ## Updated version started in Mar 2021
 
-Stopped doing it in branch v4.1 because starting from a nice blank canvas and pulling in / reconciling the old with the new is a pipedream. It’s not practical, and also I need to get better at “upgrading”.
+Stopped doing it in branch v4.1 because starting from a nice blank canvas and pulling in / reconciling the old with the new is a pipedream. It’s not practical, and also I need to get better at ‘upgrading’.
 
 Got rid of gulp-built JS, babel, polyfill.io. Switched to https://www.11ty.dev/docs/quicktips/inline-js/ and script type=module.
 
@@ -39,7 +39,7 @@ Netlify > Domain Management > Branch Subdomains > create ”v4” subdomain for 
 
 Deployed Zach’s speedlify to Netlify which also creates a new Github repo.
 
-Created a "build hook" on that Netlify app (its an API URL that can be hit which triggers a build)
+Created a ‘build hook’ on that Netlify app (its an API URL that can be hit which triggers a build)
 
 Set up a Github action on my speedlify Github repo (https://github.com/fuzzylogicxx/fuzzy-speedlify/actions), and scheduled a run of the netlify build (by hitting the build hook) every morning. (refs https://github.com/Jinksi/netlify-build-github-actions, https://twitter.com/iign/status/1288933337478975504
 

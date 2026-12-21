@@ -24,12 +24,12 @@ Here are my current go-to resources when building a new site using Eleventy (11t
 
 [Eleventy Cache Assets Plugin](https://www.11ty.dev/docs/plugins/cache/). This is really handy for caching fetched data so as not to exceed API limits or do undue work on every build.
 
-[11ty Netlify Jumpstart](https://11ty-netlify-jumpstart.netlify.app/) is another from Stephanie Eckles but this time a “quick-start boilerplate” rather than blank canvas. It includes a minimal Sass framework, generated sitemap, RSS feed and social share preview images. The [About page it generates](https://11ty-netlify-jumpstart.netlify.app/about/) contains lots of useful info on its features.
+[11ty Netlify Jumpstart](https://11ty-netlify-jumpstart.netlify.app/) is another from Stephanie Eckles but this time a ‘quick-start boilerplate’ rather than blank canvas. It includes a minimal Sass framework, generated sitemap, RSS feed and social share preview images. The [About page it generates](https://11ty-netlify-jumpstart.netlify.app/about/) contains lots of useful info on its features.
 
 [forestry.io settings for 11ty Base Blog](https://github.com/forestryio/eleventy-base-forestry/tree/forestry/.forestry) and [forestry.io settings for Hylia](https://github.com/DirtyF/hylia-forestry/tree/forestry/.forestry) (Andy Bell’s 11ty starter)
 
 [Add Netlify CMS to an 11ty-based website](https://www.netlifycms.org/docs/add-to-your-site/)
 
-[All my posts tagged “11ty”](https://fuzzylogic.me/tags/11ty/)
+[All my posts tagged ‘11ty’](https://fuzzylogic.me/tags/11ty/)
 
 More to follow…

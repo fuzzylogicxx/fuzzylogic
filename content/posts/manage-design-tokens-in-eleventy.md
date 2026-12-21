@@ -32,4 +32,4 @@ As Heydon Pickering explains, it also opens up the opportunity to [make the Des
 
 So you’d have a `tokens.json` file containing your design tokens, but it’d be within the same repo as your reference website. That’s probably not as good as having the tokens in a separate repo and making them available as a package, but of course a separate 11ty repo is an option too if you prefer.
 
-For a smaller site at least, the “manage design tokens with 11ty” is a nice option, and I think I might give it a try on my personal website.
+For a smaller site at least, the ‘manage design tokens with 11ty’ is a nice option, and I think I might give it a try on my personal website.

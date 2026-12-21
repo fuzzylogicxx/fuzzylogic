@@ -10,7 +10,7 @@ When creating new servers for my projects I use [Certbot](https://certbot.eff.or
 
 It’s great to be able to get these certificates for free and the whole process is generally very straightforward. However, since working with Let’s Encrypt certificates over the last few years I’ve found that the same recurring questions tend to plague me.
 
-This is a note to “future me” (and anyone else it might help) with answers to the questions I’ve pondered in the past.
+This is a note to ‘future me’ (and anyone else it might help) with answers to the questions I’ve pondered in the past.
 
 <!-- excerpt -->
 

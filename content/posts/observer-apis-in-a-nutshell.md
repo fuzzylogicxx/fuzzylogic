@@ -28,7 +28,7 @@ So you might watch for a `div` that’s way down the page entering the viewport 
 Here’s how it works:
 - Instantiate a new `IntersectionObserver` object, passing in firstly a callback function and secondly an options array which specifies your root element (usually the viewport, or a specific subsection of it).
 - Call `observe` on your instance, passing in the element you want to watch. If you have multiple elements to watch, you could call `observe` repeatedly in a loop through the relevant `NodeList`.
-- in the callback function add the stuff you want to happen in response to “intersecting” and “no longer intersecting” events.
+- in the callback function add the stuff you want to happen in response to ‘intersecting’ and ‘no longer intersecting’ events.
 
 ## Mutation Observer
 

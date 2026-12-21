@@ -26,7 +26,7 @@ draft: false
 ---
 [Scott Jehl recently tweeted:](https://twitter.com/scottjehl/status/1478919359070445568)
 
-> Browser devtools have made redesigning a site such a pleasure. I love writing and adjusting a CSS file right in the sources panel and seeing design changes happen as I type, and saving it back to the file. (…) Designing against live HTML allows happy accidents and discoveries to happen that I wouldn't think of in an unconstrained design mockup
+> Browser devtools have made redesigning a site such a pleasure. I love writing and adjusting a CSS file right in the sources panel and seeing design changes happen as I type, and saving it back to the file. (…) Designing against live HTML allows happy accidents and discoveries to happen that I wouldn’t think of in an unconstrained design mockup
 
 <!-- excerpt -->
 
@@ -34,7 +34,7 @@ I feel very late to the party here. I tend to tinker in the DevTools Element Sty
 
 1. started up my 11ty-based site locally which launches a `localhost` URL for viewing it in the browser;
 2. opened Chrome’s DevTools at _Sources;_
-3. checked the box “Enable local overrides” then followed the prompts to allow access to the folder containing my SCSS files;
+3. checked the box ‘Enable local overrides’ then followed the prompts to allow access to the folder containing my SCSS files;
 4. opened an SCSS file in the Sources tab for editing side-by-side with my site in the browser;
 5. made a change, hit <kbd>Cmd-S</kbd> to save and marvelled at the fact that this updated that file, as confirmed by a quick `git status` check.
 6. switched to the _Elements_ panel, opened its _Styles_ subpanel, made an element style change there too, then confirmed that this alternative approach also saves changes to a file.

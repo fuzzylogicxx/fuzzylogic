@@ -37,6 +37,6 @@ I’ve gone with:
 
 _(Some BEM stuff renamed for brevity but that’s the gist of it)_
 
-In the past we’ve had to bloat the backend layer with complex and awkward logic that adds “convenience classes” like `.fe-Table-bodyLastRow` but [as Eric Meyer has been saying](https://shoptalkshow.com/520/#t=30:35) `:has()` in particular is going to remove the need for those convenience classes.
+In the past we’ve had to bloat the backend layer with complex and awkward logic that adds ‘convenience classes’ like `.fe-Table-bodyLastRow` but [as Eric Meyer has been saying](https://shoptalkshow.com/520/#t=30:35) `:has()` in particular is going to remove the need for those convenience classes.
 
 Hat-tip to Jhey Tompkins for [his excellent recent article on :has](https://fuzzylogic.me/posts/2022-08-08-has-the-family-selector-chrome-developers-blog/) which was a great help.

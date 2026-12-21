@@ -15,7 +15,7 @@ tags:
   - park
 draft: false
 ---
-Just finished my 6K run for FreeAgent’s “Big Strides for Tiny Changes” charity campaign.
+Just finished my 6K run for FreeAgent’s ‘Big Strides for Tiny Changes’ charity campaign.
 
 {% if app.environment == "production" %}
 

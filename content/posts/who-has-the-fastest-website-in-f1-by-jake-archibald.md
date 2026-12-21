@@ -15,5 +15,5 @@ Some points of note:
 
 - He uses WebPageTest to gather the data on Chrome Canary on a mobile phone (Moto G4, a mid-to-lower end Android device) with a 3g connection;
 - He doesn’t score on the amount of bandwidth used but on time to become interactive, i.e. meaningful content displayed in a stable way and reactive to a tap/click;
-- “Caching is important”, so he takes the first load and second load score and adds them;
+- ‘Caching is important’, so he takes the first load and second load score and adds them;
 - He checks if any savings can be made via good-enough-for-mobile images resized to max. 1000px wide, for display at no larger than 500px (so it looks good on high density mobile devices).

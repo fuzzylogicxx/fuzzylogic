@@ -14,7 +14,7 @@ draft: false
 ---
 This new resource on Web Components from Keith Cirkel and Kristján Oddsson of GitHub (and friends) is looking great so far.
 
-As [I recently tweeted](https://twitter.com/fuzzylogicx/status/1614202359520919553), I love that it’s demoing “vanilla” Web Components first rather than using a library for the demos. 
+As [I recently tweeted](https://twitter.com/fuzzylogicx/status/1614202359520919553), I love that it’s demoing ‘vanilla’ Web Components first rather than using a library for the demos. 
 
 So far I’ve found that the various web component development frameworks ([Lit](https://lit.dev/) etc) are cool, but generally I’d like to see more demos that create components _without_ using abstractions. The frameworks include dependencies, opinions and proprietary syntax that (for me at least) make an already tricky learning curve more steep so they’re not (yet) my preferred approach. Right now I want to properly understand what’s going on at the web standards level.
 

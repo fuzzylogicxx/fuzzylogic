@@ -20,7 +20,7 @@ Have you considered using the following alternatives to modals?
 * New page: lead the user to a different page to isolate the interaction without losing access to functionality such as navigation.
 * Go inline: present your content inline to be less disruptive.
 * Expanding elements: Use expanding elements such as accordions, toolbars, tooltips, or sliding sidebars (or other modeless elements).
-* “Undo” patterns: instead of confirmation modals, consider using inline “Undo” option to speed up the user’s interactions.
+* ‘Undo’ patterns: instead of confirmation modals, consider using inline ‘Undo’ option to speed up the user’s interactions.
 
 When all else fails here’s how to get modals right:
 

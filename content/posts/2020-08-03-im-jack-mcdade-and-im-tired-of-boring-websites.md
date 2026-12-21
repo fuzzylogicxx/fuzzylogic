@@ -9,4 +9,4 @@ linkTarget: "https://jackmcdade.com/"
 
 So many fun touches in the design for Jack’s personal website! It gave me plenty of chuckles while browsing over the weekend.
 
-My favourite bits were the “Email Deposit Box” on the [Radical Design Course section](https://radicaldesigncourse.com/) (make sure to have sound turned on) and the entire [Design Work](https://jackmcdade.com/design) page (keep scrolling)!
+My favourite bits were the ‘Email Deposit Box’ on the [Radical Design Course section](https://radicaldesigncourse.com/) (make sure to have sound turned on) and the entire [Design Work](https://jackmcdade.com/design) page (keep scrolling)!

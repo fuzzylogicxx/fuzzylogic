@@ -38,7 +38,7 @@ Basically there doesn’t need to be (and shouldn’t be, to avoid coding error 
 Note that I think it’s still key to document how to recreate the design pattern in code – for example we could have a section at the bottom of the component docs for the `Icon` component detailing how to create a link-with-icon by combining it with a `Link` component.
 
 Basically I like the idea of reducing the amount of 
-1. “which component do I use?” head-scratching; and 
+1. ‘which component do I use?’ head-scratching; and 
 2. margin for divergence/inconsistency
 
 …by having less components.

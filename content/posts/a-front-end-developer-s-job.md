@@ -21,14 +21,14 @@ Recently I’ve been reflecting on what we front-end developers do in the modern
 
 <!-- excerpt -->
 
-Yet not long ago a colleague recalled the time a teammate teased him that front-end developers “put the froth on the cappuccino”. While this gave us all a laugh, I imagine it also reflects one common misunderstanding and undervaluing of our role.
+Yet not long ago a colleague recalled the time a teammate teased him that front-end developers ‘put the froth on the cappuccino’. While this gave us all a laugh, I imagine it also reflects one common misunderstanding and undervaluing of our role.
 
 Meanwhile there’s another image of front-end development that’s very engineering rather than user experience oriented. This focuses on JavaScript and tooling and arose in the era of NPM and JavaScript frameworks. In this definition, front-end developers spend their time wrangling JavaScript, configuring build tools and manipulating API data. 
 
 I’m conscious of [the great divide](https://css-tricks.com/the-great-divide/) and while my career has straddled that divide, I’ll freely admit that at heart I’m [a front of the front-ender](https://bradfrost.com/blog/post/front-of-the-front-end-and-back-of-the-front-end-web-development/).
 
 
-Here’s a description of a “Design System engineer” that I recently compiled during while my team were recruiting for a software engineer:
+Here’s a description of a ‘Design System engineer’ that I recently compiled during while my team were recruiting for a software engineer:
 
 - Very strong knowledge and understanding of the core web standards: HTML, CSS and JavaScript
 - Strong appreciation of the need for appropriate HTML semantics to achieve resilience and accessibility

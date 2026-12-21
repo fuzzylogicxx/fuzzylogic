@@ -18,7 +18,7 @@ mainImage.isAnchor: false
 draft: true
 
 ---
-This week... coded an alert
+This week… coded an alert
 
 Keyframes define the starting point at opacity 1, animates to second keyframe of opacity 0.
 

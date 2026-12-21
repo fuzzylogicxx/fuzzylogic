@@ -13,7 +13,7 @@ I’ve written before that [CSS `transition` is great for simple animations tr
 
 <!-- excerpt -->
 
-We can use the CSS `@starting-style` at-rule to define property values on an element that we want to transition, where “starting” means the point at which it is first displayed on a previously loaded page, or when its `display` type changes from `none` to something else. And why is this needed? Because by default, CSS transitions only occur when a property value changes on a *visible* element. Now, thanks to `@starting-style` we can set “transition starting point styles” for *hidden* and dynamically-introduced elements.
+We can use the CSS `@starting-style` at-rule to define property values on an element that we want to transition, where ‘starting’ means the point at which it is first displayed on a previously loaded page, or when its `display` type changes from `none` to something else. And why is this needed? Because by default, CSS transitions only occur when a property value changes on a *visible* element. Now, thanks to `@starting-style` we can set ‘transition starting point styles’ for *hidden* and dynamically-introduced elements.
 
 In the case of a `dialog` you can use it to set starting values for properties that you want to transition from every time the `dialog` is opened. 
 

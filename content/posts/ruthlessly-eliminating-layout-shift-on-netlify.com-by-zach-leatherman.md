@@ -31,11 +31,11 @@ I love hearing about clever front-end solutions which combine technologies and a
 Here’s my summary of the smart ideas covered in the post:
 
 * decide on the appropriate server-rendered content… in this case showing rather than hiding the banner, making the most common use case faster to load
-* have the banner “dismiss” button’s event handling script store the banner’s `href` in the user’s localStorage as an identifier accessible on return visits
+* have the banner ‘dismiss’ button’s event handling script store the banner’s `href` in the user’s localStorage as an identifier accessible on return visits
 * process lightweight but critical JavaScript logic _early_ in the `<head>`… in this case a check for this banner’s identifier existing in localStorage
-* under certain conditions – in this case when the banner was previously seen and dismissed – set a “state” class (`banner--hide`) on the `<html>` element, leading to the component being hidden seamlessly by CSS
+* under certain conditions – in this case when the banner was previously seen and dismissed – set a ‘state’ class (`banner--hide`) on the `<html>` element, leading to the component being hidden seamlessly by CSS
 * build the banner as a web component, the first layer of which being a custom element `<announcement-banner>` and the second a JavaScript class to enhance it
-* delegate responsibility for presenting the banner’s “dismiss” button to the same script responsible for the component’s enhancements, meaning that a broken button won’t be presented if that script were to break.
+* delegate responsibility for presenting the banner’s ‘dismiss’ button to the same script responsible for the component’s enhancements, meaning that a broken button won’t be presented if that script were to break.
 
 So much to like in there! 
 

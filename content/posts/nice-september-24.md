@@ -24,7 +24,7 @@ We browsed the interesting open air photo exhibition at Place Garibaldi for the 
 
 We visited the Musée de la Photographie Charles Nègre, where we saw the exhibitions [Pourquoi m’as-tu abandonnée?](https://museephotographie.nice.fr/expositions/bettina-rheims-pourquoi-mas-tu-abandonnee/) by Bettina Rheims and [You were not chosen](https://museephotographie.nice.fr/expositions/marine-foissey-you-were-not-chosen/) by Marine Foissey.
 
-After travelling to Saint-Jean Cap Ferra (celebrating “120 years heritage and history”) we visited the villa of Ephrussi de Rothschild. We wandered around the patio, rooms and gardens, stopping for breathtaking views of the bay. We finished at the French Garden at the back of the villa which, with its water jets, is pretty special.
+After travelling to Saint-Jean Cap Ferra (celebrating ‘120 years heritage and history’) we visited the villa of Ephrussi de Rothschild. We wandered around the patio, rooms and gardens, stopping for breathtaking views of the bay. We finished at the French Garden at the back of the villa which, with its water jets, is pretty special.
 
 Place du Pin and Rue Bonaparte, which we discovered towards the end of the trip, is a bustling little street of modern bars and restaurants. We didn’t have enough time to try too many places but enjoyed some lovely greek street food at [Kalos](https://maps.app.goo.gl/cwsUDQTfvSEJov546).
 
@@ -42,7 +42,7 @@ Maybe our best meal in Nice was at Le Bistrot on Rue St Honoré, part of [Hotel 
 
 ### Areas
 
-Our hotel was near Place Masséna, with its beautiful, colourful buildings and [art installation by Jaume Plensa](https://jaumeplensa.com/works-and-projects/public-space/conversation-nice-2007) featuring seven figures on pillars “in conversation”. The wider area include Rue Masséna and adjoining streets is great and we ate at various places. It gets busy at night, but always felt enjoyable and never too overcrowded.
+Our hotel was near Place Masséna, with its beautiful, colourful buildings and [art installation by Jaume Plensa](https://jaumeplensa.com/works-and-projects/public-space/conversation-nice-2007) featuring seven figures on pillars ‘in conversation’. The wider area include Rue Masséna and adjoining streets is great and we ate at various places. It gets busy at night, but always felt enjoyable and never too overcrowded.
 
 The old town with its winding, cobbled streets, squares and scores of interesting bars and restaurants is fantastic. 
 
@@ -73,4 +73,4 @@ Our lovely hosts at Hotel L’Esprit D’Azur passed on a digital map guide for 
 
 [La Petite Garoupe](https://www.lapetitegaroupe.com/) restaurant in Antibes – a stunning location on a stormy night. We had [just received bad news](https://fuzzylogic.me/posts/rip-kerso/) and raised a glass to our friend.
 
-[L’Elephant Bleu](https://www.l-elephantbleu.com/antibes/) in Antibes, a Thai restaurant on Boulevard d'Aguillon
+[L’Elephant Bleu](https://www.l-elephantbleu.com/antibes/) in Antibes, a Thai restaurant on Boulevard d’Aguillon

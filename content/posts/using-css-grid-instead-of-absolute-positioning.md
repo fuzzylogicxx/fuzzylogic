@@ -23,7 +23,7 @@ A while back I bookmarked Michelle Barker’s [CSS Grid based overlay technique]
 
 Stephanie’s component is feature-packed and opinionated to the extent that it took me a while to understand all the moving parts. So for simplicity I’ve created a pared-back version on CodePen: see [Layering utility with CSS Grid](https://codepen.io/fuzzylogicx/pen/XWZNqqo).
 
-While Michelle’s utility kept the markup really simple with the container doubling-up as the first visual “layer in the cake”, I think for flexibility and robustness I prefer Stephanie’s approach where the container only serves to set the aspect ratio, with the _layers_ represented by two or more child elements.
+While Michelle’s utility kept the markup really simple with the container doubling-up as the first visual ‘layer in the cake’, I think for flexibility and robustness I prefer Stephanie’s approach where the container only serves to set the aspect ratio, with the _layers_ represented by two or more child elements.
 
 <!-- excerpt -->
 
@@ -33,10 +33,10 @@ In [Smol background picture](https://smolcss.dev/#smol-background-picture), Step
 
 This modern approach is great because often from an accessibility perspective our background images should really be _content_, described properly with `alt`, to provide equivalent visual and non-visual experiences. Furthermore using a content image tends to be better for performance with there now being so many new image techniques and attributes at our disposal when compared to background images. Lastly, handling the image as content makes it more flexible for styling.
 
-## Using Grid for a “Hero” Banner
+## Using Grid for a ‘Hero’ Banner
 
 Another noteworthy member of this family of techniques from Stephanie is her [Hero with CSS Grid](https://moderncss.dev/3-popular-website-heroes-created-with-css-grid-layout/). Here she uses the same idea of a single grid-template-area with child _content_ and _image_ stacked up in layers, alongside some nifty use of grid positioning properties to align elements within that. This one is very flexible, very responsive, and super-useful.
 
 ## Summing up
 
-I really like this move away from absolute positioning because it always felt brittle. It doesn’t play well with responsive layouts, and isn’t resilient to cases where adjacent elements could overlap. Furthermore you often see absolute positioning used in conjunction with pseudo elements and while I’ve occasionally taken this approach (and appreciate the creativity behind these techniques) I’ll admit I find it much easier to read and maintain CSS that relates to actual structural elements rather than “magical” CSS elements. I much prefer these simple, modern and fit-for-purpose CSS Grid based approaches.
+I really like this move away from absolute positioning because it always felt brittle. It doesn’t play well with responsive layouts, and isn’t resilient to cases where adjacent elements could overlap. Furthermore you often see absolute positioning used in conjunction with pseudo elements and while I’ve occasionally taken this approach (and appreciate the creativity behind these techniques) I’ll admit I find it much easier to read and maintain CSS that relates to actual structural elements rather than ‘magical’ CSS elements. I much prefer these simple, modern and fit-for-purpose CSS Grid based approaches.

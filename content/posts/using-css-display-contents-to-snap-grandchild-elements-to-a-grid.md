@@ -22,7 +22,7 @@ It didn’t feel very <abbr title="Don’t Repeat Yourself">DRY</abbr> but my un
 
 What I should have been using is `display: contents`.
 
-If you set your `header` to `display: contents` then the parent (`body`) grid layout will apply to the header’s contents (logo, `nav`, etc) as if the `header` element (the “real” direct child of the grid) wasn’t there. This gives us good semantics without the need to redefine the grid on the `header`.
+If you set your `header` to `display: contents` then the parent (`body`) grid layout will apply to the header’s contents (logo, `nav`, etc) as if the `header` element (the ‘real’ direct child of the grid) wasn’t there. This gives us good semantics without the need to redefine the grid on the `header`.
 
 [Here’s a codepen to illustrate.](https://codepen.io/fuzzylogicx/pen/WWwPrm)
 

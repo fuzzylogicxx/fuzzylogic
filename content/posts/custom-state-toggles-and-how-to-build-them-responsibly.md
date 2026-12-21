@@ -15,13 +15,13 @@ mainImage.isAnchor: false
 draft: true
 
 ---
-I was recently presented a design which featured a pair of conjoined, button-like controls arranged side-by-side in a “pill” shape.
+I was recently presented a design which featured a pair of conjoined, button-like controls arranged side-by-side in a ‘pill’ shape.
 
 Saw the potential for use in different contexts: 
 
 1. might be the one and only control that changes/filters an adjacent element.
-2. might be part of a “filter form” in which there are _many_ filters for another content element
-3. might be part of a “data submission form”, e.g. “add a new invoice”.
+2. might be part of a ‘filter form’ in which there are _many_ filters for another content element
+3. might be part of a ‘data submission form’, e.g. ‘add a new invoice’.
 
 Identifying which of those it is affects your choice of technical approach. Relatedly it might affect whether you need (or can avoid) a PE approach that is tricky due to potential layout shift.
 
@@ -40,7 +40,7 @@ Possible enhanced versions:
 
 > Radio buttons are … typically part of a larger form area of a document. It may be acceptable to use a pattern like this outside of the context of a form…
 >
-> Alternatively, a grouping of `button` elements that are aware of each other's state, and utilize `aria-pressed="true/false"` to indicate their own state, may be more appropriate and understandable to users.
+> Alternatively, a grouping of `button` elements that are aware of each other’s state, and utilize `aria-pressed="true/false"` to indicate their own state, may be more appropriate and understandable to users.
 
 How to implement a `<button>` with `aria-pressed` solution.
 

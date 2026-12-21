@@ -33,6 +33,6 @@ excerpt |
 ---
 ```
 
-TIL about the YAML HereDoc, and being able to include multiple lines including markdown in a frontmatter value. Nice! It looks like the syntax Keith uses there is a “literal block style indicator” – more at [YAML Multiline](https://yaml-multiline.info/).
+TIL about the YAML HereDoc, and being able to include multiple lines including markdown in a frontmatter value. Nice! It looks like the syntax Keith uses there is a ‘literal block style indicator’ – more at [YAML Multiline](https://yaml-multiline.info/).
 
 Thanks, Keith!

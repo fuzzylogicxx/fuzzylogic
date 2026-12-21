@@ -27,7 +27,7 @@ On the day of the wedding we started with a filling brunch back in Friedrichshai
 
 The location on the Spree river was fantastic and we were treated to an amazing lunch of grilled delights and salads.
 
-Among some of the other folks we met were a lovely couple who work in the world of modular synths (I’ll need to tell Tom and Jason) and Tim’s best “whisky friend”, who is a proper connoisseur and regular visitor to Scotland.
+Among some of the other folks we met were a lovely couple who work in the world of modular synths (I’ll need to tell Tom and Jason) and Tim’s best ‘whisky friend’, who is a proper connoisseur and regular visitor to Scotland.
 
 It was a beautiful day.
 

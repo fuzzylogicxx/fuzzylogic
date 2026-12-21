@@ -20,10 +20,10 @@ This selection kicked off with some deep jazz and boogie, worked through the gea
 
 Here’s the tracklist:
 
-1. Lonnie Liston Smith - Saiz
-2. Charles Stepney - On your face
+1. Lonnie Liston Smith – Saiz
+2. Charles Stepney – On your face
 3. Metropolis – Every time I see him
-4. Kaidi Tatham – Don't Rush The Process
+4. Kaidi Tatham – Don’t Rush The Process
 5. Admin – Step into light
 6. Charles Stepney – Denim Groove
 7. Thundercat – Thousand Knives (tribute to Ryuichi Sakamoto)

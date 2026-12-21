@@ -33,7 +33,7 @@ I like [HTMHell’s rule-of-thumb regarding `section`](https://www.htmhell.dev/t
 
 > If you’re not sure whether to use a `<section>`, it’s probably best to avoid it.
 
-They go on to recommend that it’s much more important to create a sound document outline. That phrase can be confusing because of the related history of the browser document outline algorithm (or lack thereof) but I think what the author means here is to use and nest headings logically because that alone will give you a “document outline” and also helps AT users scan and skip around the page.
+They go on to recommend that it’s much more important to create a sound document outline. That phrase can be confusing because of the related history of the browser document outline algorithm (or lack thereof) but I think what the author means here is to use and nest headings logically because that alone will give you a ‘document outline’ and also helps AT users scan and skip around the page.
 
 Relatedly: don’t let the original intended use of `section` tempt you to put multiple H1s on a page in the vain hope that browsers and assistive technology will interpret their nesting level to handle hierarchy appropriately. That would rely on on a document outline algorithm but [no browser implements document outlining](https://adrianroselli.com/2016/08/there-is-no-document-outline-algorithm.html).
 
@@ -42,7 +42,7 @@ One sensible application of `section` is to provide additional information to sc
 Here’s an example. Smashing Magazine’s blog articles begin with a _quick summary_, followed by a horizontal line separating the summary from the article proper. But the separator is purely decorative, so if the summary were wrapped in a `div` then a screen reader user wouldn’t know where it ends and the article begins. However by instead wrapping the summary in `<section aria-label="quick summary">`:
 
 * our wrapper has the built-in ARIA role of `region`_._ A `region` is a type of generic [landmark](https://www.scottohara.me/blog/2018/03/03/landmarks.html) element, and as a landmark a screen reader user will find it listed in a summary of the page and can navigate to it easily.
-* by giving it an accessible name (here via `aria-label`) it will be _announced_ by a screen reader, with “Quick summary region” before and “Quick summary region end” after.
+* by giving it an accessible name (here via `aria-label`) it will be _announced_ by a screen reader, with ‘Quick summary region’ before and ‘Quick summary region end’ after.
 
 ## Update 07/11/22
 

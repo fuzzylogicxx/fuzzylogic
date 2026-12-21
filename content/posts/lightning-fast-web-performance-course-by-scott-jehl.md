@@ -17,7 +17,7 @@ I purchased [Scott’s course](https://www.webpagetest.org/learn/lightning-fast-
 Having completed the course I have much more rounded knowledge in the following areas:
 
 * Why performance matters to users and business
-* Performance-related metrics and “moments”: defining fast and slow
+* Performance-related metrics and ‘moments’: defining fast and slow
 * Identifying performance problems: the tools and how to use them
 * Making things faster, via various good practices and fixes
 

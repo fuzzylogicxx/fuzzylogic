@@ -32,7 +32,7 @@ You get an image’s aspect ratio by dividing its width by its height.
 
 A 160px wide × 90px tall image can be represented as 16:9, or 1.777.
 
-Aspect Ratio is an _intrinsic_ characteristic of an image—i.e. it is “part of the image”—therefore outside of our control as developers. We can apply _extrinsic_ settings which change the dimensions of the rendered image on our web page, however its aspect ratio was determined when the image was originally created and cropped.
+Aspect Ratio is an _intrinsic_ characteristic of an image—i.e. it is ‘part of the image’—therefore outside of our control as developers. We can apply _extrinsic_ settings which change the dimensions of the rendered image on our web page, however its aspect ratio was determined when the image was originally created and cropped.
 
 ## Assumptions
 
@@ -105,7 +105,7 @@ We’re not overriding width or height with CSS (remember CSS rules would trump 
 
 ## Flexible Images
 
-At the dawn of the mobile web, many authors sought to handle mobile devices by creating a separate, dedicated mobile website. However this meant duplication of cost, code, content and maintenance. Responsive Web Design provided a counterpoint with a “create once, publish everywhere” philosophy which embraced the fluidity of the web and suggested we could serve desktop and mobile devices alike from a single codebase.
+At the dawn of the mobile web, many authors sought to handle mobile devices by creating a separate, dedicated mobile website. However this meant duplication of cost, code, content and maintenance. Responsive Web Design provided a counterpoint with a ‘create once, publish everywhere’ philosophy which embraced the fluidity of the web and suggested we could serve desktop and mobile devices alike from a single codebase.
 
 RWD proposed making layout and content _adaptable_. This included the idea of _flexible images_—that for any given image you need just a single, wide version plus some clever CSS to enable it to work not only on desktop but also to adapt its size for narrower contexts and still look good.
 
@@ -188,7 +188,7 @@ img[height] {
 
 </figure>
 
-## Pros and cons of the “one large image” approach
+## Pros and cons of the ‘one large image’ approach
 
 I’d like to quickly take stock.
 

@@ -22,7 +22,7 @@ draft: false
 ---
 [Max Böck just tweeted his excitement about htmx](https://twitter.com/mxbck/status/1581595524180094977):
 
-> htmx (and similar "HTML over the wire" approaches) could someday replace Javascript SPAs. Cool to see a real-world case study on that, and with promising results
+> htmx (and similar ‘HTML over the wire’ approaches) could someday replace Javascript SPAs. Cool to see a real-world case study on that, and with promising results
 
 
 There’s similar excitement at my place of work (and among the Rails community in general) about [Turbo](https://turbo.hotwired.dev/). It promises:
@@ -35,9 +35,9 @@ These new approaches are attractive because they let us create user interfaces t
 
 However I have some concerns.
 
-I’m concerned about the “no javascript” language being used, for example in articles titled [Hotwire: reactive Rails with no JavaScript](https://evilmartians.com/chronicles/hotwire-reactive-rails-with-no-javascript). Let’s be clear about what Turbo and htmx are in simple material terms. As Reddit user nnuri puts it in [do Hotwire and htmx have a commitment to accessibility?](https://www.reddit.com/r/rails/comments/tx8lj7/does_hotwire_have_an_a11y_commitment/) the approach is based on:
+I’m concerned about the ‘no javascript’ language being used, for example in articles titled [Hotwire: reactive Rails with no JavaScript](https://evilmartians.com/chronicles/hotwire-reactive-rails-with-no-javascript). Let’s be clear about what Turbo and htmx are in simple material terms. As Reddit user nnuri puts it in [do Hotwire and htmx have a commitment to accessibility?](https://www.reddit.com/r/rails/comments/tx8lj7/does_hotwire_have_an_a11y_commitment/) the approach is based on:
 
-> a JavaScript library in the client's browser that manipulates the DOM.
+> a JavaScript library in the client’s browser that manipulates the DOM.
 
 Your UI that uses htmx or Turbo is dependent on that JS library. And JS is the most brittle part of the stack. So you need to think about resilience and access. The [htmx docs has a section on progressive enhancement](https://htmx.org/docs/#progressive_enhancement) but I’m not convinced it’s part of the design. 
 
@@ -51,7 +51,7 @@ I’d be really pleased if my concerns could be allayed because in general I lik
 
 ## Update 30/1//22
 
-I decided to revisit a book I read back in 2007 – [Jeremy Keith’s _Bulletproof Ajax_](https://bulletproofajax.com/). I had forgotten this, but it actually contains a section titled “Ajax and accessibility”. It acknowledged that reconciling the two is challenging and despite listing ideas for mitigating issues, it admitted that the situation was not great. However since 2007 – specifically since around 2014 – WAI-ARIA has been a completed W3C recommendation and provides a means of making web pages more accessible, particularly when dealing with dynamic content. 
+I decided to revisit a book I read back in 2007 – [Jeremy Keith’s _Bulletproof Ajax_](https://bulletproofajax.com/). I had forgotten this, but it actually contains a section titled ‘Ajax and accessibility’. It acknowledged that reconciling the two is challenging and despite listing ideas for mitigating issues, it admitted that the situation was not great. However since 2007 – specifically since around 2014 – WAI-ARIA has been a completed W3C recommendation and provides a means of making web pages more accessible, particularly when dealing with dynamic content. 
 
 I don’t often have cause to use more than a few go-to ARIA attributes, however here’s my understanding of how you might approach making Ajax-driven content changes accessible by using ARIA. 
 

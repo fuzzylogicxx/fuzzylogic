@@ -9,7 +9,7 @@ tags:
   - aria
 linkTarget: https://davatron5000.github.io/a11y-nutrition-cards
 ---
-A great resource from Dave Rupert, whose work on accessible components I’ve been meaning to write about since I saw his talk “The Four Devine Beasts of Accessibility” at An Event Apart last August.
+A great resource from Dave Rupert, whose work on accessible components I’ve been meaning to write about since I saw his talk ‘The Four Devine Beasts of Accessibility’ at An Event Apart last August.
 
 It came to mind as I prepare to code a navigation menu with dropdown submenus in the most accessible way I can for a client project.
 

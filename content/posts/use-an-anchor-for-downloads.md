@@ -18,9 +18,9 @@ Eric starts by quoting accessibility expert Scott O’Hara to explain why anchor
 
 > The debate about whether a button or link should be used to download a file is a bit silly, as the whole purpose of a link has always been to download content. HTML is a file, and like all other files, it needs to be retrieved from a server and downloaded before it can be presented to a user.
 
-> The confusion seems to come from developers getting super literal with the “links go places, buttons perform actions.” Yes, that is true, but links don’t actually go anywhere. They retrieve information and download it.
+> The confusion seems to come from developers getting super literal with the ‘links go places, buttons perform actions.’ Yes, that is true, but links don’t actually go anywhere. They retrieve information and download it.
 
-> Long story short, the `download` attribute is unique to anchor links for a reason. `download` augments the inherent functionality of the link retrieving data. It side steps the attempt to render the file in the browser and instead says, “You know what? I’m just going to save this for later…”
+> Long story short, the `download` attribute is unique to anchor links for a reason. `download` augments the inherent functionality of the link retrieving data. It side steps the attempt to render the file in the browser and instead says, ‘You know what? I’m just going to save this for later…’
 
 Eric follows up by suggesting that as designers and developers we should make the experience of interacting with a download link as good as possible. To that end:
 

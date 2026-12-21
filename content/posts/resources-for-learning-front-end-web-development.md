@@ -61,7 +61,7 @@ If you’re coming from a kinda non-CSS-oriented perspective, Josh W Comeau’s 
 
 If you prefer videos, you could check out Steve Griffith’s video series [Learning CSS](https://www.youtube.com/playlist?list=PLyuRouwmQCjl4wTSNbb8RTKZuyMhoIxBe). Steve’s videos are comprehensive and well-paced. It contains a whole range of topics (over 100!), starting from the basics like [CSS Box Model](https://www.youtube.com/watch?v=RubwqbzQUcg&list=PLyuRouwmQCjl4wTSNbb8RTKZuyMhoIxBe&index=6).
 
-In terms of HTML and CSS writing style (BEM etc) and file organisation (ITCSS etc), here’s a (version of a) “style guide” that my team came up with for one of our documentation websites. I think it’s pretty good!
+In terms of HTML and CSS writing style (BEM etc) and file organisation (ITCSS etc), here’s a (version of a) ‘style guide’ that my team came up with for one of our documentation websites. I think it’s pretty good!
 
 CSS and HTML Style Guide (to do: add link here)
 

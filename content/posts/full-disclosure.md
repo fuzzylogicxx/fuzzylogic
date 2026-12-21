@@ -43,7 +43,7 @@ Something Adrian addresses (and I’ve previously written about) is the question
 <details>
   <summary>Use <code>details</code> for basic narrative content and panels but otherwise use a DIY disclosure</summary>
     
-  <p>It’s either a bad idea or at the very least “challenging” to use a native `details` for:</p>
+  <p>It’s either a bad idea or at the very least ‘challenging’ to use a native `details` for:</p>
     
   <ul>
     <li>a hamburger menu</li>
@@ -71,7 +71,7 @@ Heydon Pickering’s [Collapsible sections](https://inclusive-components.design/
 * how to make that state accessible via an HTML attribute on the web component (e.g. `<toggle-section open=true>`)
 * how that attribute is then accessible outside the component, for example to a button and script that collapses and expands all sections simultaneously
 
-There’s my [DIY Disclosure widget](https://codepen.io/fuzzylogicx/pen/YzQjyoj) demo on Codepen. I first created it to use as an example in a talk on [Hiding elements on the web](https://fuzzylogic.me/posts/my-talk-hiding-elements-on-the-web-for-freeagent-s-tech-blog/), but since then its implementation has taken a few twists and turns. In its latest incarnation I’ve taken some inspiration from the way Manuel Matuzovic’s [navigation tutorial](https://fuzzylogic.me/posts/2022-09-12-building-the-main-navigation-for-a-website-on-webdev/) uses a `template` in the markup to prepare the “hamburger toggle” button. 
+There’s my [DIY Disclosure widget](https://codepen.io/fuzzylogicx/pen/YzQjyoj) demo on Codepen. I first created it to use as an example in a talk on [Hiding elements on the web](https://fuzzylogic.me/posts/my-talk-hiding-elements-on-the-web-for-freeagent-s-tech-blog/), but since then its implementation has taken a few twists and turns. In its latest incarnation I’ve taken some inspiration from the way Manuel Matuzovic’s [navigation tutorial](https://fuzzylogic.me/posts/2022-09-12-building-the-main-navigation-for-a-website-on-webdev/) uses a `template` in the markup to prepare the ‘hamburger toggle’ button. 
 
 I’ve also been reflecting on how the `hidden` attribute’s boolean nature is ideal for a toggle button in theory – it’s semantic and therefore programattically conveys state – but how hiding with CSS can be more flexible, chiefly because `hidden` (like CSS’s `display`) is not animatible. If you hide with CSS, you could opt to use `visibility: hidden` (perhaps augmented with `position` so to avoid taking up space while hidden) which similarly hides from everyone in terms of accessibilty.
 

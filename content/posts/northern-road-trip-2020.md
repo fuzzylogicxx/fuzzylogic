@@ -25,9 +25,9 @@ _Note: as I type this three weeks later, we’re about to re-enter tighter Covid
 
 <!-- excerpt -->
 
-In 2020 it's been pretty difficult to holiday abroad for two reasons: firstly, the small matter of a global pandemic; and secondly, the arrival of our Border Terrier puppy, Rudy. So we decided to make the most of our beautiful homeland, Scotland, and go on a road trip. 
+In 2020 it’s been pretty difficult to holiday abroad for two reasons: firstly, the small matter of a global pandemic; and secondly, the arrival of our Border Terrier puppy, Rudy. So we decided to make the most of our beautiful homeland, Scotland, and go on a road trip. 
 
-The plan was straightforward: we’d head primarily up the west coast, taking in new places and familiar favourites; we’d enjoy some “first holiday” fun with our furry pal; and over five nights we’d eat ourselves into a seafood-induced coma.
+The plan was straightforward: we’d head primarily up the west coast, taking in new places and familiar favourites; we’d enjoy some ‘first holiday’ fun with our furry pal; and over five nights we’d eat ourselves into a seafood-induced coma.
 
 In reality, organising this holiday was trickier than we were used to, due to it being our first time searching for pet-friendly accommodation, a challenge which was compounded by many venues running at lower capacity due to covid considerations. However with the help of some great recommendations from friends, we found a handful of suitable spots.
 
@@ -47,7 +47,7 @@ Later that night we ate dinner in [The Glue Pot](http://www.oysterinn.co.uk/glue
 
 ## Tuesday
 
-We started the day with breakfast in the hotel and it was a good’un: Clair opted for a “full Scottish”, and I had Eggs Royal (poached eggs, salmon, spinach, hollandaise sauce). With black clouds gathering ominously outside, this was exactly the kind of tasty fuel we needed.
+We started the day with breakfast in the hotel and it was a good’un: Clair opted for a ‘full Scottish’, and I had Eggs Royal (poached eggs, salmon, spinach, hollandaise sauce). With black clouds gathering ominously outside, this was exactly the kind of tasty fuel we needed.
 
 We headed for [Ganavan Sands](https://www.visitscotland.com/info/towns-villages/ganavan-sands-p315601) and on arrival it was raining pretty heavily. However every cloud has a silver lining as this gave Rudy a chance to strut his stuff in his new Hi-Vis, waterproof jacket. We played fetch for a wee while and he had his first experience of paddling in the sea.
 
@@ -82,11 +82,11 @@ For starters and mains we had:
   <figcaption>Seafood Platter at The Pierhouse Hotel</figcaption>
 </figure>
 
-For dessert, Clair had the burnt cream, while I had their signature orange chocolate cremeux with buckthorn sorbet. (NB: despite the cast of other amazing dishes I’ve still to mention, as I look back on the overall trip I’m moved to award this dessert “Dish of the Holiday” – it really was off-the-scale!)
+For dessert, Clair had the burnt cream, while I had their signature orange chocolate cremeux with buckthorn sorbet. (NB: despite the cast of other amazing dishes I’ve still to mention, as I look back on the overall trip I’m moved to award this dessert ‘Dish of the Holiday’ – it really was off-the-scale!)
 
-While dining, Rudy (who was stashed away under our table) was a bit of handful. In COVID-times, Scottish venues have no background music and are sparser than usual, so we were on high alert to catch any unacceptable doggy behaviours before they happened and marked us out as “the pain in the ass couple with the dog”. Fortunately, aside from a bit of potted plant nibbling and numerous escape attempts he didn’t do anything too visibly embarassing, although keeping one hand on him while trying to eat a plate of seafood was a bit like The Krypton Factor.
+While dining, Rudy (who was stashed away under our table) was a bit of handful. In COVID-times, Scottish venues have no background music and are sparser than usual, so we were on high alert to catch any unacceptable doggy behaviours before they happened and marked us out as ‘the pain in the ass couple with the dog’. Fortunately, aside from a bit of potted plant nibbling and numerous escape attempts he didn’t do anything too visibly embarassing, although keeping one hand on him while trying to eat a plate of seafood was a bit like The Krypton Factor.
 
-As we finished our meal, Fiona arrived to greet us and ushered us into “The Snug” for a whisky to cap the night (a Balvenie Port cask, and it fairly warmed the cockles.) 
+As we finished our meal, Fiona arrived to greet us and ushered us into ‘The Snug’ for a whisky to cap the night (a Balvenie Port cask, and it fairly warmed the cockles.) 
 
 Fiona and crew are doing great things at The Pierhouse. It was lovely to catch up and a brilliant night overall.
 
@@ -96,7 +96,7 @@ We had time for one more breakfast at The Oyster Inn before leaving, and once ag
 
 Our next stop was Glenmoriston, but before leaving Oban we had important matters to address. Following last night’s challenges with Rudy we resolved to find some superior chew-chews to keep him occupied during the remaining meal-times, so stopped in at a wee Pet Shop we’d noticed in town the previous day.
 
-Enter _Dynorod_ (not real name) – a stick of “Himilayan Yak Milk” that would usher in a zen-like mealtime peace we had hitherto thought impossible.
+Enter _Dynorod_ (not real name) – a stick of ‘Himilayan Yak Milk’ that would usher in a zen-like mealtime peace we had hitherto thought impossible.
 
 Tooled up and ready, we embarked on the most amazing sunshine drive from Oban to Kentallen (stopping at the [Holly Tree Hotel](https://hollytreehotel.co.uk/) for a great burger and walk along the pier) then through Ballachulish to Fort William. We’d travelled this route many times before, but this time the scenery looked even more incredible (especially just around Ballachulish). It was Scotland at its bonniest.
 
@@ -107,7 +107,7 @@ Tooled up and ready, we embarked on the most amazing sunshine drive from Oban to
 
 We then climbed over 1200 feet through the hills before settling at our destination, [The Cluanie Inn](https://www.blacksheephotels.com/cluanie-inn-home/). I can’t over-emphasise this: this location is stunning. You are literally right in the middle of the hills, with deer roaming free around you.
 
-Spotting trestle tables behind the hotel we decided to check-in quickly then enjoy the last of the day’s sunshine with an al fresco beer. Unfortunately by the time I had returned with said beers, Clair was engaged in a battle of wills with the wee fella, who was going stir-crazy with all the space he found himself in. By relentlessly eating deer jobbies he kinda shattered our picture-perfect “beer in the hills” moment, but still, the thought was there…
+Spotting trestle tables behind the hotel we decided to check-in quickly then enjoy the last of the day’s sunshine with an al fresco beer. Unfortunately by the time I had returned with said beers, Clair was engaged in a battle of wills with the wee fella, who was going stir-crazy with all the space he found himself in. By relentlessly eating deer jobbies he kinda shattered our picture-perfect ‘beer in the hills’ moment, but still, the thought was there…
 
 That night we enjoyed a lovely dinner: I went for South Indian Garlic Chicken (the owners are Indian, so it seemed like a good time to change tack from seafood) while Clair had a roast pork stir fry. For desert we shared a Rhubarb and Apple Crumble with ice cream. Before bed we had a whisky and a game of Connect 4 in the lounge, while Rudy munched on _Dynorod_. Bliss.
 
@@ -117,7 +117,7 @@ Breakfast at the Cluanie was great. Clair scratched a nostalgia itch with a bowl
 
 Our next stop was Ullapool, way up north beyond Skye. Clair was really excited about this leg of the trip because she’d be reunited with [The Seafood Shack](https://www.seafoodshack.co.uk/) and its owners, having enjoyed visiting earlier in the year as food photographer for [their forthcoming recipe book](https://www.kitchenpress.co.uk/portfolio-item/the-seafood-shack-food-tales-from-ullapool/).
 
-The drive from Glenmoriston to Ullapool was beautiful, too, and sountracked perfectly by Clair’s “Alternative 80s” mixtape (taking in Television, Echo and The Bunnymen, Cocteau Twins) followed by our friend Andy’s excellent [_Go mild in the country_ playlist](https://open.spotify.com/playlist/1cR2YZGpu7ZdDDf6Y5y8qh?si=GASKD91gQJyNwBMrpL5fsg). Good times!
+The drive from Glenmoriston to Ullapool was beautiful, too, and sountracked perfectly by Clair’s ‘Alternative 80s’ mixtape (taking in Television, Echo and The Bunnymen, Cocteau Twins) followed by our friend Andy’s excellent [_Go mild in the country_ playlist](https://open.spotify.com/playlist/1cR2YZGpu7ZdDDf6Y5y8qh?si=GASKD91gQJyNwBMrpL5fsg). Good times!
 
 Arriving in Ullapool we made a beeline for The Seafood Shack and on arrival ordered 2 × Haddock Wrap (which Clair had been raving about for months). They were delicious. This gave us the necessary fuel to walk the Ullapool Hill Path which on a clear day such as it was offers fantastic views over the village, Loch Broom and the mountains beyond.
 
@@ -130,7 +130,7 @@ Back in the village we stopped back in at The Seafood Shack for Cullen Skink and
 
 After check-in we had just enough time for a drink in their beer garden and a quick rummage around their bookshop before it was a time for a nap (this holiday business is pretty tiring…)
 
-Later we headed to the hotel bar for a lovely dinner of Venison Stew (for me) and Fish and Chips (for Clair), sharing home-made baked cheesecake with berries for dessert. We chatted about some of our all-time favourite “long tracks” – Clair offering The Doors’ _Riders on the Storm_ (no arguments from me) while I chipped in The Temptations’ classic _Papa was a Rolling Stone_.
+Later we headed to the hotel bar for a lovely dinner of Venison Stew (for me) and Fish and Chips (for Clair), sharing home-made baked cheesecake with berries for dessert. We chatted about some of our all-time favourite ‘long tracks’ – Clair offering The Doors’ _Riders on the Storm_ (no arguments from me) while I chipped in The Temptations’ classic _Papa was a Rolling Stone_.
 
 Today was our wedding anniversary, and it had been nigh-on perfect.
 
@@ -142,7 +142,7 @@ Although you might think that visiting The Seafood Shack for a third time within
 
 After vowing to come back to Ullapool again soon, we set off for Craigellachie, the final stop on our tour.
 
-This was another enjoyable drive, alternating between countryside and busier roads and taking in not one but two football stadia: The Tulloch Stadium, home of Inverness Caley Thistle; and Mosset Park, home of the mighty Forres Mechanics. Sean Keveney’s 6 Music show was on the radio, and by pure coincidence the _Uncle Frank’s Friday Floor Fillers_ section featured “Papa was a Rolling Stone” – which was every bit as good (and long) as I remembered it.
+This was another enjoyable drive, alternating between countryside and busier roads and taking in not one but two football stadia: The Tulloch Stadium, home of Inverness Caley Thistle; and Mosset Park, home of the mighty Forres Mechanics. Sean Keveney’s 6 Music show was on the radio, and by pure coincidence the _Uncle Frank’s Friday Floor Fillers_ section featured ‘Papa was a Rolling Stone’ – which was every bit as good (and long) as I remembered it.
 
 As we entered Moray Speyside we were deep within Malt Whisky country, and as fans of a dram it was exciting to pass one well-known distillery after another: Aberlour, Glenlivet, Cragganmore, Balvenie, Macallan, and more.
 

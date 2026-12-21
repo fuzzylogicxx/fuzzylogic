@@ -62,11 +62,11 @@ Vibes legend Roy Ayers’ 1976 rare groove classic _Searching_ gets a welcome 7�
 
 [Grab a copy on Bandcamp](https://dynamitecuts.bandcamp.com/album/searching-no-digital)
 
-## Oscar Weathers – We're Running Out Of Time / Countdown
+## Oscar Weathers – We’re Running Out Of Time / Countdown
 
 A stellar slice of reissued eighties electrofunk which I heard while tuned in to 6Music. The original is a much-sought after rarity but fortunately it’s now available once again thanks to Fantasy Love Records. It features a cool vocal accompanied by Funkadelic-style synths, live bass and horns, resulting in something pretty unique.
 
-<b>Current Favourite Track:</b> We're Running Out Of Time
+<b>Current Favourite Track:</b> We’re Running Out Of Time
 
 <div class="l-frame">
   <iframe title="Oscar Weathers – We're Running Out Of Time" loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/7THzYjrjTbc" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -74,7 +74,7 @@ A stellar slice of reissued eighties electrofunk which I heard while tuned in to
 
 [Grab a copy on Bandcamp](https://fantasyloverecords.bandcamp.com/album/were-running-out-of-time-countdown)
 
-## Skinshape ‎– I Didn't Know
+## Skinshape ‎– I Didn’t Know
 
 A lovely 7″ slab of dubbed out, psychedelic soul from Will Dorey AKA _Skinshape_, whose work I first encountered on the [Riddim Box Dub / Soul Groove](https://www.discogs.com/Stally-The-Breadwinners-Skinshape-Riddim-Box-Dub-Soul-Groove/release/4772794) release on Horus back in 2013. The version of _I Didn’t Know_ I heard first (on Gilles Peterson’s radio show) is the dub, however I’m warming to the vocal too. I’ve also noticed that he’s [released a few albums](https://www.discogs.com/artist/3395378-Skinshape) which I plan to check out.
 

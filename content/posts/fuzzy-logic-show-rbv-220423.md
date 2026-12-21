@@ -18,18 +18,18 @@ My latest radio show is dedicated to Ryuichi Sakamoto, who sadly died recently. 
 
 Here’s the tracklist:
 
-1. Ryuichi Sakamoto & Alva Noto - Aurora
-1. Matt Wilde - Who Cares
-1. Kaidi Tatham - Funky Fool
-1. Mac DeMarco - 20180702 2
-1. Robert Ffrench - I am wondering
-1. Ryuichi Sakamoto - Plastic Bamboo
-1. Kraftwerk - Vitamin
-1. Mac DeMarco - 20180924
-1. Gal Costa - Relance (Bernhard Pinheiro edit)
-1. Imagination - So good, so right (12″ mix then dub)
-1. Romaal Kultan - Between Us, Part One
-1. Jayme Marques - Berimbao
-1. Souldrummers - Space And Time
+1. Ryuichi Sakamoto & Alva Noto – Aurora
+1. Matt Wilde – Who Cares
+1. Kaidi Tatham – Funky Fool
+1. Mac DeMarco – 20180702 2
+1. Robert Ffrench – I am wondering
+1. Ryuichi Sakamoto – Plastic Bamboo
+1. Kraftwerk – Vitamin
+1. Mac DeMarco – 20180924
+1. Gal Costa – Relance (Bernhard Pinheiro edit)
+1. Imagination – So good, so right (12″ mix then dub)
+1. Romaal Kultan – Between Us, Part One
+1. Jayme Marques – Berimbao
+1. Souldrummers – Space And Time
 
 I really enjoyed this one and I’m pleased with how it turned out. Thanks to Susan and Speedy for having me back.

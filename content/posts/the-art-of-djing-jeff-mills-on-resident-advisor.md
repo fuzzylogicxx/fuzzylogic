@@ -26,7 +26,7 @@ Fair play, Jeff – once this interview gets going it’s pretty damn good.
 
 Amongst other ground, it covers:
 
-* The technique of “Subtraction”;
+* The technique of ‘Subtraction’;
 * the last quarter of records being the best;
 * the bar for electronic music being set too low;
 * the complexity of the art form of DJing; and

@@ -15,6 +15,6 @@ It was quite tricky, because aside from developing the mobile app itself there w
 
 The current v1 app handles the core feature of letting people listen to, save and buy records but there’s a lot of cool stuff vis-a-vis personalised messaging and taste-based recommendations on the roadmap. [I’ve written about this in more detail over on Greenhill’s site](https://www.greenhilldigital.com/portfolio/case-studies/rubadub-app).
 
-The long-term idea is that it becomes the app equivalent of the actual record shop experience...i.e. going into Rubadub on Howard St and one of the guys/gals handing you a pile of tunes with a side of witty repartee.
+The long-term idea is that it becomes the app equivalent of the actual record shop experience…i.e. going into Rubadub on Howard St and one of the guys/gals handing you a pile of tunes with a side of witty repartee.
 
 If you’re a vinyl junkie like me or into electronic music in general, I recommend checking it out.
