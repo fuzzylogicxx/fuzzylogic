@@ -150,6 +150,12 @@ I add `markdown-it-implicit-figures` to turn the paragraphs that `markdown-it` a
 
 I have a filter (`md`) which I ceeated for outlier situations where I need a tool that parses markdown into HTML on-demand. This is needed to work with 11ty’s `post.page.excerpt`, since it delivers raw markdown (underscores and all).
 
+Both 11ty’s markdown and the `md` filter get their plugins from `configureMarkdownItPlugins` in `_lib/markdown-plugins.mjs`, so add new plugins there.
+
+#### Small caps for acronyms
+
+At build time, `_lib/small-caps.mjs` wraps words with three or more capitals in `<abbr class="u-smallcaps">`, so I just type CSS or NYC in plain capitals. It skips headings, code, italics, blockquotes and existing `<abbr>` elements.
+
 #### Controlling feed and search engine content
 
 I have a custom frontmatter key named `pageSpecificRobotsDirective` allowing me to set certain posts to `noindex, nofollow`. I also generate [a custom 11ty collection](https://www.11ty.dev/docs/collections-api/) named `feedPosts` from this and use this as the collection for my RSS feed. This lets me control which posts are amplified.
