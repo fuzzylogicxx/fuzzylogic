@@ -24,7 +24,7 @@ A [recent issue of the dConstruct newsletter](https://tinyletter.com/clearleft/l
 
 <!-- excerpt -->
 
-A recent issue compared online services in the [gig economy](https://www.bbc.co.uk/news/business-389300480) – such as Uber, Deliveroo and AirBnB – plus music services Spotify and Bandcamp, and considered the relative ethics of each with respect to the extent they exploit the sellers in their “marketplace”. For example, which services let the seller set the price? AirBnB do, and so do Bandcamp. But not so Uber and Spotify.
+A recent issue compared online services in the [gig economy](https://www.bbc.co.uk/news/business-389300480) – such as Uber, Deliveroo and AirBnB – plus music services Spotify and Bandcamp, and considered the relative ethics of each with respect to the extent they exploit the sellers in their ‘marketplace’. For example, which services let the seller set the price? AirBnB do, and so do Bandcamp. But not so Uber and Spotify.
 
 The success of services like Bandcamp – which is far more profitable to lesser-known producers than the likes of Spotify – show that we don’t need to follow the crowd and can make better choices about the online services we use.
 
@@ -32,7 +32,7 @@ I’ve used Bandcamp more than usual in 2020 because I like the way they are act
 
 I’m currently typing this post in a Firefox tab and have been making an effort to switch (back) to it from Chrome, for a less invasive browsing experience.
 
-I use DuckDuckGo rather than Google search when I remember, and have recently made it the default “address bar search” tool in Firefox which should help break old habits.
+I use DuckDuckGo rather than Google search when I remember, and have recently made it the default ‘address bar search’ tool in Firefox which should help break old habits.
 
 As for Facebook, Twitter and other time-draining, sometimes harmful social media platforms, well, I’m weaning myself off those and recently [wrote about how I’m using Feedbin to aggregate news and updates](https://fuzzylogic.me/posts/how-i-consume-and-read-rss-feeds/).
 

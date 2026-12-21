@@ -12,6 +12,6 @@ tags:
   - southside
   - dining-out
 ---
-Today could be summarised as “a good walk followed by a good craic”. 
+Today could be summarised as ‘a good walk followed by a good craic’. 
 
 Mark and I (along with Jura) made the short trip to The Whangie where we enjoyed a hike and a blether. On our return to Glasgow we met Clair and Gillian at the Rum Shack and gulped down some jerk fish and chips and other carribean-themed delights from their menu, plus a couple of pints. A good Saturday.

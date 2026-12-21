@@ -36,8 +36,8 @@ This brings a number of advantages:
 
 * by not requiring us to target every item, `gap` permits terser code and reduced scope for error;
 * it’s generally slightly more reliable and agnostic to the nature of the components within the layout;
-* styling the _context_ helps when considering a _system_ and how its parts interrelate better than working at item level. For example it lets us consider the “between” state, and also that this between state might not exist if there are insufficient items.
-* `gap` introduces space _in between_ items, not around them. The `margin on items` alternative requires special cases to remove extra margins before the first item and after the last one whereas with `gap` this is not required. It’s good to have “enabling selectors” only;
+* styling the _context_ helps when considering a _system_ and how its parts interrelate better than working at item level. For example it lets us consider the ‘between’ state, and also that this between state might not exist if there are insufficient items.
+* `gap` introduces space _in between_ items, not around them. The `margin on items` alternative requires special cases to remove extra margins before the first item and after the last one whereas with `gap` this is not required. It’s good to have ‘enabling selectors’ only;
 * in responsive, [quantum layouts](https://codepen.io/fuzzylogicx/pen/qBOmWbJ) which need to appear in both vertical (stacked) and horizontal (linear) configurations, `gap` _just works._ By contrast if using margin you’d need to set it in all directions and supplement it with negative margin hacks then add an extra, insulating `div`;
 * `gap` tends to preserve the symmetry of layouts better than `margin` and to not affect overall `width` and `height` in unpredictable ways.
 
@@ -57,7 +57,7 @@ When working with reusable grid or flexbox components, it’s handy to use `gap`
 
 Every Layout’s Stack opts for `margin` via a `--space` custom property. This custom property is set and overridden on the _children_ rather than on the parent (unlike most of their other layouts which set `gap` on the parent):
 
-> **Custom property placement:** …we’re still setting the `--space` value on the children, not “hoisting” it up. If the parent is where the property is set, it will get overridden if the parent becomes a child in nesting (see Nested variants, above).
+> **Custom property placement:** …we’re still setting the `--space` value on the children, not ‘hoisting’ it up. If the parent is where the property is set, it will get overridden if the parent becomes a child in nesting (see Nested variants, above).
 
 Possible TL;DR:
 

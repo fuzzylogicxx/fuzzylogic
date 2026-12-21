@@ -34,7 +34,7 @@ Animation lets us make something visually move between different states over a g
 
 ## Benefits of animation
 
-Animation is a good way of providing visual feedback, teaching users how to use a part of the interface, or adding life to a website and making it feel more “real”.
+Animation is a good way of providing visual feedback, teaching users how to use a part of the interface, or adding life to a website and making it feel more ‘real’.
 
 ## Simple animation with `transition` properties
 
@@ -48,7 +48,7 @@ Without the `transition` the state change would still happen but would be instan
 
 You’re not limited to only one property being animated and might, for example, transition between different `opacity` and `transform` states simultaneously.
 
-Here’s an example “rise on hover” effect, adapted from Stephanie Eckles’s [Smol CSS](https://smolcss.dev/#smol-transitions).
+Here’s an example ‘rise on hover’ effect, adapted from Stephanie Eckles’s [Smol CSS](https://smolcss.dev/#smol-transitions).
 
 <figure>
 
@@ -91,7 +91,7 @@ If an element needs to animate automatically (perhaps on page load or when added
 
 The required approach is:
 
-1. use `@keyframes` to define a reusable “template” set of animation states (or _frames_); then
+1. use `@keyframes` to define a reusable ‘template’ set of animation states (or _frames_); then
 1. apply `animation` properties to an element we want to animate, including one or more `@keyframes` to be used.
 
 Here’s how you do it:
@@ -113,7 +113,7 @@ Here’s how you do it:
 
 </figure>
 
-Note that you can also opt to include just one state in your `@keyframes` rule, usually the initial state (written as either `from` or `0%`)  or final state (written as either `to` or `100%`). You’d tend to do that for a two-state animation where the other “state” is in the element’s default styles, and you’d either be _starting_ from the default styles (if your single `@keyframes` state is `to`) or finishing on them (if your single `@keyframes` state is `from`).
+Note that you can also opt to include just one state in your `@keyframes` rule, usually the initial state (written as either `from` or `0%`)  or final state (written as either `to` or `100%`). You’d tend to do that for a two-state animation where the other ‘state’ is in the element’s default styles, and you’d either be _starting_ from the default styles (if your single `@keyframes` state is `to`) or finishing on them (if your single `@keyframes` state is `from`).
 
 ## Should I use `transition` or `animation`?
 
@@ -123,7 +123,7 @@ When the animation will be triggered by pseudo-class-based events like `:hover` 
 
 Beyond that, the choice gets a bit less binary and seems to come down to developer preference. But here are a couple of notes that might help in making a decision.
 
-For elements that need to “animate in” on page load such as an alert, or when newly added to the DOM such as items in a to-do list, an `animation` with `keyframes` feels the better choice. This is because `transition` requires the presence of two CSS rules, leading to dedicated JavaScript to grab the element and apply a class, whereas `animation` requires only one and can move between initial and final states automatically including inserting a delay before starting. 
+For elements that need to ‘animate in’ on page load such as an alert, or when newly added to the DOM such as items in a to-do list, an `animation` with `keyframes` feels the better choice. This is because `transition` requires the presence of two CSS rules, leading to dedicated JavaScript to grab the element and apply a class, whereas `animation` requires only one and can move between initial and final states automatically including inserting a delay before starting. 
 
 For animations that involve many frames; control over the number of iterations; or looping… use `@keyframes` and `animation`.
 
@@ -241,7 +241,7 @@ Check out my [fade in and out on page load with CSS](https://codepen.io/fuzzylog
 
 ### Animating in a newly added element
 
-Stephanie Eckles shared a great CSS-only solution for [animating in a newly added element](https://thinkdobecreate.com/articles/css-animating-newly-added-element/) which handily includes a Codepen demo. She mentions “CSS-only” because it’s common for developers to achieve the fancy animation via `transition` but that means needing to “make a fake event” via a JavaScript `setTimeout()` so that you can transition from the newly-added, invisible and class-free element state to adding a CSS class (perhaps called `show`) that contains the `opacity:1`, fancy transforms and a `transition`. However Stephanie’s alternative approach combines i) hiding the element in its default styles; with ii) an automatically-running `animation` that includes the necessary delay and also finishes in the keyframe’s single `100%` state… to get the same effect minus the JavaScript. 
+Stephanie Eckles shared a great CSS-only solution for [animating in a newly added element](https://thinkdobecreate.com/articles/css-animating-newly-added-element/) which handily includes a Codepen demo. She mentions ‘CSS-only’ because it’s common for developers to achieve the fancy animation via `transition` but that means needing to ‘make a fake event’ via a JavaScript `setTimeout()` so that you can transition from the newly-added, invisible and class-free element state to adding a CSS class (perhaps called `show`) that contains the `opacity:1`, fancy transforms and a `transition`. However Stephanie’s alternative approach combines i) hiding the element in its default styles; with ii) an automatically-running `animation` that includes the necessary delay and also finishes in the keyframe’s single `100%` state… to get the same effect minus the JavaScript. 
 
 Avoiding reliance on JS and finding a solution lower down the stack is always good.
 
@@ -294,17 +294,17 @@ To my mind it’s generally preferable to keep it simple and avoid animating a d
 But let’s just say you _have to do it_, perhaps because the design spec requires it (like in [BBC Sounds’ expanding and collapsing tracklists](https://www.bbc.co.uk/sounds/play/m0012d93) when viewed on narrow screens).
 
 Options:
-- [Animate the `<details>` element](https://css-tricks.com/how-to-animate-the-details-element-using-waapi/). This is a nice, standards-oriented approach. But it might only be viable for when you don’t need to mess with `<details>` appearance too much. We’d struggle to apply very custom styles, or to handle a “show the first few list items but not all” requirement like in the BBC Sounds example;
+- [Animate the `<details>` element](https://css-tricks.com/how-to-animate-the-details-element-using-waapi/). This is a nice, standards-oriented approach. But it might only be viable for when you don’t need to mess with `<details>` appearance too much. We’d struggle to apply very custom styles, or to handle a ‘show the first few list items but not all’ requirement like in the BBC Sounds example;
 - [Animate CSS Grid](https://nemzes.net/posts/animating-height-auto/#the-solutions). This is a nice idea but for now the animation only works in Firefox<sup>*</sup>. It’d be great to just consider it a progressive enhancement so it just depends on whether the animation is deemed core to the experience;
-- [Animate from a max-height of 0 to “something sufficient”](https://codepen.io/fuzzylogicx/pen/wvPMxvm) (my pen is inspired by [Scott O’Hara’s disclosure example](https://codepen.io/scottohara/pen/ybLMOm)). This is workable but not ideal; you kinda need to set a max-height sweetspot otherwise your animation will be delayed and too long. You could of course add some JavaScript to get the exact necessary height then set it. BBC use `max-height` for their tracklist animation and those tracklists likely vary in length so I expect they use some JavaScript for height calculation.
+- [Animate from a max-height of 0 to ‘something sufficient’](https://codepen.io/fuzzylogicx/pen/wvPMxvm) (my pen is inspired by [Scott O’Hara’s disclosure example](https://codepen.io/scottohara/pen/ybLMOm)). This is workable but not ideal; you kinda need to set a max-height sweetspot otherwise your animation will be delayed and too long. You could of course add some JavaScript to get the exact necessary height then set it. BBC use `max-height` for their tracklist animation and those tracklists likely vary in length so I expect they use some JavaScript for height calculation.
 
-\* Update 20/2/23: [the “animate CSS Grid” option now has wide browser support](https://caniuse.com/mdn-css_properties_grid-template-rows_animation) and is probably my preferred approach. I made a codepen that demonstrates [a disclosure widget with animation of `grid-template-rows`](https://codepen.io/fuzzylogicx/pen/zYLbRxw/2dd66701b7198814e8f856d72eeee8f5).
+\* Update 20/2/23: [the ‘animate CSS Grid’ option now has wide browser support](https://caniuse.com/mdn-css_properties_grid-template-rows_animation) and is probably my preferred approach. I made a codepen that demonstrates [a disclosure widget with animation of `grid-template-rows`](https://codepen.io/fuzzylogicx/pen/zYLbRxw/2dd66701b7198814e8f856d72eeee8f5).
 
 ### Ringing bell icon
 
 To be written.
 
-### Pulsing “radar” effect
+### Pulsing ‘radar’ effect
 
 To be written.
 

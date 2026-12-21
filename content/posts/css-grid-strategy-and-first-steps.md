@@ -34,7 +34,7 @@ I was reminded that Flexbox makes developing responsive _components_ such as nav
 
 I resolved to create a CSS Grid _page layout_ on [Fuzzy Logic](https://fuzzylogic.me/), sticking to Flexbox for the components.
 
-My basic idea was to start with a single-column layout for mobile phones then for wider screens break into a two-column layout… but with the logo sitting off “in space” to the left. Pretty simple, but complex enough to get me into:
+My basic idea was to start with a single-column layout for mobile phones then for wider screens break into a two-column layout… but with the logo sitting off ‘in space’ to the left. Pretty simple, but complex enough to get me into:
 
 - using the `fr` unit for columns of whitespace;
 - using [`grid-template-areas`](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas) to specify named grid areas for positioning my content, sidebar and footer sections; and

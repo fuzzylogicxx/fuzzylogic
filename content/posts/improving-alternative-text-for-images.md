@@ -20,12 +20,12 @@ mainImage.isAnchor: false
 draft: false
 
 ---
-Some colleagues at work have recently been asking interesting questions about “good/appropriate alternative text for images”. I definitely reckon it’s a topic worth revisiting because it feels like the landscape has changed a bit on this front over the years.
+Some colleagues at work have recently been asking interesting questions about ‘good/appropriate alternative text for images’. I definitely reckon it’s a topic worth revisiting because it feels like the landscape has changed a bit on this front over the years.
 
 I think the web design industry has traditionally been:
 
 1. lacking knowledge of how to write good alternative text.
-2. too quick to decide which images are “purely decorative”, or accurately described by a matter-of-fact short label when maybe they actually should convey their inherent tone and emotion to all users rather than only those with no visual impairments.
+2. too quick to decide which images are ‘purely decorative’, or accurately described by a matter-of-fact short label when maybe they actually should convey their inherent tone and emotion to all users rather than only those with no visual impairments.
 
 But as inclusion-centric practioners we can probably do better. In his blog post [Writing great alt text](https://jakearchibald.com/2021/great-alt-text/) Jake Archibald breaks down the considerations. I reckon it’d be useful for us to dissect this post and try to boil it down to some practical rules-of-thumb for our teams.
 

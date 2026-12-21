@@ -33,7 +33,7 @@ So given what we know, should we use these properties? Is the answer more nuance
 
 **Other potential reasons against:**
 
-I said “it’s a _non-standard_ that we shouldn’t support. Non-standards give unpredictable results, lack documentation, can cause accessibility issues.”… and that feels especially bad if we apply it at a global level.
+I said ‘it’s a _non-standard_ that we shouldn’t support. Non-standards give unpredictable results, lack documentation, can cause accessibility issues.’… and that feels especially bad if we apply it at a global level.
 
 [https://developer.mozilla.org/en-US/docs/Web/CSS/font-smooth](https://developer.mozilla.org/en-US/docs/Web/CSS/font-smooth "https://developer.mozilla.org/en-US/docs/Web/CSS/font-smooth")
 

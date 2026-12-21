@@ -8,10 +8,10 @@ linkTarget: "https://www.smashingmagazine.com/2018/05/print-stylesheets-in-2018/
 Rachel Andrew explains how to write CSS for a nicely optimised printed page that uses a minimum of ink and paper and ensures that content is easy to read.
 
 I really like the section on Workflow that compares the options of 
-1. organising your print styles as a separate stylesheet loaded via a `<link>` in the `<head>` (this is the “traditional” approach); versus
+1. organising your print styles as a separate stylesheet loaded via a `<link>` in the `<head>` (this is the ‘traditional’ approach); versus
 2. using `@media print {}` in your main styles, which opens up the opportunity to locate each component’s print styles beside its main styles.
 
-As Rachel notes, the first option might feel tidy (and keeping print styles separate reduces the size of your main stylesheet) however on larger sites this approach can lead to print styles being “out of sight, out of mind” and poorly maintained.
+As Rachel notes, the first option might feel tidy (and keeping print styles separate reduces the size of your main stylesheet) however on larger sites this approach can lead to print styles being ‘out of sight, out of mind’ and poorly maintained.
 
 I think there will always be a need for 80% global print styles, supplemented by a sprinkling of component-specific print styles (and _maybe_ even the odd utility class). It’s just a case of how you organise this. 
 

@@ -17,7 +17,7 @@ Lorem
 
 ## Prologue: a single JS error breaking all JS for your site
 
-[Remy Sharp](https://remysharp.com/2019/07/24/progressive-enhancement) explains how that due to JS not being fault-tolerant like HTML the combination of a syntax error plus the (good) practice of “all JS combined in one file” means…: 
+[Remy Sharp](https://remysharp.com/2019/07/24/progressive-enhancement) explains how that due to JS not being fault-tolerant like HTML the combination of a syntax error plus the (good) practice of ‘all JS combined in one file’ means…: 
 
 > if the arrow function is encountered by a browser that doesn’t support ES6 arrows, it’ll cause a syntax error. If the site is following best practice and combining all their JavaScript into a single file, this means that all their JavaScript just broke.
 
@@ -47,20 +47,20 @@ An option I considered was whether—Scott Jehl/Filament style—we could use th
 
 One other possibility is to use a Web Component (like Zach has below). 
 1. According to https://www.filamentgroup.com/lab/delegator/ it may offer a performance benefit in that the JS runs early or quicker (but I’m not sure; it might still be after the DOM is loaded).
-2. it wraps up the JS neatly so that a breakage in one place would break the whole class—which is a good thing as the enhancement would not be “part-added”.
+2. it wraps up the JS neatly so that a breakage in one place would break the whole class—which is a good thing as the enhancement would not be ‘part-added’.
 3. it’s a class-based approach (so nicely organised) to JS but one that is framework free.
 
 One other thing I’m thinking is that perhaps in PE approaches the baselines need to try to minimise the flicker impact. 
 One technique for doing this is by putting things which might otherwise flicker somewhere off-screen, be it on another page or in a footer section, and linking to them. 
-- In JK’s 24ways responsive navigation article he puts the navigation at the bottom and links to it from his “Menu” link at the top-right (the jump-to-footer pattern). But cleverly he makes the stuff before the footer nav have a min-height of 100%. However this isn’t always possible. We might be able to do it sometimes (navs, modals) but in other cases we might just need to make our JS as performant as poss and suck up any possible flicker.
+- In JK’s 24ways responsive navigation article he puts the navigation at the bottom and links to it from his ‘Menu’ link at the top-right (the jump-to-footer pattern). But cleverly he makes the stuff before the footer nav have a min-height of 100%. However this isn’t always possible. We might be able to do it sometimes (navs, modals) but in other cases we might just need to make our JS as performant as poss and suck up any possible flicker.
 
-Zach Leatherman’s (for Netlify) “banner with close button” example is good https://www.zachleat.com/web/layout-shift/ and also see linked Github repo and https://twitter.com/zachleat/status/1332353805451751430). 
+Zach Leatherman’s (for Netlify) ‘banner with close button’ example is good https://www.zachleat.com/web/layout-shift/ and also see linked Github repo and https://twitter.com/zachleat/status/1332353805451751430). 
 Although the bits that are JS-dependent are just working with a `button` (applying a class to unhide it, adding a click event listener to it) and storing something in localStorage, so not too flicker-prone.
 
 It combines:
 
 - banner markup is in the HTML by default. Includes button by default! (see opacity note later). (NB Jake A might not approve of this client side stuff in the server render)
-- banner “theme” CSS (just for default “banner is displaying” context—the critical CSS?) is inlined in the `head`
+- banner ‘theme’ CSS (just for default ‘banner is displaying’ context—the critical CSS?) is inlined in the `head`
 - but minimal JS runs early in the `head` (immediately after inlined CSS) and applies a `banner--hide` class to the HTML element if appropriate based on a localStorage check (equiv of cookies)
 - additional, external CSS includes contextual selector for hiding the banner if `banner--hide` or `hidden` are presnt. Also sets the close button’s `opacity` to `0` by default. (“We use opacity to toggle the close button so that it doesn’t reflow the component when it’s enabled via JavaScript.) (LH note: he also uses `pointer-events: none;`. I wonder if this combined `opacity:0` and `pointer-events:none` approach is sufficient to hide the button from screen readers? I’ve asked https://twitter.com/zachleat/status/1332353805451751430)
 - uses a web component (class) to enhance the banner (keeping the overall approach lean and framework-free)
@@ -70,15 +70,15 @@ It combines:
 
 ## Feature detection
 
-(or “capability detection”)
+(or ‘capability detection’)
 
-The “Cuts the mustard” approach
+The ‘Cuts the mustard’ approach
 
 original BBC https://responsivenews.co.uk/post/18948466399/cutting-the-mustard
 refined by Jake https://twitter.com/jaffathecake/status/570872103227953153
 
 JK 
-[On a case by case basis](https://adactio.com/links/9943), checks whether the feature he is about to use is supported, i.e. whether the user’s system “cuts the mustard”. For example in https://adactio.com/journal/17516:
+[On a case by case basis](https://adactio.com/links/9943), checks whether the feature he is about to use is supported, i.e. whether the user’s system ‘cuts the mustard’. For example in https://adactio.com/journal/17516:
 
 <figure>
 
@@ -104,16 +104,16 @@ He also only uses modern _syntax_ (as opposed to APIs and _methods_) within cont
 Modernizr
 or lighter-weight http://featurejs.com/
 
-Is Modernizr’s “.no-js replaced by .js” a safe way to 
+Is Modernizr’s ‘.no-js replaced by .js’ a safe way to 
 - apply CSS for JS-powered situations
-    - Or does it only handle “JS is enabled” but fail to handle “JS is not yet loaded or broken?”
+    - Or does it only handle ‘JS is enabled’ but fail to handle ‘JS is not yet loaded or broken?’
         - perhaps it’s safer for CSS classes to be applied by the relevant JS that needs to be working
         - …or is that overkill?
     - also it’s no-xyz-css-feature classes shouldn’t be replied upon because if JS is disabled then they won’t have been applied if even they should otherwise be present.
 
 Worth saying that 
 - `.js` is nowhere near as useful as `.cuts-the-mustard` (although note that that while JK’s responsive nav tutorial adds a `.cuts` class, I don’t think the BBC ever did. They just showed the JS they used as a smoke test before including more JS)
-- worse again than a class added by the actual JS performing the functionality esp. one that signals “we know that everything went OK with the JS”
+- worse again than a class added by the actual JS performing the functionality esp. one that signals ‘we know that everything went OK with the JS’
 - I think it’s undercooked. 
 
 The benefit of it is that it’s there _early_ …however it’s insufficient. 
@@ -129,7 +129,7 @@ Re. a `.cuts-the-mustard` CSS class, this is interesting from Manuel Matuzovic:
 </script>
 ```
 
-Personally I i) don’t like the vague class name “js”; and ii) still don’t like CSS acting on mustard-cutting alone rather than JS applying the classes only at the end of a completed function.
+Personally I i) don’t like the vague class name ‘js’; and ii) still don’t like CSS acting on mustard-cutting alone rather than JS applying the classes only at the end of a completed function.
 
 ## JavaScript modules
 
@@ -164,13 +164,13 @@ Andy Bell talks about a minimum viable experience and compares this to MVP and a
 
 ## Interestings
 
-- PE is not just about morality (although it touches a11y so that’s an aspect of it); and not about dealing with the edge case of JS being disabled (although that may be less edge than you think). It’s not even only about “in the moment” resilience. I’ve found that it can have _long-term, wider benefits_ to the simplicity of your stack, your workflow and thereby allowing more time to concentrate on modern browsers and less on old browsers (transpiling, polyfilling, writing non-standard workarounds, browser-testing, sniffing and catering custom messages to, etc). That’s the lightbulb moment. Also: it encourages a resilient mindset that benefits in many other ways. (a11y, usability, machine interoperability)
+- PE is not just about morality (although it touches a11y so that’s an aspect of it); and not about dealing with the edge case of JS being disabled (although that may be less edge than you think). It’s not even only about ‘in the moment’ resilience. I’ve found that it can have _long-term, wider benefits_ to the simplicity of your stack, your workflow and thereby allowing more time to concentrate on modern browsers and less on old browsers (transpiling, polyfilling, writing non-standard workarounds, browser-testing, sniffing and catering custom messages to, etc). That’s the lightbulb moment. Also: it encourages a resilient mindset that benefits in many other ways. (a11y, usability, machine interoperability)
 
 - prog enc doesn’t solve _everything_! If your server is down, or something went wrong on the server, there’s nothing we can do there*. 
 - But the key point is that all you need to deliver core content is good HTML. HTML doesn’t need anything more than itself to provide content, and once delivered won’t throw errors.
     - (* actually there is something we can do here if you want to get into an offline first strategy using a service worker)
 
-- I keep hearing “fallback”. PE is not about fallbacks. You set a baseline, then add enhancements which may or may not take effect, but you don’t assume they will. That’s fundamentally different from a fallback.
+- I keep hearing ‘fallback’. PE is not about fallbacks. You set a baseline, then add enhancements which may or may not take effect, but you don’t assume they will. That’s fundamentally different from a fallback.
 
 ### Decisions to make
 
@@ -183,7 +183,7 @@ Andy Bell talks about a minimum viable experience and compares this to MVP and a
 
 2. What about when JS breaks *in the middle of a function*?
 
-- Not “no js”; not “not yet loaded JS”; not “fundamentally broken (or intentionally fails mustard-cut) because arrow functions aren’t supported”; but rather:
+- Not ‘no js’; not ‘not yet loaded JS’; not ‘fundamentally broken (or intentionally fails mustard-cut) because arrow functions aren’t supported’; but rather:
 - …we’ve already `e.preventDefault()`-ed the basic/baseline behaviour but an exception has been raised and so things are broken. 
 - This is really interesting https://molily.de/javascript-failure/ 
     - one takeaway is that we shouldn’t by force of habit put e.preventDefault() at the top. 
@@ -193,13 +193,13 @@ Andy Bell talks about a minimum viable experience and compares this to MVP and a
         - The effect will be that we will only prevent default if we haven’t already thrown/returned an exception, so…
         - The default link/submit/whatever will work if the detail of the JS has a problem
     - LH learning:
-        - e.preventDefault() does not need to be put at the top for any “do it quickly to avoid the event happening first!” reason.  That’s not the case.
+        - e.preventDefault() does not need to be put at the top for any ‘do it quickly to avoid the event happening first!’ reason.  That’s not the case.
 - And this may be worth reading https://molily.de/robust-javascript/ 
 
 
 ## References
 
-- https://christianheilmann.com/2015/02/18/progressive-enhancement-is-not-about-javascript-availability/ (he had the idea of escalators vs elevators. He also gets into “it’s not about JS being turned off”. But otherwise it’s pretty general)
+- https://christianheilmann.com/2015/02/18/progressive-enhancement-is-not-about-javascript-availability/ (he had the idea of escalators vs elevators. He also gets into ‘it’s not about JS being turned off’. But otherwise it’s pretty general)
 - https://jakearchibald.com/2013/progressive-enhancement-still-important/
     - in defence of prog.enh in the face of detractors who build entirely JS-driven sites.
     - how pages load in progressively enhanced pages (rendered in chunks) vs entirely JS-driven (first render is blocked by all previous steps)
@@ -210,9 +210,9 @@ Andy Bell talks about a minimum viable experience and compares this to MVP and a
 - https://24ways.org/2014/responsive-enhancement/ 
     - really good run-through of enhancing a responsive navigation. He uses his nav JS (a script loaded at the bottom of the doc) to apply `.cuts-the-mustard` and that class is used in a contextual selector to apply his CSS. 
     - If I were going down the route I _might_ consider tweaking to rename class as `enhancement-ready` or similar and only applying it when I know all the other stuff has worked. I guess it depends on your case i.e. how error-prone the JS is.
-    - “Progressive enhancement doesn’t mean you have to provide all the same functionality to everyone – quite the opposite.”
+    - ‘Progressive enhancement doesn’t mean you have to provide all the same functionality to everyone – quite the opposite.’
     - Progressive Enhancement isn’t a technology. It’s a way of thinking. Once you start thinking this way, you’ll be prepared for whatever the next ten years throws at us.
 - [Just what is it that you want to do?](https://adactio.com/journal/7774)
     - again a riposte to detractors
-    - “But progressive enhancement is not about offering all functionality; progressive enhancement is about making sure that your core functionality is available to everyone. Everything after that is, well, an enhancement (the clue is in the name). The trick to doing this well is figuring out what is core functionality, and what is an enhancement. There are no hard and fast rules.”
+    - ‘But progressive enhancement is not about offering all functionality; progressive enhancement is about making sure that your core functionality is available to everyone. Everything after that is, well, an enhancement (the clue is in the name). The trick to doing this well is figuring out what is core functionality, and what is an enhancement. There are no hard and fast rules.’
 

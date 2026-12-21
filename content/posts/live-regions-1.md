@@ -17,7 +17,7 @@ draft: true
 ---
 Does your page include a JavaScript-powered feature which results in new (or updated) content appearing? Do you want to ensure all users, regardless of abilities and browsing preferences, are made aware?
 
-If the feature is not a match for another specific pattern such as a modal dialogue or disclosure widget then we need an alternative approach. Patterns like modals should “steal focus” but patterns like toast should not, which means that for them we need another way to announce the content when it appears on screen.
+If the feature is not a match for another specific pattern such as a modal dialogue or disclosure widget then we need an alternative approach. Patterns like modals should ‘steal focus’ but patterns like toast should not, which means that for them we need another way to announce the content when it appears on screen.
 
 From Form Patterns by Adam Silver:
 

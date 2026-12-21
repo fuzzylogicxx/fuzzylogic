@@ -30,7 +30,7 @@ Enjoyed this acid house history lesson from Jeremy Deller – especially some of
   "(min-width: 1600px) 646px, (min-width: 700px) 612px, 91.58vw",
   mainImage.aspectRatioWidth, mainImage.aspectRatioHeight,
   [320, 640, 960, 1200] %}
-  <figcaption>Nightclub shot from “Everybody in the place”</figcaption>
+  <figcaption>Nightclub shot from ‘Everybody in the place’</figcaption>
 </figure>
 
 {% endif %}

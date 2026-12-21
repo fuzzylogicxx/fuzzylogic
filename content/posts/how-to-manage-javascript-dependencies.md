@@ -75,7 +75,7 @@ yarn upgrade-interactive -—latest
 
 If you host your source code on GitHub it’s a great idea to enable [Dependabot](https://github.blog/2020-06-01-keep-all-your-packages-up-to-date-with-dependabot/). Essentially Dependabot has your back with regard to any dependencies that need updated. You set it to send you automated security updates by email so that you know straight away if a vulnerability has been detected in one of your project dependencies and requires action. 
 
-Helpfully, if you have multiple Github repos and more than one of those include the vulnerable package you also get a round-up email with a message something like “A new security advisory on lodash affects 8 of your repositories” with links to the alert for each repo, letting you manage them all at once. Dependabot also works for a variety of languages and techologies—not just JavaScript—so for example in a Rails project it might email you to suggest bumping a package in your `Gemfile`.
+Helpfully, if you have multiple Github repos and more than one of those include the vulnerable package you also get a round-up email with a message something like ‘A new security advisory on lodash affects 8 of your repositories’ with links to the alert for each repo, letting you manage them all at once. Dependabot also works for a variety of languages and techologies—not just JavaScript—so for example in a Rails project it might email you to suggest bumping a package in your `Gemfile`.
 
 ### Practical example 
 
@@ -107,7 +107,7 @@ While it’s good to know how to do the above manually, note that for straightfo
 
 You just need to approve and merge that PR. This is great; it’s really simple and takes care of lots of cases.
 
-Note 1: if you work on a corporate repo that is not set up to “automatically open PRs”, often you can still take advantage of Github’s intelligence with just one or two extra manual steps. Just follow the links in your Github security alert email.
+Note 1: if you work on a corporate repo that is not set up to ‘automatically open PRs’, often you can still take advantage of Github’s intelligence with just one or two extra manual steps. Just follow the links in your Github security alert email.
 
 Note 2: Dependabot can also be set to do automatic version updates even when your installed version does not have a vulnerability. You can enable this by [adding a `dependabot.yml` to your repo](https://github.blog/2020-06-01-keep-all-your-packages-up-to-date-with-dependabot/#keep-all-your-dependencies-updated). But so far I’ve tended to avoid unpredictability and excess noise by having it manage security updates only.
 
@@ -121,7 +121,7 @@ Alternatively the package may have a newer version or versions available but Dep
 1. the closest new version’s version number is beyond the allowed range you specified in `package.json` for the package; or 
 2. Dependabot can’t be sure that upgrading wouldn’t break your application.
 
-If the package maintainer has released newer versions then you need to decide which to upgrade to. Your first priority is to address the vulnerability, so often you’ll want to minimise upgrade risk by identifying the closest non-vulnerable version. You might then run `yarn upgrade <package…>@1.3.2`. Note also that you may not need to specify a specific version because your `package.json` might already specify a semver range which includes your target version, and all that’s required is for you to run `yarn upgrade` or `yarn upgrade  <package>` so that the specific “locked” version (as specified in `yarn.lock`) gets updated.
+If the package maintainer has released newer versions then you need to decide which to upgrade to. Your first priority is to address the vulnerability, so often you’ll want to minimise upgrade risk by identifying the closest non-vulnerable version. You might then run `yarn upgrade <package…>@1.3.2`. Note also that you may not need to specify a specific version because your `package.json` might already specify a semver range which includes your target version, and all that’s required is for you to run `yarn upgrade` or `yarn upgrade  <package>` so that the specific ‘locked’ version (as specified in `yarn.lock`) gets updated.
 
 On other occasions you’ll read your security advisory email and the affected package will sound completely unfamiliar… likely because it’s not one you explicitly installed but rather a _sub-dependency_. Y’see, your dependencies have their own `package.json` and dependencies, too. It seems almost unfair to have to worry about these too, however sometimes you do. The vulnerability might even appear several times as a sub-dependency in your lock file’s dependency tree. You need to check that lock file (it contains much more detail than `package.json`), work out which of your top-level dependencies are dependent on the sub-dependency, then go check your options.
 
@@ -133,7 +133,7 @@ When having to work out the required update to address a security vulnerability 
 
 #### Case Study 1
 
-I was recently alerted to a “high severity” vulnerability in package `xmlhttprequest-ssl`.
+I was recently alerted to a ‘high severity’ vulnerability in package `xmlhttprequest-ssl`.
 
 > Dependabot cannot update `xmlhttprequest-ssl` to a non-vulnerable version. The latest possible version that can be installed is `1.5.5` because of the following conflicting dependency: `@11ty/eleventy@0.12.1` requires `xmlhttprequest-ssl@~1.5.4` via a transitive dependency on `engine.io-client@3.5.1`. The earliest fixed version is `1.6.2`.
 
@@ -156,19 +156,19 @@ A while ago I received the following security notification about a vulnerability
 
 > dot-prop < 4.2.1 “Prototype pollution vulnerability in dot-prop npm package before versions 4.2.1 and 5.1.1 allows an attacker to add arbitrary properties to JavaScript language constructs such as objects.
 
-I wasn’t familar with `dot-prop` but saw that it’s a library that lets you “Get, set, or delete a property from a nested object using a dot path”. This is not something I explicitly installed but rather a sub-dependency—a lower-level library that my top-level packages (or their dependencies) use.
+I wasn’t familar with `dot-prop` but saw that it’s a library that lets you ‘Get, set, or delete a property from a nested object using a dot path’. This is not something I explicitly installed but rather a sub-dependency—a lower-level library that my top-level packages (or their dependencies) use.
 
 Github was telling me that it couldn’t automatically raise a fix PR, so I had to fix it manually. Here’s what I did.
 
 1. looked in `package.json` and found no sign of `dot-prop`;
 1. started thinking that it must be a sub-dependency of one or more of the packages I had installed, namely `express`, `hbs`, `request` or `nodemon`;
 1. looked in `package-lock.json` and via a <kbd>Cmd-F</kbd> search for `dot-prop` I found that it appeared twice;
-1. the first occurrence was as a top-level element of `package-lock.json`s top-level `dependencies` object. This object lists _all_ of the project’s dependencies and sub-dependencies in alphabetical order, providing for each the details of the _specific version_ that is actually installed and “locked”; 
+1. the first occurrence was as a top-level element of `package-lock.json`s top-level `dependencies` object. This object lists _all_ of the project’s dependencies and sub-dependencies in alphabetical order, providing for each the details of the _specific version_ that is actually installed and ‘locked’; 
 1. I noted that the installed version of `dot-prop` was `4.2.0`, which made sense in the context of the Github security message;
 1. the other occurrence of `dot-prop` was buried deeper within the dependency tree as a dependency of `configstore`;
 1. I was able to work backwards and see that `dot-prop` is required by `configstore` then <kbd>Cmd-F</kbd> search for `configstore` to find that it was required by `update-notifier`, which is turn is required by `nodemon`;
 1. I had worked my way up to a top-level dependency `nodemon` (installed version `1.19.2`) and worked out that I would need to update `nodemon` to a version that had resolved the `dot-prop` vulnerability  (if such a version existed); 
-1. I then googled “nodemon dot-prop” and found some fairly animated Github issue threads between [Remy](https://twitter.com/remysharp) the maintainer of `nodemon` and some users of the package, culminating in [a fix]((https://github.com/remy/nodemon/issues/1682));
+1. I then googled ‘nodemon dot-prop’ and found some fairly animated Github issue threads between [Remy](https://twitter.com/remysharp) the maintainer of `nodemon` and some users of the package, culminating in [a fix]((https://github.com/remy/nodemon/issues/1682));
 1. I checked [nodemon’s releases](https://github.com/remy/nodemon/releases) and ascertained that my only option if sticking with `nodemon` was to install `v2.0.3`—a new major version. I wouldn’t ideally install a version which might include breaking changes but in this case `nodemon` was just a `devDependency`, not something which should affect other parts of the application, and a developer convenience at that so I went for it safe in the knowledge that I could happily remove this package if necessary;
 1. I opened `package.json` and within `devDependencies` manually updated `nodemon` from `^1.19.4` to `^2.0.4`. (If I was in a `yarn` context I’d probably have done this at the command line). I then ran `npm i nodemon` to reinstall the package based on its new version range which would also update the lock file. I was then prompted to run `npm audit fix` which I did, and then I was done;
 1. I pushed the change, checked my Github repo’s security section and noted that the alert (and a few others besides) had disappeared. Job’s a goodun!
@@ -211,7 +211,7 @@ Whether you save an included package under `dependencies` (the default) or `devD
 
 The important practical consideration here is whether the package is necessary in the production environment. By production environment I don’t just mean the customer-facing website/application but also the enviroment that _builds_ the application for production.
 
-In a production “build process” environment (i.e. one which likely has the environment variable `NODE_ENV` set to `production`) the `devDependencies` are _not installed_. `devDependencies` are packages considered necessary for development only and therefore to keep production build time fast and output lean, they are ignored.
+In a production ‘build process’ environment (i.e. one which likely has the environment variable `NODE_ENV` set to `production`) the `devDependencies` are _not installed_. `devDependencies` are packages considered necessary for development only and therefore to keep production build time fast and output lean, they are ignored.
 
 As an example, my personal site is JAMstack-based using the static site generator (SSG) _Eleventy_ and is hosted on Netlify. On Netlify I added a `NODE_ENV` environment variable and set it to `production` (to override Netlify’s default setting of `development`) because I want to take advantage of faster build times where appropriate. To allow Netlify to build the site on each push I have Eleventy under `dependencies` so that it will be installed and is available to generate my static site.
 

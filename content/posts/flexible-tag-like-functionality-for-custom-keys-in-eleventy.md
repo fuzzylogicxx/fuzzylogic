@@ -15,22 +15,22 @@ I just had to solve a conundrum wherein I wanted a custom front matter key, _cit
 1. it takes arbitrary values (e.g. _Glasgow_, or _London_, or _Cañon City_, or anything a contributor might choose);
 2. there is a corresponding _cityList_ [collection](https://www.11ty.io/docs/collections/);
 3. there is a page which lists all cities in the _cityList_ collection as links; and
-4. there’s a page for each city which lists all restaurants in that city (much like a “Tagged _Glasgow_” page).
+4. there’s a page for each city which lists all restaurants in that city (much like a ‘Tagged _Glasgow_’ page).
 
 <!-- excerpt -->
 
-You could be forgiven for asking: why didn’t I just implement the cities as tags? I could have tagged posts with “glasgow”, or “edinburgh” for example. Well, here was my rationale:
-- for cities, I need the proper, correctly spelled, spaced and punctuated name so I can display it as a page title. A lowercased, squashed together “tag” version wouldn’t cut it;
-- I list “all tags” elsewhere and wouldn’t want the cities amongst them. Although Eleventy allows you to filter given tag values out, in this case that would be a pain to achieve because the city values are not known up front;
+You could be forgiven for asking: why didn’t I just implement the cities as tags? I could have tagged posts with ‘glasgow’, or ‘edinburgh’ for example. Well, here was my rationale:
+- for cities, I need the proper, correctly spelled, spaced and punctuated name so I can display it as a page title. A lowercased, squashed together ‘tag’ version wouldn’t cut it;
+- I list ‘all tags’ elsewhere and wouldn’t want the cities amongst them. Although Eleventy allows you to filter given tag values out, in this case that would be a pain to achieve because the city values are not known up front;
 - Lastly it just _felt right_ for ease of future data manipulation that city should be a separate entity.
 
 This task was a bit of a head-scratcher and sent me down a few blind alleys at first. Rightly or wrongly, it took me a while to realise that only all posts for _tag values_ are automatically available as collections in Eleventy. So any other collections you need, you have to DIY. Once I worked that out, I arrived at a strategy of:
 
 > implement all the requisite functionalty on **tags** first, then emulate that functionality for my custom key.
 
-First port of call was [the Eleventy _Tag Pages_ tutorial](https://www.11ty.io/docs/quicktips/tag-pages/). That showed me how to use the existing “collection for each tag value” to create a _page_ for each tag value – the “All posts tagged with X” convention. (Here’s [an example on this site](/tagged/music/).)
+First port of call was [the Eleventy _Tag Pages_ tutorial](https://www.11ty.io/docs/quicktips/tag-pages/). That showed me how to use the existing ‘collection for each tag value’ to create a _page_ for each tag value – the ‘All posts tagged with X’ convention. (Here’s [an example on this site](/tagged/music/).)
 
-I then referenced the [_eleventy-base-blog_ repo](https://github.com/11ty/eleventy-base-blog) which takes things further by creating a page which lists “all tags”. To achieve this you first need to create a custom _tagList_ collection, then you create a page which accesses that new collection using `collections.tagList`, iterates it and displays each tag as a link. Each tag link points to its corresponding “All posts tagged with X” page we created in the step above.
+I then referenced the [_eleventy-base-blog_ repo](https://github.com/11ty/eleventy-base-blog) which takes things further by creating a page which lists ‘all tags’. To achieve this you first need to create a custom _tagList_ collection, then you create a page which accesses that new collection using `collections.tagList`, iterates it and displays each tag as a link. Each tag link points to its corresponding ‘All posts tagged with X’ page we created in the step above.
 
 So now I had everything working for tags. Next step: emulate that for _cities_.
 

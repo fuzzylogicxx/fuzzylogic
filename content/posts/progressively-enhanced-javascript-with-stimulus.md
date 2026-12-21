@@ -17,7 +17,7 @@ We don’t always need a nuclear solution that:
 - manages state in JavaScript objects or Redux; or
 - requires a proprietary templating language.
 
-Instead, Simulus suggests a more “modest” solution – using an existing server-rendered HTML document as its basis (either from the initial HTTP response or from an AJAX call), and then progressively enhancing.
+Instead, Simulus suggests a more ‘modest’ solution – using an existing server-rendered HTML document as its basis (either from the initial HTTP response or from an AJAX call), and then progressively enhancing.
 
 It advocates _readable markup_ – being able to read a fragment of HTML which includes sprinkles of Stimulus and easily understand what’s going on.
 

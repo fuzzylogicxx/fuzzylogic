@@ -16,7 +16,7 @@ Note: this post is a work in progress. I’ll refine it over time.
 ## HTML
 [The HTML Living Standard](https://html.spec.whatwg.org/multipage/)
 
-The [_Edition for Web Developers_](https://html.spec.whatwg.org/dev/) version looks handy. It seems to be streamlined and you can also use the forward-slash key to jump straight into a search then type something like “popover” to access that specification quickly.
+The [_Edition for Web Developers_](https://html.spec.whatwg.org/dev/) version looks handy. It seems to be streamlined and you can also use the forward-slash key to jump straight into a search then type something like ‘popover’ to access that specification quickly.
 
 ## WCAG Accessibility 
 

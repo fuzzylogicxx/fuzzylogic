@@ -19,7 +19,7 @@ Great—IE is on the way out. This is good news. Less people will use it, with m
 
 <!-- excerpt -->
 
-However it doesn’t change the fact that some people now and for a few years into the future might want to access “my site” on IE 11. They’ll do this for reasons I can’t anticipate.
+However it doesn’t change the fact that some people now and for a few years into the future might want to access ‘my site’ on IE 11. They’ll do this for reasons I can’t anticipate.
 
 To put it another way: IE 11 being officially sunset does not change a website owner’s requirement to make their site available in IE 11 assuming they care about the users who’re trying to do so.
 
@@ -33,13 +33,13 @@ Surely, given Microsoft’s announcement, we must be able to throw off _some_ of
 
 ## What _can_ we do?
 
-There’s a temptation to distill this to a single question “Do we _support_ IE 11?”, however I think this question might be too simple and might not sufficiently equip support or engineering teams to know _exactly_ how to proceed. 
+There’s a temptation to distill this to a single question ‘Do we _support_ IE 11?’, however I think this question might be too simple and might not sufficiently equip support or engineering teams to know _exactly_ how to proceed. 
 
 Both the question and the required strategy are in reality a little more nuanced. To me, we need to ask: 
 
-- should IE 11 remain on my official “supported browsers” list?
+- should IE 11 remain on my official ‘supported browsers’ list?
 - should I action customer queries and bug reports relating to IE 11?
-- should I provide a “non-broken” experience in IE 11?; 
+- should I provide a ‘non-broken’ experience in IE 11?; 
 - does the IE 11 experience need to be the same as the experience on a modern browser?
 
 Those questions need to be addressed in order that we fully know how to proceed. 
@@ -56,7 +56,7 @@ No. Again, set a date like above.
 
 When Microsoft stop supporting the browser it can no longer be considered reliable, predictable or secure. Those are solid reasons for saying that I no longer support queries relating to that software. I’ll suggest that the user should change to a modern browser, if they can. I’ll point them to an official Microsoft page regarding their sunsetting of IE 11.
 
-## Should I continue to provide a “non-broken” experience in IE 11?
+## Should I continue to provide a ‘non-broken’ experience in IE 11?
 
 Yes.
 

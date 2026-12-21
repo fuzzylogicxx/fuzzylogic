@@ -32,7 +32,7 @@ Here are my new rules of thumb.
 
 ## Avoid complex recreations of tables with alternate elements
 
-In addition to developing a component wrapping the HTML `table` element to handle simple data tables, I recently created an alternate component for “tables with bells and whistles”. It used a combination of the HTML [description list](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl) element plus CSS Grid plus some `display: contents` in lieu of the currently poorly supported subgrid. This approach allowed recreating a table-like appearance but facilitating much more responsive layout flexibility, amongst other benefits.
+In addition to developing a component wrapping the HTML `table` element to handle simple data tables, I recently created an alternate component for ‘tables with bells and whistles’. It used a combination of the HTML [description list](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl) element plus CSS Grid plus some `display: contents` in lieu of the currently poorly supported subgrid. This approach allowed recreating a table-like appearance but facilitating much more responsive layout flexibility, amongst other benefits.
 
 Unfortunately this resulted in an accessibiliy fail around using the description list in this way. Popular combinations of browsers and assistive technologies do not support description lists sufficiently to convey the intended crucial relationships between the faux table headers and faux table cells.
 
@@ -40,7 +40,7 @@ Note: I think [it’s OK to use the description list element](https://tetralogic
 
 ## ARIA Grid role: an alternative in theory (if not in practice)
 
-I noted that Github handle their “repository directory indexes” using the [ARIA grid role](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/grid_role). Their HTML is like this (I’ve abbreviated it a touch):
+I noted that Github handle their ‘repository directory indexes’ using the [ARIA grid role](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/grid_role). Their HTML is like this (I’ve abbreviated it a touch):
 
 ``` html
 <div role="grid" aria-labelledby="files" class="…">
@@ -79,7 +79,7 @@ I like the idea of looking at alternatives to tables but don’t think I’d tak
 
 It’s an interesting approach though, and one I’ll keep in the back of my mind.
 
-## You can achieve “bells and whistles” within a table accessibly
+## You can achieve ‘bells and whistles’ within a table accessibly
 
 Here are some handy techniques – done accesibly – courtesy of Adrian Roselli:
 

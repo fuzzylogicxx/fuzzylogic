@@ -25,13 +25,13 @@ mainImage.isAnchor: false
 draft: false
 
 ---
-I’ve started trialling different HTML and technologies for the “simple” responsive images (i.e. not art-directed per breakpoint) used in blog articles on this site. I’m continuing to lean on Cloudinary as my free image host, CDN and format-conversion service. But at the HTML level I’ve moved from a complicated `<img srcset>` based approach that includes many resized versions of the same image. I now use a simpler `<picture>` and `<source>` based pattern that keeps the number of images and breakpoints low and instead – by using the source element’s `type` attribute – takes advantage of the performance gains offered by the new `avif` and `webp` image formats.
+I’ve started trialling different HTML and technologies for the ‘simple’ responsive images (i.e. not art-directed per breakpoint) used in blog articles on this site. I’m continuing to lean on Cloudinary as my free image host, CDN and format-conversion service. But at the HTML level I’ve moved from a complicated `<img srcset>` based approach that includes many resized versions of the same image. I now use a simpler `<picture>` and `<source>` based pattern that keeps the number of images and breakpoints low and instead – by using the source element’s `type` attribute – takes advantage of the performance gains offered by the new `avif` and `webp` image formats.
 
 <!-- excerpt -->
 
 My new approach is based on advice in Jake Archibald’s brilliant article [Halve the size of images by optimising for high density displays](https://jakearchibald.com/2021/serving-sharp-images-to-high-density-screens/). Jake explains that the majority of your traffic likely consists of users with high density screens so when we can combine optimising for that and making performance gains in a progressively enhanced way, we should! 
 
-Jake offers a “lazy but generally good enough” approach:
+Jake offers a ‘lazy but generally good enough’ approach:
 
 > Here’s the technique I use for most images on this blog: I take the maximum size the image can be displayed in CSS pixels, and I multiply that by two, and I encode it at a lower quality, as it’ll always be displayed at a 2x density or greater. Yep. That’s it. For ‘large’ images in blog posts like this, they’re at their biggest when the viewport is 799px wide, where they take up the full viewport width. So I encode the image 1,598 pixels wide.
 

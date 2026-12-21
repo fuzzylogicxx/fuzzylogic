@@ -37,7 +37,7 @@ I put together a fairly spacey and mellow selection of laidback electronic sound
     <source type="image/webp" srcset="https://res.cloudinary.com/fuzzylogic/image/upload/f_webp,q_55,w_1292/v1654433393/mato_1500_squooshed_mozjpg_xjrkhl.jpg" />
       <img eleventy:ignore class="u-full-parent-width" src="https://res.cloudinary.com/fuzzylogic/image/upload/f_jpg,q_auto,w_1292/v1654433393/mato_1500_squooshed_mozjpg_xjrkhl.jpg" width="1292" height="1292" alt="Side A of the 7-inch vinyl release of Mato’s “Summer Madness" loading="lazy" decoding="async" />
   </picture>
-  <figcaption>Mato’s “Summer Madness”, as featured on the mix</figcaption>
+  <figcaption>Mato’s ‘Summer Madness’, as featured on the mix</figcaption>
 </figure>
 
 {% endif %}

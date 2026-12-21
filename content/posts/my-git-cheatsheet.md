@@ -37,7 +37,7 @@ Do this when you will be working on a new, dedicated project rather than contrib
 </details>
 
 <details>
-  <summary>Option 2: Create repo from a “template repository” (owned by you or someone else)</summary>
+  <summary>Option 2: Create repo from a ‘template repository’ (owned by you or someone else)</summary>
 
 This generates a new repo with the same directory structure and files as the template. It’s a good option for starting your own new, potentially long-lived project from a solid starting point.
 
@@ -123,7 +123,7 @@ See [Working with forks](https://help.github.com/en/github/collaborating-with-is
   </details
 
   <details>
-    <summary>Duplicating (also knows as “duplicate without forking”)</summary>
+    <summary>Duplicating (also knows as ‘duplicate without forking’)</summary>
 
 This is a special type of clone. I know this is an option, but it‘s not one I’m familiar with or have had call to use. I can refer to [Duplicating a repository](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/duplicating-a-repository) if need be.
   </details>
@@ -187,7 +187,7 @@ git config --global core.editor "nano"
 
 </figure>
 
-Use `git st` as a shortcut for `git status` (to stop me mistyping as “statsu”):
+Use `git st` as a shortcut for `git status` (to stop me mistyping as ‘statsu’):
 
 <figure>
 
@@ -433,7 +433,7 @@ As an alternative to merge its main pro is that it leads to a more linear theref
 
 Say I’ve been working on a feature branch and I think it’s ready.
 
-I might want to just tidy up my feature branch’s commits and can do this with an “interactive rebase”. This technique allows me to tidy my feature branch work to remove trivial, exploratory and generally less relevant commits so as to keep the commit history clean.
+I might want to just tidy up my feature branch’s commits and can do this with an ‘interactive rebase’. This technique allows me to tidy my feature branch work to remove trivial, exploratory and generally less relevant commits so as to keep the commit history clean.
 
 I might also want to bring in `master` to ensure synchronicity and compatibility. `rebase` sets the head of my feature branch to the head of `master` then adds my feature branch’s commits on top.
 
@@ -633,8 +633,8 @@ git reset --hard 591672e
 </figure>
 
 See what the app/site was like (e.g. whether things worked or were broken) at a given previous commit, noting the following:
-- You’re now “detatched”, in that your computer’s HEAD is pointing at a commit rather than a branch.
-- You’re expected to merely review, not to make commits. Any commits you make would be “homeless”, since commits are supposed to go in branches. (However you could then branch off.)
+- You’re now ‘detatched’, in that your computer’s HEAD is pointing at a commit rather than a branch.
+- You’re expected to merely review, not to make commits. Any commits you make would be ‘homeless’, since commits are supposed to go in branches. (However you could then branch off.)
 
 <figure>
 

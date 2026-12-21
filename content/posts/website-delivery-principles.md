@@ -28,11 +28,11 @@ Ask the client questions to ensure you are clear about the requirements. Choose 
 
 ### If re-launching, keep a reference to the previous version
 
-When launching a new version of a website, first archive the existing site and make it available/viewable for reference at a new domain e.g. archive.nameofsite.com. This is always useful so that when someone inevitably asks “why doesn’t it do XYZ like the old site?” then you have a reference rather than just anecdotal evidence.
+When launching a new version of a website, first archive the existing site and make it available/viewable for reference at a new domain e.g. archive.nameofsite.com. This is always useful so that when someone inevitably asks ‘why doesn’t it do XYZ like the old site?’ then you have a reference rather than just anecdotal evidence.
 
 ### Aim for an early MVP then release often
 
-Avoid shooting for a dream, all-powerful solution at first. Focus on releasing an initial solution that hits the main requirements and is “good enough” as soon as possible. Then iterate.
+Avoid shooting for a dream, all-powerful solution at first. Focus on releasing an initial solution that hits the main requirements and is ‘good enough’ as soon as possible. Then iterate.
 
 ### Friday releases are bad, m’kay
 

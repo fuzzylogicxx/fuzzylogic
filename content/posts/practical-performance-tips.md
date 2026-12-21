@@ -19,7 +19,7 @@ I’ve been really interested in the subject of Web Performance since I read Ste
 
 The first thing to know is that both CSS and JavaScript are (by default) render-blocking, meaning that when a browser encounters a standard `.css` or `.js` file in the HTML, it waits until that file has finished downloading before rendering anything else.
 
-The second thing to know is that there is a “magic file size” when it comes to HTTP requests. File data is transferred in small chunks of about 14 kb. So if a file is larger than 14 kb, it requires multiple roundtrips.
+The second thing to know is that there is a ‘magic file size’ when it comes to HTTP requests. File data is transferred in small chunks of about 14 kb. So if a file is larger than 14 kb, it requires multiple roundtrips.
 
 If you have a lean page and minimal CSS and or JavaScript to the extent that the page in combination with the (minified) CSS/JS content would weigh 14 kb or less after minifying and gzipping, you can achieve better performance by inlining your CSS and or JavaScript into the HTML. This is because there’d be only one request, thereby allowing the browser to get everything it needs to start rendering the page from that single request. So your page is gonna be _fast_.
 
@@ -41,9 +41,9 @@ Unlike standard `<script>` elements, module scripts are deferred (non render-blo
 
 ## Background images
 
-Sometimes developers implement an image as a CSS background image rather than a “content image”, either because they feel it’ll be easier to manipulate that way—a typical example being a responsive hero banner with overlaid text—or simply because it’s decorative rather than meaningful. However it’s worth being aware of how that impacts the way that image loads.
+Sometimes developers implement an image as a CSS background image rather than a ‘content image’, either because they feel it’ll be easier to manipulate that way—a typical example being a responsive hero banner with overlaid text—or simply because it’s decorative rather than meaningful. However it’s worth being aware of how that impacts the way that image loads.
 
-Outgoing requests for images defined in CSS rather than HTML won’t start until the browser has created the [Render Tree](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/render-tree-construction). The browser must first download and parse the CSS then construct the CSSOM before it knows that “Element X” should be visible and has a background image specified, in order to then decide to download that image. For important images, that might feel too late. 
+Outgoing requests for images defined in CSS rather than HTML won’t start until the browser has created the [Render Tree](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/render-tree-construction). The browser must first download and parse the CSS then construct the CSSOM before it knows that ‘Element X’ should be visible and has a background image specified, in order to then decide to download that image. For important images, that might feel too late. 
 
 [As Harry Roberts explains](https://csswizardry.com/2018/06/image-inconsistencies-how-and-when-browsers-download-images/#0) it’s worth considering whether the need might be served as well or better by a content image, since by comparison that allows the browser to discover and request the image nice and early.
 

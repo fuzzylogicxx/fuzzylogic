@@ -21,7 +21,7 @@ mainImage.isAnchor: false
 draft: true
 
 ---
-At work, we in the Design System team recently received an enquiry from a software engineer regarding a “Copy to clipboard” component. In the Figma design, a copyable referral code is displayed inside what looks like a text input. The engineer asked if a suitable component exists for that part. I expect they were unclear on what to use after noting that it should _look like_ an input but that functionally there seems to be no need for an input or form since the user does not enter text, and nothing is being created, updated or searched.
+At work, we in the Design System team recently received an enquiry from a software engineer regarding a ‘Copy to clipboard’ component. In the Figma design, a copyable referral code is displayed inside what looks like a text input. The engineer asked if a suitable component exists for that part. I expect they were unclear on what to use after noting that it should _look like_ an input but that functionally there seems to be no need for an input or form since the user does not enter text, and nothing is being created, updated or searched.
 
 That mismatch confused me too. I started by considering the semantics and accessibility perspective. I asked for confirmation that:
 

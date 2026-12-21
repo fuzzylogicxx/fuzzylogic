@@ -22,11 +22,11 @@ mainImage.isAnchor: false
 draft: false
 
 ---
-Our Design System team has recently received “new component requests” for some custom filtering controls. These _look like_ custom-styled `<select>`s however their “options” appear more like checkboxes and radio buttons. I think the inspiration was [Carbon Design System’s Dropdown component](https://carbondesignsystem.com/components/dropdown/usage) and the idea is to bring consistency to filtering controls in forms. Although it’s not yet time to fully explore this and make a yay/nay decision on the request, I’ve been doing some initial thinking.
+Our Design System team has recently received ‘new component requests’ for some custom filtering controls. These _look like_ custom-styled `<select>`s however their ‘options’ appear more like checkboxes and radio buttons. I think the inspiration was [Carbon Design System’s Dropdown component](https://carbondesignsystem.com/components/dropdown/usage) and the idea is to bring consistency to filtering controls in forms. Although it’s not yet time to fully explore this and make a yay/nay decision on the request, I’ve been doing some initial thinking.
 
 (Note: this post is kinda a journey and work-in-progress. I’ll return to complete it and tidy up. For now it serves as a handy log of my research.)
 
-When this was first mooted without guide designs, I assumed we’d be making a custom select. Filament Group have previously shown how to style one of those, although that only affects the “trigger” part. CSS can’t yet style the options. That then led me to check in on the progress of [Open UI’s selectmenu element](https://css-tricks.com/the-selectmenu-element/) which _does_ support styling the options however it appears that it’s far from road-ready. 
+When this was first mooted without guide designs, I assumed we’d be making a custom select. Filament Group have previously shown how to style one of those, although that only affects the ‘trigger’ part. CSS can’t yet style the options. That then led me to check in on the progress of [Open UI’s selectmenu element](https://css-tricks.com/the-selectmenu-element/) which _does_ support styling the options however it appears that it’s far from road-ready. 
 
 However then I saw the designs and realised that while the outside looks like a select, the options look like a group of checkboxes or (kinda) like radio buttons, rather than typical `<select>` options. And of course the checkboxes and radio buttons themselves are custom-styled.
 

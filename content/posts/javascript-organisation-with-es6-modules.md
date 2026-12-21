@@ -7,14 +7,14 @@ draft: true
 tags:
 - entry
 ---
-It’s beneficial for any non-trivially sized JavaScript codebase to be organised into small, maintainable “modules” rather than monolithic files. To date, though, the ability to write JavaScript which includes other JS code on-demand (y’know, using `import` or `require`) has been confined to non-browser contexts with Node.js and web applications which include a _bundler_ with a transpilation step that compiles ES6 `import` and `export` down to ES5 code a web browser can work with.
+It’s beneficial for any non-trivially sized JavaScript codebase to be organised into small, maintainable ‘modules’ rather than monolithic files. To date, though, the ability to write JavaScript which includes other JS code on-demand (y’know, using `import` or `require`) has been confined to non-browser contexts with Node.js and web applications which include a _bundler_ with a transpilation step that compiles ES6 `import` and `export` down to ES5 code a web browser can work with.
 
 <!-- excerpt -->
 
-However in Spring 2017, ES6 module functionality became available _natively_ in all modern browsers. With `<script type="module">` an HTML page can include a script which uses `import` and `export`. The question of “should we use it?” is another matter; it’s complicated, with a variety of factors to consider and many competing opinions regarding best practice.
+However in Spring 2017, ES6 module functionality became available _natively_ in all modern browsers. With `<script type="module">` an HTML page can include a script which uses `import` and `export`. The question of ‘should we use it?’ is another matter; it’s complicated, with a variety of factors to consider and many competing opinions regarding best practice.
 
 - Heydon Making Future Interfaces https://www.youtube.com/watch?v=dAIckpwW9ds
-- https://gomakethings.com/why-combine-javascript-files/ (“if you’re using imports (either CSS or JS) for dependency management, even if you have HTTP/2 enabled you should still combine your files for performance reasons.”)
+- https://gomakethings.com/why-combine-javascript-files/ (‘if you’re using imports (either CSS or JS) for dependency management, even if you have HTTP/2 enabled you should still combine your files for performance reasons.’)
 - https://www.rollupjs.org/guide/en/
 - https://blog.logrocket.com/benchmarking-bundlers-2020-rollup-parcel-webpack/
 - https://philipwalton.com/articles/using-native-javascript-modules-in-production-today/
@@ -39,7 +39,7 @@ It also keeps modules within their own scope so no chance of leaks or clashes.
 
 ## Competing philosophies/options
 
-- “Don’t do it” https://medium.com/@david.gilbertson/es6-modules-in-the-browser-are-they-ready-yet-715ca2c94d09. He says:
+- ‘Don’t do it’ https://medium.com/@david.gilbertson/es6-modules-in-the-browser-are-they-ready-yet-715ca2c94d09. He says:
 -- because while the benefits are: i) it’s vanilla JS; and ii) you don’t need a build pipeline, so your application will much be less complex.
 -- the downsides are you give up: i)  minified output (or at least would need to set up a toolchain for it so why not bundle too then?); the ability to write super-modern JavaScript (like the optional chaining operator), likewise non-JavaScript syntax (React, TypeScript, etc.), npm modules, and you lose improved performance via hash-in-filename-based caching (you’d need to move to header-based with ETags); ii) 
 -- instead he suggests just bundling, and he uses Parcel. 
@@ -50,7 +50,7 @@ It also keeps modules within their own scope so no chance of leaks or clashes.
 -- slight variant: Use `<script type="module">` and `<script nomodule="true">` in combination. Take advantage of the fact that `type="module"` support also means modern JS support to safely include only modern code for modern browsers (`async/await` etc), and avoid shipping the weight of workarounds and polyfills to browsers that don’t need it. Use `<script nomodule="true">` for fallback code. One or other script will be used but not both. Set up your bundler to output both scripts automatically from your single codebase.
 -- Luke Jackson https://formidable.com/blog/2019/no-build-step/
 --- Use ES6 modules natively and stop using module bundlers like Webpack. We don’t even need `node_modules` because we can get npm packages (in es6 rather than CommonJS versions) elsewhere (e.g. from CDNs).
-- Phillip Walton: “You should deploy native JavaScript modules”. Use a bundler (e.g. Rollup), setting “modules” as output format (https://philipwalton.com/articles/using-native-javascript-modules-in-production-today/)
+- Phillip Walton: ‘You should deploy native JavaScript modules’. Use a bundler (e.g. Rollup), setting ‘modules’ as output format (https://philipwalton.com/articles/using-native-javascript-modules-in-production-today/)
 -- Use a bundler, but make sure your output format is ES2015 modules
 -- Code-split aggressively (all the way down to the node package if possible)
 -- Preload all the modules in your static dependency graph (via modulepreload)

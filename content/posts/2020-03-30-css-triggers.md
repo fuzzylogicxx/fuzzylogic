@@ -5,7 +5,7 @@ description: "Check whether or not a CSS property is a good candidate for smooth
 tags: [link, performance, css, animation]
 linkTarget: "https://csstriggers.com/"
 ---
-Check whether or not a CSS property is a good candidate for smooth animation based on whether updates to its value trigger expensive changes (to, for example, “element geometry”) causing layout updates and repaints.
+Check whether or not a CSS property is a good candidate for smooth animation based on whether updates to its value trigger expensive changes (to, for example, ‘element geometry’) causing layout updates and repaints.
 
 <!-- excerpt -->
 

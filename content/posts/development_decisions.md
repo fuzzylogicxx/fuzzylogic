@@ -27,19 +27,19 @@ I set one `header`, one `main` and one `footer` element as _direct children_ of 
   
 </figure>
 
-This isn’t arbitrary. A `header` at this level will be treated as a `banner` landmark. A `footer` is regarded as the page’s `contentinfo` landmark. Whereas when they are nested more deeply such as within a “wrapper” div they are not automatically given landmark status. You’d have to bolt-on ARIA attributes. My understanding is that it’s better to use elements with implicit semantics than to bolt on semantics manually.
+This isn’t arbitrary. A `header` at this level will be treated as a `banner` landmark. A `footer` is regarded as the page’s `contentinfo` landmark. Whereas when they are nested more deeply such as within a ‘wrapper’ div they are not automatically given landmark status. You’d have to bolt-on ARIA attributes. My understanding is that it’s better to use elements with implicit semantics than to bolt on semantics manually.
 
 ## How should I centre the main content in a way that’s responsive and supports full-width backgrounds?
 
-My hard-learned approach is to use composition rather than try to do everything with “god” layouts. 
+My hard-learned approach is to use composition rather than try to do everything with ‘god’ layouts. 
 
-I mentally break the page up from top to bottom into slices that correspond to logical groups of content and/or parts that need a dedicated full-width background. I give each slice `padding` on all sides. The lateral padding handily gives you the gutters you need on narrow screens. (You _could_ use a [Box](https://every-layout.dev/layouts/box/) layout for these sections. I tend not to consider them to be “true boxes” because usually their lateral padding differs from their vertical padding. So I just apply their styles on a case by case basis.)
+I mentally break the page up from top to bottom into slices that correspond to logical groups of content and/or parts that need a dedicated full-width background. I give each slice `padding` on all sides. The lateral padding handily gives you the gutters you need on narrow screens. (You _could_ use a [Box](https://every-layout.dev/layouts/box/) layout for these sections. I tend not to consider them to be ‘true boxes’ because usually their lateral padding differs from their vertical padding. So I just apply their styles on a case by case basis.)
 
 Within each section, nest a dedicated [Center](https://every-layout.dev/layouts/center/) layout to handle your fluid width-constraining wrappers.
 
-This approach offers the best of all worlds. It doesn’t constrain your markup, which I find useful for achieving appropriate semantics and accessibility. You don’t need to put a “wrapper div” around everything. Instead you can have landmark-related elements as direct children of `body`, applying padding to those and nesting centred wrappers inside them.
+This approach offers the best of all worlds. It doesn’t constrain your markup, which I find useful for achieving appropriate semantics and accessibility. You don’t need to put a ‘wrapper div’ around everything. Instead you can have landmark-related elements as direct children of `body`, applying padding to those and nesting centred wrappers inside them.
 
-By making proper use of `padding`, this approach also avoids problems of “collapsing margins” and other margin weirdness that make life difficult when you have sections with background colours. You don’t want to be using vertical margins in situations where “boxes with padding” would be more appropriate. Relatedly, I find that flow (or [stack](https://every-layout.dev/layouts/stack/)) layouts generally work best _within_ each of your nested wrappers rather than at the top level.
+By making proper use of `padding`, this approach also avoids problems of ‘collapsing margins’ and other margin weirdness that make life difficult when you have sections with background colours. You don’t want to be using vertical margins in situations where ‘boxes with padding’ would be more appropriate. Relatedly, I find that flow (or [stack](https://every-layout.dev/layouts/stack/)) layouts generally work best _within_ each of your nested wrappers rather than at the top level.
 
 ## How should I mark up lists of articles?
 
@@ -55,7 +55,7 @@ Different switched-on developers tackle this differently, so it’s hard to offe
 
 So, clear as mud! 
 
-I currently use sibling `article`s with no wrapping list. Using `article` elements feel right because each (per [MDN’s definition of article](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article)) “represents a self-contained composition… intended to be independently distributable or reusable (e.g., in syndication)”. I could be persuaded to wrap these in a list because that would announce to screen reader users upfront that it’s a list of articles and say how many there are. (It tends to make your CSS a tad gnarlier but that’s not the end of the world.)
+I currently use sibling `article`s with no wrapping list. Using `article` elements feel right because each (per [MDN’s definition of article](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article)) ‘represents a self-contained composition… intended to be independently distributable or reusable (e.g., in syndication)’. I could be persuaded to wrap these in a list because that would announce to screen reader users upfront that it’s a list of articles and say how many there are. (It tends to make your CSS a tad gnarlier but that’s not the end of the world.)
 
 ## Should a blog post page be marked up as an article or just using main?
 

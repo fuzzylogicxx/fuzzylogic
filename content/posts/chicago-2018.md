@@ -36,7 +36,7 @@ We only had a few days, but I felt we managed to cram in some good stuff. Here�
 
 * [Swift & Sons](https://www.swiftandsonschicago.com/)
 * [Momataro](https://www.momotarochicago.com/)
-* [Chicago Athletic Club](https://www.chicagoathletichotel.com/restaurants/cherry-circle) (with its appropriately posh tag-line “Dine and Libate”…)
+* [Chicago Athletic Club](https://www.chicagoathletichotel.com/restaurants/cherry-circle) (with its appropriately posh tag-line ‘Dine and Libate’…)
 
 ## Bars
 

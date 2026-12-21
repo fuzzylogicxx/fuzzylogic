@@ -5,7 +5,7 @@ description: "The naturalist, TV campaigner and activist on growing up, autism a
 tags: [link, interviews, the-guardian, autism, naturism, climate, environment]
 linkTarget: "https://www.theguardian.com/environment/2023/aug/19/chris-packham-autism-death-threats-save-planet-attenborough"
 ---
-The naturalist, TV campaigner and activist on growing up, autism and asking himself “what is the best use of me?”.
+The naturalist, TV campaigner and activist on growing up, autism and asking himself ‘what is the best use of me?’.
 
 > He’s such a brilliant, sensitive soul, but it must be hard work being Chris Packham.
 

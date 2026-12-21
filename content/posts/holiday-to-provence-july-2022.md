@@ -50,7 +50,7 @@ L’isle sur la sorgue – a lovely town which had an antiques market that blew 
 
 ## If we had more time
 
-Hopefully on a future stay in the area we can visit Gord, Russelet (“the Colorado of Provence”), and Nimmes.
+Hopefully on a future stay in the area we can visit Gord, Russelet (‘the Colorado of Provence’), and Nimmes.
 
 
 <!--

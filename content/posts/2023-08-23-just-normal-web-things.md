@@ -5,7 +5,7 @@ description: "Heather suggests that in developers' excitement to do cool new stu
 tags: [link, accessibility, usability, ux, links, anchor]
 linkTarget: "https://heather-buchel.com/blog/2023/07/just-normal-web-things/"
 ---
-Heather suggests that in developers’ excitement to do cool new stuff and use cool new tools and techniques “we stopped letting people do very normal web things”. Things like:
+Heather suggests that in developers’ excitement to do cool new stuff and use cool new tools and techniques ‘we stopped letting people do very normal web things’. Things like:
 
 - the ability to copy text so you can then paste it
 - ensuring elements which navigate also behave like normal links by offering standard right-click and keyboard shortcut options etc. Which is to say – please use the anchor element and leave it alone to do its thing

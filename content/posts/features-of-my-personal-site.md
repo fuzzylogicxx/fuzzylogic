@@ -102,7 +102,7 @@ I [serve an avatar from a conventional location](https://fuzzylogic.me/posts/wel
 
 I set `NODE_ENV` to `production` as an environment variable in my Netlify dashboard. This should mean that packages under `devDependencies` are not built in production which is good because that’d be a waste of time. With the `dotenv` module installed, if the NODE_ENV variable is present its value is loaded into Node.js’s `process.env` property. That allows me to check in JavaScript whether or not the current environment is production. With that, I might avoid outputting draft posts to physical files in production, or avoid hitting API resources in local development.
 
-Only JS files can access `process.env`. So, in order to be able to check “is this production?” in other files such as Nunjucks templates I have an eleventy data file named `app.js` which makes the environment value available via `{{ app.environment }}.
+Only JS files can access `process.env`. So, in order to be able to check ‘is this production?’ in other files such as Nunjucks templates I have an eleventy data file named `app.js` which makes the environment value available via `{{ app.environment }}.
 
 Incidentally I used to set another custom environemt variable called `ELEVENTY_ENV` to `production` in the source-controlled `package.json`, within the `build` NPM script. I think this is now redundant given that I can use `NODE_ENV` for the same purpose. I previously used it within a Netlify lambda function that posted to the Github API to create new bookmark posts. I don’t do that any more so I can delete this environment variable.
 
@@ -136,13 +136,13 @@ Eleventy is written in JavaScript and running it requires Node.js, both locally 
 
 #### Readable time
 
-I created this Eleventy filter to show “time of post” on posts of type `note`. That’s a situation where the `readableDate` filter included with the Eleventy starter blog wasn’t precise enough.
+I created this Eleventy filter to show ‘time of post’ on posts of type `note`. That’s a situation where the `readableDate` filter included with the Eleventy starter blog wasn’t precise enough.
 
 #### Tags
 
 When I create a post I apply relevant tags to it. The tag `post` is applied automatically to all posts. And when I create a note using my custom Decap note template it also applies tag `note`. (I should do the same for `entry` and `bookmark`). But aside from those special tags, I apply tag names arbitrarily.
 
-Each post page shows its associated tags (as links) at the bottom. Each post shows beside its title the “most notable” tag. (Currently it just grabs the third tag since the first tag should automatically be `post` and in second place should be `note`, `entry` or `bookmark`).
+Each post page shows its associated tags (as links) at the bottom. Each post shows beside its title the ‘most notable’ tag. (Currently it just grabs the third tag since the first tag should automatically be `post` and in second place should be `note`, `entry` or `bookmark`).
 
 And I have the following tag-related pages and templates:
 - an [all tags](https://fuzzylogic.me/tags/) page
@@ -161,7 +161,7 @@ I added Decap CMS.
 
 ## Update 30-06-24
 
-I’ve addressed the “a means of contacting me” item on my wants list by [adding a contact form using Netlify forms](https://github.com/fuzzylogicxx/fuzzylogic/pull/96).
+I’ve addressed the ‘a means of contacting me’ item on my wants list by [adding a contact form using Netlify forms](https://github.com/fuzzylogicxx/fuzzylogic/pull/96).
 
 ## Update 39-12-24
 

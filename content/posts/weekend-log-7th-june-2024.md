@@ -28,6 +28,6 @@ While I was in Ayrshire I got the bad news that Linda, a dear friend of Clair’
 
 On Saturday evening Clair and I had a lovely dinner at [Maison by Glaschu](https://maisonglasgow.co.uk/).
 
-On Sunday we dropped Rudy at “his gran’s” (he’s a dog but anyway, it’s his gran!) then we headed for Bridge of Allan for Alexander’s first communion with the charismatic Father Louis at the controls. Mick and Laura had us back at theirs afterwards and it was nice to chat to a few of the other guests.
+On Sunday we dropped Rudy at ‘his gran’s’ (he’s a dog but anyway, it’s his gran!) then we headed for Bridge of Allan for Alexander’s first communion with the charismatic Father Louis at the controls. Mick and Laura had us back at theirs afterwards and it was nice to chat to a few of the other guests.
 
 A busy one, but a good’un.

@@ -28,7 +28,7 @@ Step 1:
 
 [Create a new markdown file in my posts directory](https://github.com/fuzzylogicxx/fuzzylogic/new/v3/posts)
 
-Step 2: use one of these previous posts as a template (use the “copy raw file” icon-button then paste into my new markdown file):
+Step 2: use one of these previous posts as a template (use the ‘copy raw file’ icon-button then paste into my new markdown file):
 
 - [Standard blog entry](https://github.com/fuzzylogicxx/fuzzylogic/blob/v3/posts/basic_entry.md)
 - [Bookmark](https://github.com/fuzzylogicxx/fuzzylogic/blob/v3/posts/template-post-bookmark.md)
@@ -48,4 +48,4 @@ Step 2: use one of these previous posts as a template (use the “copy raw file�
 
 ## Other notes
 
-Reminder to self: create a bookmark for this post on all my devices. Name it “Nu Gh post”.
+Reminder to self: create a bookmark for this post on all my devices. Name it ‘Nu Gh post’.

@@ -9,7 +9,7 @@ tags:
   - webaim
 linkTarget: https://ethanmarcotte.com/wrote/the-web-we-broke/
 ---
-[@beep](https://twitter.com/beep) writes: “WebAIM has published an accessibility analysis of the top one million home pages and the results are abysmal”.
+[@beep](https://twitter.com/beep) writes: ‘WebAIM has published an accessibility analysis of the top one million home pages and the results are abysmal’.
 
 To address the issue he recommends we start small (picking up new accessibility tips regularly) and work together.
 

@@ -11,19 +11,19 @@ tags:
 ---
 I’ve just read [The A11Y Project’s page on `alt` text](https://www.a11yproject.com/posts/2013-01-14-alt-text/).
 
-As most of us know, the HTML `alt` attribute is for providing “alternate text” descriptions of images to help ensure people do not miss out on information conveyed by graphics. This can help people using assistive technology such as screen readers, and in situations where images are slow or fail to load.
+As most of us know, the HTML `alt` attribute is for providing ‘alternate text’ descriptions of images to help ensure people do not miss out on information conveyed by graphics. This can help people using assistive technology such as screen readers, and in situations where images are slow or fail to load.
 
 The article made some interesting points and even though I’ve been using the `alt` attribute for years I found three common cases where I could improve how I do things.
 
 <!-- excerpt -->
 
-## Avoid starting with “photo of…”
+## Avoid starting with ‘photo of…’
 
-Don’t begin alternative text with “photo of…” or “picture of…”. Assistive technologies already indicate the role of the element as an “image” or “graphic”. Redundancy makes for a poor user experience.
+Don’t begin alternative text with ‘photo of…’ or ‘picture of…’. Assistive technologies already indicate the role of the element as an ‘image’ or ‘graphic’. Redundancy makes for a poor user experience.
 
-## Avoid including the word “logo” in logo images
+## Avoid including the word ‘logo’ in logo images
 
-If the image is a company’s logo, the `alt` should be the company’s name. Adding the word “logo” as part of the alternative text is neither necessary nor useful. (One thing I found helpful here is to think of the way I, as a sighted person, perceive Apple’s logo. I just think “Apple”, not “Apple’s logo”, so I guess the same principle applies.)
+If the image is a company’s logo, the `alt` should be the company’s name. Adding the word ‘logo’ as part of the alternative text is neither necessary nor useful. (One thing I found helpful here is to think of the way I, as a sighted person, perceive Apple’s logo. I just think ‘Apple’, not ‘Apple’s logo’, so I guess the same principle applies.)
 
 ## If using an image multiple times on the page, tailor the `alt` text
 

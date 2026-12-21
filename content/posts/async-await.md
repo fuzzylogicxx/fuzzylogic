@@ -23,15 +23,15 @@ The `async` keyword, when used before a function declaration like so `async func
 - use the `await` keyword within `async` functions to wait for a [Promise](https://fuzzylogic.me/posts/javascript-promises-explained/).
 - Example usage: `const users = await fetch('/users')`).
 - It makes the `async` function pause until that promise settles and returns its result.
-- It makes sense that it may only be used inside `async` functions so as to scope the “waiting” behaviour to that dedicated context. 
+- It makes sense that it may only be used inside `async` functions so as to scope the ‘waiting’ behaviour to that dedicated context. 
 - It’s a more elegant syntax for getting a promise‘s result than `promise.then`.
 - If the promise resolves successfully, `await` returns the result.
 - If the promise rejects, `await` throws the error, just as if there were a `throw` statement at that line.
 - That `throw` causes execution of the current function to stop (so the next statements won’t be executed), with control passed to the first `catch` block in the call stack. If no `catch` block exists among caller functions, the program will terminate.
-- Given this “continue or throw” behaviour, wrapping an `await` in a `try...catch` is a really nice and well-suited pattern for including error handling, providing flexibility and aiding readability.
+- Given this ‘continue or throw’ behaviour, wrapping an `await` in a `try...catch` is a really nice and well-suited pattern for including error handling, providing flexibility and aiding readability.
 
 
-Here’s a `try...catch` -based example. (NB let’s assume that we have a list of blog articles and a “Load more articles” button which triggers the `loadMore()` function):
+Here’s a `try...catch` -based example. (NB let’s assume that we have a list of blog articles and a ‘Load more articles’ button which triggers the `loadMore()` function):
 
 <figure>
   

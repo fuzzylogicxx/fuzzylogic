@@ -11,7 +11,7 @@ Here’s a list of useful (Mac-based) VS Code tips for my reference and yours.
 
 <kbd>Command-Shift-P</kbd>
 
-Then type your search term, for example “settings”.
+Then type your search term, for example ‘settings’.
 
 ## Settings
 
@@ -46,7 +46,7 @@ Note: the Emmet ones are _really_ useful for code autocompletion.
 
 To add a keyboard shortcut for adding an arbitrary wrapper element (say, `div.wrap`) around some selected code:
 
-Open the Command Palette then search “emmet wrap”. When you see the option “Emmet: wrap with abbreviation”, click the settings icon beside it. Enter your preferred keyboard shortcut. I currently use:
+Open the Command Palette then search ‘emmet wrap’. When you see the option ‘Emmet: wrap with abbreviation’, click the settings icon beside it. Enter your preferred keyboard shortcut. I currently use:
 
 <kbd>Command-Shift-A</kbd>
 

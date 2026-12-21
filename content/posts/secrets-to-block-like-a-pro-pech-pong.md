@@ -38,7 +38,7 @@ Fundamentals:
 Backhand punch block:
 
 1. have a relaxed wrist
-2. small backswing – imagine your hand hitting a sheet of paper and getting a nice “smack” on it for a “pop” sound
+2. small backswing – imagine your hand hitting a sheet of paper and getting a nice ‘smack’ on it for a ‘pop’ sound
 3. catch ball at the top of the bounce. Going early makes it hard to get over the net.
 4. ascend _very slightly_ through shot for a tiny bit of topspin (but tiny, as it’s still a punch)
 
