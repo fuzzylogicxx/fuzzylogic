@@ -795,6 +795,9 @@
   /* List titles look the same whether they are an h2 or an h3 */
   .post--summary .post__title {
     font-size: var(--step-1);
+    /* Give post titles in post lists only a looser line height, to avoid 
+    wrapping, underlined (linked) lines feeling cramped. */
+    line-height: 1.2;
   }
 
   /* Sensible image max-widths for different image shapes and contexts. 
