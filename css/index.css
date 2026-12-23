@@ -312,13 +312,19 @@
   }
 
   blockquote {
-    border-inline-start: var(--border-thick) solid var(--color-grey);
+    /* For the border on the left, give it a little bit of clearance beyond the
+    top and bottom of the text. It works better. Using `border` causes it to extend
+    too far. Using `linear-gradient` affords the control to get it just right. */
+    --border-clearance: calc((1lh - 1cap) / 4);
+    border-image: linear-gradient(transparent var(--border-clearance),
+      var(--color-grey) 0 calc(100% - var(--border-clearance)), transparent 0) 1;
+    border-inline-start: var(--border-thick) solid;
     font-style: italic;
     font-weight: 410;
     padding-inline-start: var(--space-xs);
 
     & > * + * {
-      margin-block-start: var(--space-s);
+      margin-block-start: var(--space-xs);
     }
   }
 
