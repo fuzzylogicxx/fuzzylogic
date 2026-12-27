@@ -57,7 +57,7 @@ export default async function(eleventyConfig) {
 		.addPassthroughCopy({
 			"./public/": "/"
 		})
-		.addPassthroughCopy("./content/feed/pretty-atom-feed.xsl");
+		.addPassthroughCopy("./content/feed/pretty-atom-feed.js");
 
 	// Processed images are saved in the cache folder, which isn’t published. So after a build,
 	// copy those into the site folder.
@@ -149,7 +149,8 @@ export default async function(eleventyConfig) {
 	eleventyConfig.addPlugin(feedPlugin, {
 		type: "atom", // or "rss", "json"
 		outputPath: "/feed/feed.xml",
-		stylesheet: "pretty-atom-feed.xsl",
+		// Show a readable page when someone opens the feed in a browser
+		script: "pretty-atom-feed.js",
 		templateData: {
 			eleventyNavigation: {
 				key: "RSS",
