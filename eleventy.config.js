@@ -154,7 +154,9 @@ export default async function(eleventyConfig) {
 			eleventyNavigation: {
 				key: "RSS",
 				order: 3
-			}
+			},
+			// The navigation is built from collections.all, so the feed must be in it
+			eleventyExcludeFromCollections: false
 		},
 		collection: {
 			name: "feedPosts",
