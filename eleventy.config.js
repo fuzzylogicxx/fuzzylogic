@@ -154,7 +154,13 @@ export default async function(eleventyConfig) {
 			eleventyNavigation: {
 				key: "RSS",
 				order: 3
-			}
+			},
+			// Per the eleventy-plugin-rss 4.0.1 release notes
+			// (https://github.com/11ty/plugin-rss/releases/tag/v4.0.1)
+			// if we want the feed included in collections.all we need to configure that manually.
+			// (This is important for me because my nav menu includes a link to the RSS feed, and
+			// is built from collections.all.)
+			eleventyExcludeFromCollections: false
 		},
 		collection: {
 			name: "feedPosts",
