@@ -76,6 +76,7 @@ You can override this auto-derived path in CI or local debugging by setting `SIT
 * Code block syntax highlighting performed at build time rather than on the client, via 11ty’s [Syntax Hightlighting plugin](https://www.11ty.dev/docs/plugins/syntaxhighlight/) which in turn uses [prism.js](https://prismjs.com/)
 * Supports deep-linking to headings via Zach Leatherman’s [heading-anchors](https://github.com/zachleat/heading-anchors) web component
 * RSS feed using 11ty’s [RSS plugin](https://www.11ty.dev/docs/plugins/rss/).
+* A readable preview of the feed, with a guide to subscribing, for anyone who opens it in a browser.
 * Tags page which lists all tags as links; plus “Posts tagged with x” pages
 * Uses [JavaScript modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules) for both client-side JS and on the server
 * Pure modern CSS with no pre- or post- processing dependencies. Layers, native nesting, etc.
