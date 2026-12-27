@@ -379,6 +379,13 @@
 @layer links {
   a {
     color: var(--color-link);
+    /* Fonts have an intended underline thickness that browsers don’t honour
+    by default. So, set link underline thickness to the value both SSP and Antonia
+    ask for. I’d like to set the value to from-font but on body links Chrome
+    rounds it down to a sub-pixel hairline which, for me, loses legibility. So use
+    max() to set a floor of 1px. */
+    text-decoration-thickness: max(1px, 0.05em);
+    text-underline-offset: 0.15em;
 
     &:hover {
       color: var(--color-link-hover);
