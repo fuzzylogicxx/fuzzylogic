@@ -39,7 +39,7 @@ Or build and run on a local development server:
 npm run start
 ```
 
-`dependencies` holds what’s needed to build and test the site. `devDependencies` holds tools used only while working on the code. Netlify installs both, so the split is there to show intent.
+Netlify builds this site with `NODE_ENV` set to `production`, so it doesn’t install `devDependencies`. Put anything that the build or its tests need in `dependencies`, even if visitors never use it.
 
 ## Tests
 
