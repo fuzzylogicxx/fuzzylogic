@@ -39,7 +39,7 @@ Or build and run on a local development server:
 npm run start
 ```
 
-Netlify builds this site with `NODE_ENV` set to `production`, so it doesn’t install `devDependencies`. Put anything that the build or its tests need in `dependencies`, even if visitors never use it.
+`dependencies` is for code that runs in the browser or as part of a Netlify function. Everything else goes in `devDependencies`. This follows the [Eleventy base blog](https://github.com/11ty/eleventy-base-blog). Don’t set `NODE_ENV` to `production` in Netlify, or it won’t install the `devDependencies` that the build needs.
 
 ## Tests
 
