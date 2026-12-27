@@ -10,12 +10,10 @@ mainImage:
 ---
 In my ongoing quest to catch up on books I should have read years ago, I recently finished reading ‘Do Androids Dream of Electric Sheep?’ – the book on which _Bladerunner_ was based.
 
-{% if app.environment == "production" %}
 <figure>
   {% respimg "" + mainImage.url + "", "" + mainImage.alt + "", "(min-width: 1600px) 646px, (min-width: 700px) 612px, 91.58vw" %}
   <figcaption>{{ mainImage.figcaption }}</figcaption>
 </figure>
-{% endif %}
 
 I’m a big Bladerunner fan – and also loved last year’s follow up movie, Bladerunner 2049 – but for me, the book was a mixed bag.
 

@@ -34,7 +34,6 @@ I’m pleased to say it went well and generally gave me a warm glow. On reflecti
 
 They also gave me a lovely certificate and a large Dairy Milk bar (something that’s always welcome in our house).
 
-{% if app.environment == "production" %}
 <figure>
   {% respimgV2
     "" + mainImage.cloudinary_unique_path + "",
@@ -44,4 +43,3 @@ They also gave me a lovely certificate and a large Dairy Milk bar (something tha
   %}
   <figcaption>{{ mainImage.figcaption }}</figcaption>
 </figure>
-{% endif %}

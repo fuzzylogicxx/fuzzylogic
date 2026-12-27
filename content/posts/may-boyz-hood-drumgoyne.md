@@ -28,7 +28,6 @@ On Saturday with the sun shining and some post-curry guilt, we set off early and
 
 We even made it home just in time to watch Celtic beat Rangers to (just about) clinch the league title.
 
-{% if app.environment == "production" %}
 <figure>
   {% respimgV2
     "" + mainImage.cloudinary_unique_path + "",
@@ -38,4 +37,3 @@ We even made it home just in time to watch Celtic beat Rangers to (just about) c
   %}
   <figcaption>{{ mainImage.figcaption }}</figcaption>
 </figure>
-{% endif %}

@@ -19,7 +19,6 @@ draft: false
 ---
 I’ve just read _Rise_ by Gina Miller.
 
-{% if app.environment == "production" %}
 <figure>
   {% respimg "" + mainImage.url + "",
   "" + mainImage.alt + "",
@@ -28,7 +27,6 @@ I’ve just read _Rise_ by Gina Miller.
   [320, 640, 960, 1280, 1600] %}
   <figcaption>Rise by Gina Miller</figcaption>
 </figure>
-{% endif %}
 
 
 In 2016 Miller took the UK government to court for attempting to force through Article 50—the mechanism for starting Brexit—which would have lead to the nation leaving the EU without parliamentary consent.

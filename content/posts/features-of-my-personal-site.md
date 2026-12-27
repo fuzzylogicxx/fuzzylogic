@@ -102,7 +102,7 @@ I [serve an avatar from a conventional location](https://fuzzylogic.me/posts/wel
 
 I set `NODE_ENV` to `production` as an environment variable in my Netlify dashboard. This should mean that packages under `devDependencies` are not built in production which is good because that’d be a waste of time. With the `dotenv` module installed, if the NODE_ENV variable is present its value is loaded into Node.js’s `process.env` property. That allows me to check in JavaScript whether or not the current environment is production. With that, I might avoid outputting draft posts to physical files in production, or avoid hitting API resources in local development.
 
-Only JS files can access `process.env`. So, in order to be able to check ‘is this production?’ in other files such as Nunjucks templates I have an eleventy data file named `app.js` which makes the environment value available via `{{ app.environment }}.
+Only JS files can access `process.env`. So, in order to be able to check ‘is this production?’ in other files such as Nunjucks templates I have an eleventy data file named `app.js` which makes the environment value available via `{% raw %}{{ app.environment }}{% endraw %}.
 
 Incidentally I used to set another custom environemt variable called `ELEVENTY_ENV` to `production` in the source-controlled `package.json`, within the `build` NPM script. I think this is now redundant given that I can use `NODE_ENV` for the same purpose. I previously used it within a Netlify lambda function that posted to the Github API to create new bookmark posts. I don’t do that any more so I can delete this environment variable.
 

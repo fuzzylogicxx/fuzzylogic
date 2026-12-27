@@ -25,7 +25,6 @@ draft: false
 ---
 Over the years I’ve seen Herr Henke (of [Monolake](https://www.discogs.com/artist/534-Monolake) fame) doing variously-themed live shows and in a variety of locations. I loved [this particular show](https://roberthenke.com/concerts/cbm8032av.html) and it was made even better by catching him at [The Tramway Theatre](https://www.tramway.org/about-tramway/), one of my favourite venues and just 10 minutes walk from home.
 
-{% if app.environment == "production" %}
 <figure>
   {% respimgV2
     "" + mainImage.cloudinary_unique_path + "",
@@ -35,7 +34,6 @@ Over the years I’ve seen Herr Henke (of [Monolake](https://www.discogs.com/art
   %}
   <figcaption>{{ mainImage.figcaption }}</figcaption>
 </figure>
-{% endif %}
 
 Here’s a little [about CBM 8032 AV](https://roberthenke.com/concerts/cbm8032av.html) in the great man’s own words:
 

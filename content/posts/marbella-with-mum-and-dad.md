@@ -25,7 +25,6 @@ My folks havenâ€™t managed a holiday outside of Scotland in a long time. So itâ€
 
 <!-- excerpt -->
 
-{% if app.environment == "production" %}
 <figure>
   {% respimgV2
     "" + mainImage.cloudinary_unique_path + "",
@@ -35,6 +34,5 @@ My folks havenâ€™t managed a holiday outside of Scotland in a long time. So itâ€
   %}
   <figcaption>{{ mainImage.figcaption }}</figcaption>
 </figure>
-{% endif %}
 
 Here we are, just about to board the No. 3 bus to Marbellaâ€™s old town.
