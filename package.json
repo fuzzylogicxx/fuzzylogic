@@ -41,7 +41,7 @@
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.0",
     "@zachleat/heading-anchors": "^1.0.2",
     "@zachleat/pagefind-search": "^1.0.3",
-    "cssnano": "^7.0.7",
+    "cssnano": "^10.2.0",
     "dotenv": "^8.2.0",
     "lite-youtube-embed": "^0.3.3",
     "luxon": "^3.5.0",
