@@ -10,12 +10,10 @@ mainImage:
 ---
 I really enjoyed this book, recommended to me by [Gillian](https://twitter.com/Gilco80) and [Tom](https://twitter.com/mrtomchurchill).
 
-{% if app.environment == "production" %}
 <figure>
   {% respimg "" + mainImage.url + "", "" + mainImage.alt + "", "(min-width: 1600px) 646px, (min-width: 700px) 612px, 91.58vw" %}
   <figcaption>{{ mainImage.figcaption }}</figcaption>
 </figure>
-{% endif %}
 
 It’s set primarily in New York and tells the stories of a cast of interconnected characters (and their children) linked by the music industry, taking in themes of youth and ageing, loss and regret, insecurity, celebrity and image.
 

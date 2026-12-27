@@ -17,7 +17,6 @@ draft: false
 ---
 When in Chicago, buy #house
 
-{% if app.environment == "production" %}
 
 <figure>
   {% respimg "" + mainImage.url + "",
@@ -27,4 +26,3 @@ When in Chicago, buy #house
   [320, 640, 960, 1280, 1600] %}
   <figcaption>My haul from Gramaphone Records, Chicago, August 2018</figcaption>
 </figure>
-{% endif %}

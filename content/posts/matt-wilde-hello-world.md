@@ -24,7 +24,6 @@ draft: false
 ---
 Love [Matt Wilde’s](https://www.mattwilde.com/) music and his new LP _Hello World_ is even better than expected. Beautiful laid-back and understated vibe from start to finish. Lovely artwork too.
 
-{% if app.environment == "production" %}
 <figure>
   {% respimgV2
     "" + mainImage.cloudinary_unique_path + "",
@@ -34,6 +33,5 @@ Love [Matt Wilde’s](https://www.mattwilde.com/) music and his new LP _Hello Wo
   %}
   <figcaption>{{ mainImage.figcaption }}</figcaption>
 </figure>
-{% endif %}
 
 Cheers also to [Band on the Wall recordings](https://twitter.com/botwrecs) for the surprise tote bag!

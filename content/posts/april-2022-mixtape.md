@@ -29,7 +29,6 @@ draft: false
 ---
 I put together a fairly spacey and mellow selection of laidback electronic sounds with a little nod to summer.
 
-{% if app.environment == "production" %}
 
 <figure>
   <picture>
@@ -40,7 +39,6 @@ I put together a fairly spacey and mellow selection of laidback electronic sound
   <figcaption>Mato’s ‘Summer Madness’, as featured on the mix</figcaption>
 </figure>
 
-{% endif %}
 
 [Download my April 2022 mixtape.](https://drive.google.com/uc?export=download&id=1xdHzCc-GyrRr40Yp-dUp6yYTXkCSOpvf)
 
