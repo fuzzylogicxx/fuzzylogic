@@ -1,28 +1,79 @@
 ---
-title: How to manage JavaScript dependencies
-description: How to manage JavaScript Dependencies
+title: How to manage a website’s JavaScript dependencies
+description: How to manage a website’s JavaScript dependencies
 date: "2019-10-23T16:58:08.051Z"
 tags: [entry, development, javascript, yarn, npm, nodejs, tooling, how-to]
 ---
-Managing a project’s third-party JavaScript dependencies is about as much fun as a poke in the eye. However even if you’re like me and prefer keeping things [lean](https://leanweb.dev/) and dependency-free as far as possible, it’s something you’re likely to need to do either in large work projects or as your personal side-project grows. In this post I tackle it head-on to reduce the problem to some simple concepts and practical techniques.
+Managing a project’s third-party JavaScript dependencies is about as much fun as a poke in the eye. However, even if you’re like me and prefer keeping things lean and as dependency-free as possible, it’s something you’ll likely need to do either in large work projects or as your personal project grows. In this post I tackle it head-on to reduce the problem to some simple concepts and practical techniques.
 
 <!-- excerpt -->
 
-Why do we install JavaScript package dependencies? For many different reasons. Perhaps you want developer tools such as a linter, code formatter or testing library. Or a tool to convert SCSS to CSS, or to minify CSS. Maybe you want a polyfill/ponyfill for an emergent or partially-implemented web standard (such as [template-parts](https://github.com/github/template-parts)) so that you can safely use that feature. Perhaps you’ve decided that some JavaScript library is critical to your application – maybe a static site generator like Eleventy which runs at build-time, or a whole client-side JavaScript application framework like React. Whichever it is, the approach of installing and using some third-party tools can aid development by letting you concentrate on your application’s _unique features_ rather than reinventing the wheel for already-solved common tasks.
+Note: I come from the perspective of someone who works on websites and web apps which use a traditional, server-rendered architecture – think Rails or similar in PHP – or are statically generated, as is my 11ty-powered personal website. I’ve built fully JavaScript-rendered apps before but it’s not really my jam, nor how I recommend building most websites. Also, as the post title suggests, I’m focusing on websites and web apps, rather than dependencies for a distributable npm package. All good? Great – let’s continue.
 
-In modern applications we can add tried-and-tested open source JavaScript tools, utilities and libraries by installing the relevant [package](https://docs.npmjs.com/about-packages-and-modules) from the [NPM registry](https://www.npmjs.com/). We do this using a _package manager_ such as [npm](https://www.npmjs.com/get-npm) or [yarn](https://yarnpkg.com/). When you or your collaborators install a dependency, it manifests itself as a _module_ – a file or directory in the `node_modules` directory. You can then import that module into a server-side JavaScript file to start using it, by using Node.js’s `require` (for older CommonJS modules) or `import` (for newer ES modules) functions.
+## Why we install JavaScript package dependencies
+
+We install third-party JavaScript package dependencies for many different reasons. 
+
+Perhaps you want developer tools such as a linter, code formatter or testing library. Or a tool to convert SCSS to CSS, or to minify CSS. 
+
+Perhaps you’ve decided that some JavaScript library is critical to your application – maybe a static site generator like Eleventy which runs at build-time, or a whole client-side JavaScript application framework like React.
+
+Maybe you want a polyfill/ponyfill for an emergent or partially-implemented web standard (such as [template-parts](https://github.com/github/template-parts)) so that you can safely use that feature.
+
+Whatever the reason, the approach of installing and using some third-party tools can aid development by letting you concentrate on your application’s _unique features_ rather than reinventing the wheel for already-solved common tasks.
+
+When building modern applications we can add tried-and-tested open source JavaScript tools, utilities and libraries by installing the relevant [package](https://docs.npmjs.com/about-packages-and-modules) from the [NPM registry](https://www.npmjs.com/). We do this using a _package manager_ such as [npm](https://www.npmjs.com/get-npm) or [yarn](https://yarnpkg.com/).
+
+When you or your collaborators install a package, it manifests itself as a _module_ – a file or directory in the `node_modules` directory. You can then import that module into a server-side JavaScript file to start using it, by using Node.js’s `require` (for older CommonJS modules) or `import` (for newer ES modules).
 
 When our package manager installs a package it logs it in the file `package.json` as a project _dependency_, which is to say that the project depends upon its presence to function properly. It then follows that anyone who wants to run the application should first install its dependencies.
 
-And it’s the responsibility of the project owner (you and your team) to manage the project’s dependencies over time. This involves:
+As project owners, you (and your team) are responsible for managing the project’s dependencies over time. This involves:
 
 - updating packages when they release security patches; 
 - maintaining compatibility by staying on package upgrade paths; and
 - removing installed packages when they are no longer necessary for your project.
 
-While it’s important to keep your dependencies updated, in a recent survey by Sonatype [52% of developers said they find dependency management painful](https://www.sonatype.com/resources/white-paper-state-of-the-software-supply-chain-2019). And I have to agree that it’s not something I generally relish. However over the years I’ve gotten used to the process and found some things that work for me.
+While it’s important to keep your dependencies updated, in a recent survey by Sonatype [52% of developers said they find dependency management painful](https://www.sonatype.com/resources/white-paper-state-of-the-software-supply-chain-2019). And I have to agree that it’s not something I generally relish. However, over the years I’ve gotten used to the process and found some things that work for me.
 
-## A simplified process
+## About package.json
+
+I previously mentioned that when we `npm install [package_name]` it logs that package in `package.json` as a project dependency.  
+
+A `package.json` file is the manifest and configuration file for the Node.js package ecosystem. It was originally designed for distributable JavaScript packages. Its primary job was telling the npm registry how to publish and version a standalone library. 
+
+Later, in the “JS app / SPA” era, it started to be used for configuring a full web application.
+
+Nowadays you’ll routinely find `package.json` files within the full range of modern website and web application codebases. While it is sometimes used as the core blueprint for a full JavaScript application, it is just as commonly used inside non-JavaScript projects – like PHP (Laravel), Ruby on Rails, Python, or static site generators. There, it has a narrower role: to manage dependencies covering frontend build tools, asset compilers, and developer workflows. It acts as a bridge to the Node.js ecosystem which has lots of tools that are perfect for handling those jobs.
+
+### `dependencies` and `devDependencies`
+
+The `package.json` convention for organising your dependencies is to split them between `dependencies` and `devDependencies`. This has caused me some head-scratching in the past, so I’ll offer my thoughts.
+
+npm’s documentation focuses on developing distributable packages – code published for other people to install into their own projects, such as `luxon`. The npm docs talk about people “downloading and using your module”.  In that situation, getting the split right does meaningful work automatically. When someone runs `npm install luxon`, npm installs:
+- `luxon` itself;
+- everything in luxon’s `dependencies`, because luxon needs those to run; and
+- nothing in luxon’s `devDependencies`, such as its test tools, because the person is *using* `luxon` rather than working on it.
+
+So a package author’s grouping of dependencies directly affects every user’s install, and there’s a clear criterion for where they should put a dependency: “does someone using my package need this?”
+
+But a `package.json` in a website codebase is different. Let’s imagine a web app called foo-app. Unlike with `luxon`, nobody runs `npm install foo-app` to “use it in their project”; they either visit the website in their browser, or clone its repo to develop with it. And a developer cloning the repo then running `npm install` (no package name) will automatically get both groups of dependencies. Likewise, a build or CI service will typically run the same command, getting everything too. As one example, Netlify leaves `NODE_ENV` unset by default, and for lack of a more specific value, all dependencies are installed. You could reconfigure that, but the benefit is often negligible, and doing so can introduce unpredictability.
+
+So the criterion “does someone using my package need this?” doesn’t really apply since this isn’t a package that others install. And when all dependencies get installed, the split of `dependencies` and `devDependencies` makes little practical difference and feels kinda academic.
+
+Instead, web app developers come up with their own criteria for where to put dependencies. We might say, for example, that `devDependencies` is for tools needed for development and build, whereas `dependencies` is for code that needs to run in the user’s browser – such as the JS for a web component.
+
+Personally I think it’s somewhat helpful and future-friendly to recognise that we use dependencies for different purposes, and to separate them accordingly. So for a website my approach is:
+
+- Do make use of `dependencies` and `devDependencies` for organising dependencies, but don’t give it too much thought (unless Node.js runs your app in production, or your deployment system skips `devDependencies`).
+- Pick a rule for how you’re splitting, then write it down and follow it.
+
+For this website, my rule is:
+- `dependencies` is for code that runs in the browser or as part of a Netlify function.
+- Everything else goes in `devDependencies`.
+
+
+## The process
 
 The whole process might go something like this (NB install [yarn](https://yarnpkg.com/) if you haven’t already).
 
@@ -204,18 +255,6 @@ When managing dependencies, you can expect to see the following files and direct
 As well as `package.json`, you’re likely to also have `yarn.lock` (or `package.lock` or `package-lock.json`) under source control too. As described above, while `package.json` can be less specific about a package’s version and suggest a semver range, the lock file will lock down the specific version to be installed by the package manager when someone runs `yarn` or `npm install`.
 
 You shouldn’t manually change a lock file.
-
-## Choosing between `dependencies` and `devDependencies`
-
-Whether you save an included package under `dependencies` (the default) or `devDependencies` comes down to how the package will be used and the type of website you’re working on.
-
-The important practical consideration here is whether the package is necessary in the production environment. By production environment I don’t just mean the customer-facing website/application but also the enviroment that _builds_ the application for production.
-
-In a production ‘build process’ environment (i.e. one which likely has the environment variable `NODE_ENV` set to `production`) the `devDependencies` are _not installed_. `devDependencies` are packages considered necessary for development only and therefore to keep production build time fast and output lean, they are ignored.
-
-As an example, my personal site is JAMstack-based using the static site generator (SSG) _Eleventy_ and is hosted on Netlify. On Netlify I added a `NODE_ENV` environment variable and set it to `production` (to override Netlify’s default setting of `development`) because I want to take advantage of faster build times where appropriate. To allow Netlify to build the site on each push I have Eleventy under `dependencies` so that it will be installed and is available to generate my static site.
-
-By contrast, tools such as Netlify’s CLI and linters go under `devDependencies`. Netlify’s build prorcess does not require them, nor does any client-side JavaScript.
 
 ## Upgrading best practices
 
