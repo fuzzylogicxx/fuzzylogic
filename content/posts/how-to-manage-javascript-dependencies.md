@@ -2,7 +2,7 @@
 title: How to manage a website’s JavaScript dependencies
 description: How to manage a website’s JavaScript dependencies
 date: "2019-10-23T16:58:08.051Z"
-tags: [entry, development, javascript, yarn, npm, nodejs, tooling, how-to]
+tags: [entry, development, javascript, npm, nodejs, tooling, how-to]
 ---
 Managing a project’s third-party JavaScript dependencies is about as much fun as a poke in the eye. However, even if you’re like me and prefer keeping things lean and as dependency-free as possible, it’s something you’ll likely need to do either in large work projects or as your personal project grows. In this post I tackle it head-on to reduce the problem to some simple concepts and practical techniques.
 
@@ -75,49 +75,47 @@ For this website, my rule is:
 
 ## The process
 
-The whole process might go something like this (NB install [yarn](https://yarnpkg.com/) if you haven’t already).
+The whole process might go something like this, using npm, which comes with Node.js. Other package managers, such as yarn and pnpm, have equivalent commands.
 
 <figure>
   
 ```bash
 # In a new project, start installing and managing 3rd-party packages.
 # (only required if your project doesn’t already have a package.json)
-yarn init  # or npm init
+npm init
 
 # Install dependencies (in a project which already has a package.json)
-yarn  # or npm i
+npm install
 
 # Add a 3rd-party library to your project
-yarn add package_name   # or npm i package_name
+npm install package_name
 
 # Add package as a devDependency.
 # For tools only required in the local dev environment
 # e.g. CLIs, hot reload.
-yarn add -D package_name  # or npm i package_name --save-dev 
+npm install package_name --save-dev
 
 # Add package but specify a particular version or semver range
 # https://devhints.io/semver
 # It’s often wise to do this to ensure predictable results.
 # caret (^) is useful: allows upgrade to minor but not major versions.
 # is >=1.2.3 <2.0.0
-yarn add package_name@^1.2.3
+npm install package_name@^1.2.3
 
 # Remove a package
 # use this rather than manually deleting from package.json.
-# Updates yarn.lock, package.json and removes from node_modules.
-yarn remove package_name   # or npm r package_name
+# Updates package-lock.json, package.json and removes from node_modules.
+npm uninstall package_name
 
-# Update one package (optionally to a specific version/range)
-yarn upgrade package_name
-yarn upgrade package_name@^1.3.2
+# Update one package, within the range in package.json
+npm update package_name
 
-# Review (in a nice UI) all packages with pending updates, 
-# with the option to upgrade whichever you choose
-yarn upgrade-interactive
+# Review all packages with pending updates
+npm outdated
 
-# Upgrade to latest versions rather than
-# semver ranges you’ve defined in package.json.
-yarn upgrade-interactive -—latest
+# Upgrade to the latest version, even if it’s outside
+# the semver range you’ve defined in package.json.
+npm install package_name@latest
 ```
 
 </figure>
@@ -166,17 +164,17 @@ Note 2: Dependabot can also be set to do automatic version updates even when you
 
 Sometimes Dependabot will alert you to an issue but is unable to fix it for you. Bummer.
  
-This might be because the package owner has not yet addressed the security issue. If your need to fix the situtation is not super-urgent, you could raise an issue on the package’s Github repo asking the maintainer (nicely) if they’d be willing to address it… or even submit a PR applying the fix for them. If you don’t have the luxury of time, you’ll want to quickly find another package which can do the same job. An example here might be that you look for a new CSS minifier package because your current one has a longstanding security issue. Having identified a replacement you’d then `remove` package A, `add` package B, then update your code which previously used package A to make it work with package B. Hopefully only minimal changes will be required.
+This might be because the package owner has not yet addressed the security issue. If your need to fix the situtation is not super-urgent, you could raise an issue on the package’s Github repo asking the maintainer (nicely) if they’d be willing to address it… or even submit a PR applying the fix for them. If you don’t have the luxury of time, you’ll want to quickly find another package which can do the same job. An example here might be that you look for a new CSS minifier package because your current one has a longstanding security issue. Having identified a replacement you’d then `npm uninstall` package A, `npm install` package B, then update your code which previously used package A to make it work with package B. Hopefully only minimal changes will be required.
 
 Alternatively the package may have a newer version or versions available but Depandabot can’t suggest a fix because:
 1. the closest new version’s version number is beyond the allowed range you specified in `package.json` for the package; or 
 2. Dependabot can’t be sure that upgrading wouldn’t break your application.
 
-If the package maintainer has released newer versions then you need to decide which to upgrade to. Your first priority is to address the vulnerability, so often you’ll want to minimise upgrade risk by identifying the closest non-vulnerable version. You might then run `yarn upgrade <package…>@1.3.2`. Note also that you may not need to specify a specific version because your `package.json` might already specify a semver range which includes your target version, and all that’s required is for you to run `yarn upgrade` or `yarn upgrade  <package>` so that the specific ‘locked’ version (as specified in `yarn.lock`) gets updated.
+If the package maintainer has released newer versions then you need to decide which to upgrade to. Your first priority is to address the vulnerability, so often you’ll want to minimise upgrade risk by identifying the closest non-vulnerable version. You might then run `npm install <package>@1.3.2`. Note also that you may not need to specify a specific version because your `package.json` might already specify a semver range which includes your target version, and all that’s required is for you to run `npm update <package>` so that the specific ‘locked’ version (as specified in `package-lock.json`) gets updated.
 
 On other occasions you’ll read your security advisory email and the affected package will sound completely unfamiliar… likely because it’s not one you explicitly installed but rather a _sub-dependency_. Y’see, your dependencies have their own `package.json` and dependencies, too. It seems almost unfair to have to worry about these too, however sometimes you do. The vulnerability might even appear several times as a sub-dependency in your lock file’s dependency tree. You need to check that lock file (it contains much more detail than `package.json`), work out which of your top-level dependencies are dependent on the sub-dependency, then go check your options.
 
-Update: use `yarn why sockjs` (replacing `sockjs` as appropriate) to find out why a module you don’t recognise is installed. It’ll let you know what module depends upon it, to help save some time.
+Update: use `npm explain sockjs` (replacing `sockjs` as appropriate) to find out why a module you don’t recognise is installed. It’ll let you know what module depends upon it, to help save some time.
 
 When having to work out the required update to address a security vulnerability in a package that is a subdependency, I like to quickly get to a place where the task is framed in plain English, for example:
 
@@ -221,7 +219,7 @@ Github was telling me that it couldn’t automatically raise a fix PR, so I had 
 1. I had worked my way up to a top-level dependency `nodemon` (installed version `1.19.2`) and worked out that I would need to update `nodemon` to a version that had resolved the `dot-prop` vulnerability  (if such a version existed); 
 1. I then googled ‘nodemon dot-prop’ and found some fairly animated Github issue threads between [Remy](https://twitter.com/remysharp) the maintainer of `nodemon` and some users of the package, culminating in [a fix]((https://github.com/remy/nodemon/issues/1682));
 1. I checked [nodemon’s releases](https://github.com/remy/nodemon/releases) and ascertained that my only option if sticking with `nodemon` was to install `v2.0.3`—a new major version. I wouldn’t ideally install a version which might include breaking changes but in this case `nodemon` was just a `devDependency`, not something which should affect other parts of the application, and a developer convenience at that so I went for it safe in the knowledge that I could happily remove this package if necessary;
-1. I opened `package.json` and within `devDependencies` manually updated `nodemon` from `^1.19.4` to `^2.0.4`. (If I was in a `yarn` context I’d probably have done this at the command line). I then ran `npm i nodemon` to reinstall the package based on its new version range which would also update the lock file. I was then prompted to run `npm audit fix` which I did, and then I was done;
+1. I opened `package.json` and within `devDependencies` manually updated `nodemon` from `^1.19.4` to `^2.0.4`. I then ran `npm i nodemon` to reinstall the package based on its new version range which would also update the lock file. I was then prompted to run `npm audit fix` which I did, and then I was done;
 1. I pushed the change, checked my Github repo’s security section and noted that the alert (and a few others besides) had disappeared. Job’s a goodun!
 
 ## Proactively checking for security vulnerabilities
@@ -233,11 +231,11 @@ Check for vulnerabilities like so:
 <figure>
 
 ```bash
-yarn audit
+npm audit
 
-# for a specific level only
-yarn audit --level critical
-yarn audit --level high  
+# only fail for vulnerabilities at or above a specific level
+npm audit --audit-level=critical
+npm audit --audit-level=high
 ```
 
 </figure>
@@ -247,12 +245,12 @@ yarn audit --level high
 When managing dependencies, you can expect to see the following files and directories.
 
 - `package.json`
-- `yarn.lock`
+- `package-lock.json`
 - `node_modules` (this is the directory into which packages are installed)
 
 ### Lock files
 
-As well as `package.json`, you’re likely to also have `yarn.lock` (or `package.lock` or `package-lock.json`) under source control too. As described above, while `package.json` can be less specific about a package’s version and suggest a semver range, the lock file will lock down the specific version to be installed by the package manager when someone runs `yarn` or `npm install`.
+As well as `package.json`, you’re likely to also have `package-lock.json` under source control too. As described above, while `package.json` can be less specific about a package’s version and suggest a semver range, the lock file will lock down the specific version to be installed by the package manager when someone runs `npm install`.
 
 You shouldn’t manually change a lock file.
 
@@ -260,11 +258,8 @@ You shouldn’t manually change a lock file.
 
 - Check the package CHANGELOG or releases on Github to see what has changed between versions and if there have been any breaking changes (especially when upgrading to the latest version).
 - Use a dedicated Pull Request (PR) for upgrading packages. Keep the tasks separate from new features and bug fixes.
-- Upgrade to the latest minor version (using `yarn upgrade-interactive`) and merge that before upgrading to major versions (using `yarn upgrade-interactive -—latest`).
+- Upgrade to the latest minor version (using `npm update`) and merge that before upgrading to major versions (using `npm install package_name@latest`).
 - Test your work on a staging server (or Netlify preview build) before deploying to production.
 
 ## References
-- [NPM vs Yarn cheatsheet](https://shift.infinite.red/npm-vs-yarn-cheat-sheet-8755b092e5cc)
-- [Yarn workflow](https://classic.yarnpkg.com/en/docs/yarn-workflow/)
 - [Semver cheatsheet](https://devhints.io/semver)
-- [Good explanation of the purpose of a lock file](https://www.robertcooper.me/how-yarn-lock-files-work-and-upgrading-dependencies)
