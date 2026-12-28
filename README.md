@@ -39,7 +39,11 @@ Or build and run on a local development server:
 npm run start
 ```
 
-Netlify builds this site with `NODE_ENV` set to `production`, so it doesn’t install `devDependencies`. Put anything that the build or its tests need in `dependencies`, even if visitors never use it.
+## How I group dependencies
+
+My grouping approach is that `dependencies` is only for code that runs in the browser or as part of a Netlify function, and that all other dependencies go in `devDependencies`. This follows the [Eleventy base blog](https://github.com/11ty/eleventy-base-blog).
+
+Relatedly: I no longer set `NODE_ENV` to `production` in Netlify. I previously did this to get faster builds because it causes Netlify to skip installing the packages in `devDependencies`. However, it suits me to have Netlify not only build my site but run my tests, and it needs the tools in `devDependencies` to do that. So I now leave `NODE_ENV` unset, which is Netlify's default, and Netlify installs all dependencies. The effect on build speed is negligible.
 
 ## Tests
 
