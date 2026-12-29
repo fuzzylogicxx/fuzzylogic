@@ -42,7 +42,7 @@ I previously mentioned that when we `npm install [package_name]` it logs that pa
 
 A `package.json` file is the manifest and configuration file for the Node.js package ecosystem. It was originally designed for distributable JavaScript packages. Its primary job was telling the npm registry how to publish and version a standalone library. 
 
-Later, in the “JS app / SPA” era, it started to be used for configuring a full web application.
+Later, in the ‘JS app / SPA’ era, it started to be used for configuring a full web application.
 
 Nowadays you’ll routinely find `package.json` files within the full range of modern website and web application codebases. While it is sometimes used as the core blueprint for a full JavaScript application, it is just as commonly used inside non-JavaScript projects – like PHP (Laravel), Ruby on Rails, Python, or static site generators. There, it has a narrower role: to manage dependencies covering frontend build tools, asset compilers, and developer workflows. It acts as a bridge to the Node.js ecosystem which has lots of tools that are perfect for handling those jobs.
 
@@ -50,16 +50,16 @@ Nowadays you’ll routinely find `package.json` files within the full range of m
 
 The `package.json` convention for organising your dependencies is to split them between `dependencies` and `devDependencies`. This has caused me some head-scratching in the past, so I’ll offer my thoughts.
 
-npm’s documentation focuses on developing distributable packages – code published for other people to install into their own projects, such as `luxon`. The npm docs talk about people “downloading and using your module”.  In that situation, getting the split right does meaningful work automatically. When someone runs `npm install luxon`, npm installs:
+npm’s documentation focuses on developing distributable packages – code published for other people to install into their own projects, such as `luxon`. The npm docs talk about people ‘downloading and using your module’. In that situation, getting the split right does meaningful work automatically. When someone runs `npm install luxon`, npm installs:
 - `luxon` itself;
 - everything in luxon’s `dependencies`, because luxon needs those to run; and
 - nothing in luxon’s `devDependencies`, such as its test tools, because the person is *using* `luxon` rather than working on it.
 
-So a package author’s grouping of dependencies directly affects every user’s install, and there’s a clear criterion for where they should put a dependency: “does someone using my package need this?”
+So a package author’s grouping of dependencies directly affects every user’s install, and there’s a clear criterion for where they should put a dependency: ‘does someone using my package need this?’
 
-But a `package.json` in a website codebase is different. Let’s imagine a web app called foo-app. Unlike with `luxon`, nobody runs `npm install foo-app` to “use it in their project”; they either visit the website in their browser, or clone its repo to develop with it. And a developer cloning the repo then running `npm install` (no package name) will automatically get both groups of dependencies. Likewise, a build or CI service will typically run the same command, getting everything too. As one example, Netlify leaves `NODE_ENV` unset by default, and for lack of a more specific value, all dependencies are installed. You could reconfigure that, but the benefit is often negligible, and doing so can introduce unpredictability.
+But a `package.json` in a website codebase is different. Let’s imagine a web app called foo-app. Unlike with `luxon`, nobody runs `npm install foo-app` to ‘use it in their project’; they either visit the website in their browser, or clone its repo to develop with it. And a developer cloning the repo then running `npm install` (no package name) will automatically get both groups of dependencies. Likewise, a build or CI service will typically run the same command, getting everything too. As one example, Netlify leaves `NODE_ENV` unset by default, and for lack of a more specific value, all dependencies are installed. You could reconfigure that, but the benefit is often negligible, and doing so can introduce unpredictability.
 
-So the criterion “does someone using my package need this?” doesn’t really apply since this isn’t a package that others install. And when all dependencies get installed, the split of `dependencies` and `devDependencies` makes little practical difference and feels kinda academic.
+So the criterion ‘does someone using my package need this?’ doesn’t really apply since this isn’t a package that others install. And when all dependencies get installed, the split of `dependencies` and `devDependencies` makes little practical difference and feels kinda academic.
 
 Instead, web app developers come up with their own criteria for where to put dependencies. We might say, for example, that `devDependencies` is for tools needed for development and build, whereas `dependencies` is for code that needs to run in the user’s browser – such as the JS for a web component.
 
