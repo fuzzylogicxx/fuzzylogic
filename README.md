@@ -119,6 +119,10 @@ The 11ty Image plugin does the following for me:
 - creates optimised formats and multiple sizes
 - transforms the original simple `<img>` into appropriate modern responsive, image markup incorporating the generated sizes and formats
 
+##### Presentation of images
+
+Portrait images sit below the text by default. On a post page I can choose to show one as a column beside the text on the right hand side instead, by adding `{.img-as-column}` after the image. It’s opt-in because the appearance only looks balanced when the post has plenty of text too – so it’s not ideal for a very terse photo-note.
+
 ##### Open Graph images
 
 I’ve wired things up to automatically set an appropriate Open Graph image for every post.
