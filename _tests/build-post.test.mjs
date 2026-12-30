@@ -222,3 +222,21 @@ test('a note is noindex and out of the feed unless public', () => {
 	assert.doesNotMatch(buildPost({ ...base, public: 'Yes' }).post.markdown, key)
 	assert.match(buildPost({ ...base, public: 'false' }).post.markdown, key)
 })
+
+test('the image-as-column layout adds its class to the image', () => {
+	const { post } = buildPost({
+		type: 'note', title: 'T', tags: 'css', imageData: 'QUJD', imageCaption: 'Stage', layout: 'image-as-column',
+	})
+	assert.match(post.markdown, /\.jpg "Stage"\)\{\.img-as-column\}\n$/)
+})
+
+test('the default, blank and missing layouts add no class', () => {
+	for (const layout of ['default', '', undefined]) {
+		const { post } = buildPost({ type: 'note', title: 'T', tags: 'css', imageData: 'QUJD', layout })
+		assert.match(post.markdown, /\.jpg\)\n$/)
+	}
+})
+
+test('an unknown layout is rejected', () => {
+	assert.throws(() => buildPost({ type: 'note', title: 'T', tags: 'css', imageData: 'QUJD', layout: 'sideways' }))
+})

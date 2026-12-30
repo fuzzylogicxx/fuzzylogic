@@ -53,6 +53,7 @@ No header → `401`. Bad payload → `400` with the reason. `dryRun: true` never
   "tags": "css, design systems",
   "location": "optional",
   "image": { "data": "<base64>", "ext": "jpg", "alt": "", "caption": "" },
+  "layout": "default",
   "date": "2025-07-05T17:41",
   "draft": false,
   "public": false,
@@ -65,6 +66,7 @@ No header → `401`. Bad payload → `400` with the reason. `dryRun: true` never
 - Shortcuts can't put a variable inside a nested dictionary, so a photo may instead be sent as flat Text fields `imageData` (base64), `imageExt` (defaults to `jpg`), `imageAlt` and `imageCaption`. Same result as `image`.
 - Image base64 is tidied first (line breaks, a `data:` prefix, URL-safe characters, missing padding). If it still isn't valid base64 the request fails with "Image data is not valid base64" (also on a dry run) rather than a GitHub 422.
 - Blank strings and `null` count as absent (Shortcuts can't skip a field); an `image` with empty `data` means no image.
+- `layout` is `default` (also when left out or blank) or `image-as-column`, which adds `{.img-as-column}` to the photo so that it sits to the side of the text on wide post pages. It is meant for portrait photos (although the function does not check that). It has no effect without a photo, and any other value is rejected.
 - `tags` is a list or one comma-separated string. At least one tag besides `link`/`note` is required (the layout links to the first one as the post's category). Post-type tags are ignored.
 - `date` is London wall-clock time, `yyyy-MM-ddTHH:mm`, no offset. Leave it out on the dry run and send back the one returned.
 
@@ -123,7 +125,7 @@ Items marked **[verify]** could not be checked against the real shortcut; check 
 
 ## 4. Note Shortcut: "Add Note To FL.me" (iOS 26)
 
-Built by duplicating the Link Shortcut. Differences from the Link Shortcut: it takes a photo (not a URL), shrinks and (if needed) converts it, asks for Title, Description, Alt text and Caption as well as Comment and Tags, asks whether the note is public, and sends `type` `note`.
+Built by duplicating the Link Shortcut. Differences from the Link Shortcut: it takes a photo (not a URL), shrinks and (if needed) converts it, asks for Title, Description, Alt text and Caption as well as Comment and Tags, asks which layout to use for a portrait photo, asks whether the note is public, and sends `type` `note`.
 
 **Shortcut details (ⓘ):** Show in Share Sheet on. Receive **Images** and **Media** (the list reads "Apps and 2 more"). If there's no input: **Continue**.
 
@@ -158,34 +160,43 @@ Built by duplicating the Link Shortcut. Differences from the Link Shortcut: it t
 13. Prompt "Comment (optional)" → `Comment`
 14. Prompt "Alt text" → `Alt`
 15. Prompt "FigCaption (optional)" → `Caption`
-16. Prompt "Tags (comma separated)" → `Tags`
-17. **Choose from Menu** prompt "Make public? (indexed, in RSS)":
+16. **Layout** (only portrait photos get the question) **[verify]**
+    - **Text** `default` → **Set Variable** `Layout` to *Text*
+    - **Get** *Width* **from** `Photo` → **Set Variable** `PhotoWidth`; **Get** *Height* **from** `Photo` → **Set Variable** `PhotoHeight`. Measure both here, because `Width` from step 5 is from before any resize
+    - **If** `PhotoHeight` **is greater than** `PhotoWidth`
+      - **Choose from Menu** prompt "Which layout?":
+        - **Default** → (nothing)
+        - **Image as column** → **Text** `image-as-column` → **Set Variable** `Layout` to *Text*
+        - **End Menu**
+      - **End If**
+17. Prompt "Tags (comma separated)" → `Tags`
+18. **Choose from Menu** prompt "Make public? (indexed, in RSS)":
     - **No** → **Text** `false` → **Set Variable** `Public` to *Text*
     - **Yes** → **Text** `true` → **Set Variable** `Public` to *Text*
     - **End Menu**
 
 **Preview request**
-18. **Get Contents of URL** `Endpoint`
+19. **Get Contents of URL** `Endpoint`
     - Method: **POST**
     - Headers: `x-post-secret` = `Secret` (no other row)
-    - Request Body: **JSON**, with `type` Text `note`; `title` `Title`; `description` `Description`; `comment` `Comment`; `public` `Public`; `tags` `Tags`; `imageData` `PhotoData`; `imageAlt` `Alt`; `imageCaption` `Caption`; `dryRun` Boolean **True**. Every value except `type` and `dryRun` is the named variable of that name (pick it from *Variables*). There is no `date` (the server returns one) and no `imageExt` (it defaults to `jpg`, which is right because the photo is a JPEG by now).
-19. **Set Variable** `Preview` to *Contents of URL*
-20. **Get Dictionary Value** *Value* for key in `Preview`, each followed by **Set Variable**: `markdown` → `Markdown`; `date` → `Date`; `title` → `Title`; `description` → `Description`; `newTags` → `NewTags`. (`Title` and `Description` are overwritten with the server's values.)
+    - Request Body: **JSON**, with `type` Text `note`; `title` `Title`; `description` `Description`; `comment` `Comment`; `public` `Public`; `tags` `Tags`; `imageData` `PhotoData`; `imageAlt` `Alt`; `imageCaption` `Caption`; `layout` `Layout`; `dryRun` Boolean **True**. Every value except `type` and `dryRun` is the named variable of that name (pick it from *Variables*). There is no `date` (the server returns one) and no `imageExt` (it defaults to `jpg`, which is right because the photo is a JPEG by now).
+20. **Set Variable** `Preview` to *Contents of URL*
+21. **Get Dictionary Value** *Value* for key in `Preview`, each followed by **Set Variable**: `markdown` → `Markdown`; `date` → `Date`; `title` → `Title`; `description` → `Description`; `newTags` → `NewTags`. (`Title` and `Description` are overwritten with the server's values.)
 
 **Flag new tags**
-21. **If** `NewTags` *has any value* → **Show Alert** `New tags: ` `NewTags` ` – continue?` (Cancel stops the shortcut) → **End If**
+22. **If** `NewTags` *has any value* → **Show Alert** `New tags: ` `NewTags` ` – continue?` (Cancel stops the shortcut) → **End If**
 
 **Review and choose**
-22. **Show Content** `Markdown`
-23. **Choose from Menu** prompt "Publish this post?":
-    - **Publish** → **Get Contents of URL** `Endpoint` (POST; header `x-post-secret` = `Secret`; body **JSON**: `type` `note`; `title`; `description`; `comment`; `date` `Date`; `tags`; `imageData` `PhotoData`; `imageAlt`; `imageCaption`; `public`; `dryRun` Boolean **False**, all variables as in step 18) → **Set Variable** `Result` to *Contents of URL*
+23. **Show Content** `Markdown`
+24. **Choose from Menu** prompt "Publish this post?":
+    - **Publish** → **Get Contents of URL** `Endpoint` (POST; header `x-post-secret` = `Secret`; body **JSON**: `type` `note`; `title`; `description`; `comment`; `date` `Date`; `tags`; `imageData` `PhotoData`; `imageAlt`; `imageCaption`; `layout` `Layout`; `public`; `dryRun` Boolean **False**, all variables as in step 19) → **Set Variable** `Result` to *Contents of URL*
     - **Save as draft** → the same request plus `draft` Boolean **True** → **Set Variable** `Result`
     - **Cancel** → **Stop This Shortcut**
     - **End Menu**
 
 **Report the outcome** (after End Menu, shared by Publish and Draft; identical in the Link Shortcut)
-24. **Get Dictionary Value** *Value* for `error` in `Result` → **Set Variable** `Error` to *Dictionary Value*
-25. **If** `Error` *has any value*
+25. **Get Dictionary Value** *Value* for `error` in `Result` → **Set Variable** `Error` to *Dictionary Value*
+26. **If** `Error` *has any value*
     - **Show Alert** `Error`
     - **Otherwise**:
       - **Get Dictionary Value** `decapUrl` in `Result` → **Set Variable** `DecapURL`
