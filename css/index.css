@@ -866,14 +866,15 @@
     max-inline-size: min(22rem, 100%);
   }
 
-  /* On post pages, a portrait image in the content moves into the space to the right of
-  the text, when the container is wide enough for the text plus at least 18rem.
+  /* On post pages, a portrait image with the class img-as-column (meant for portraits only)
+  moves into the space to the right of the text, when the container is wide enough for the
+  text plus at least 18rem. Without the class it stays below the text.
   The content becomes a two-column grid spanning the text column and the spare track
   beside it. The text keeps column 1, and the portrait goes in column 2 from the first row.
   It spans many (mostly empty) rows so that its height is spread across them rather than
   stretching the paragraphs. The figure keeps its place in the source, so the reading order is unchanged */
   @container (min-inline-size: 73rem) {
-    .post:not(.post--summary) > .post__content:has(> figure .img-portrait) {
+    .post:not(.post--summary) > .post__content:has(> figure .img-as-column) {
       grid-column: 2 / -1;
       display: grid;
       grid-template-columns: minmax(0, var(--measure)) minmax(0, 1fr);
@@ -886,7 +887,7 @@
         grid-column: 1;
       }
 
-      & > figure:has(.img-portrait) {
+      & > figure:has(.img-as-column) {
         grid-column: 2;
         grid-row: 1 / span var(--portrait-row-span);
         align-self: start;

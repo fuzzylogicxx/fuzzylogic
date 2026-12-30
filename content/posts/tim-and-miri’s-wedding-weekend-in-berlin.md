@@ -15,7 +15,7 @@ location: Berlin
 ---
 Can’t say I’ve had many bad times in Berlin, but we just had another good one. This time the occasion was Tim and Miri’s wedding.
 
-![Our friend Tim, looking relaxed and happy at his post-wedding celebration](/img/uploads/happyweddingtim.jpg "Tim, looking relaxed and happy")
+![Our friend Tim, looking relaxed and happy at his post-wedding celebration](/img/uploads/happyweddingtim.jpg "Tim, looking relaxed and happy"){.img-as-column}
 
 <!-- excerpt -->
 
