@@ -8,6 +8,8 @@ const UPLOADS_DIR = 'content/img/uploads'
 const POSTS_DIR = 'content/posts'
 const DEFAULT_NOTE_DESCRIPTION = 'A short note'
 const IMAGE_EXTENSIONS = ['jpg', 'jpeg', 'png', 'webp', 'gif']
+// Layouts a photo can be posted with, and the class each one adds to the image.
+const LAYOUT_CLASSES = { default: null, 'image-as-column': 'img-as-column' }
 // Same list as the filterTagList filter in _config/filters.js: these aren't categories.
 const TYPE_TAGS = ['all', 'entry', 'link', 'note', 'posts']
 
@@ -89,6 +91,7 @@ const payloadObject = z
 				caption: z.string().optional(),
 			})
 			.optional(),
+		layout: z.enum(Object.keys(LAYOUT_CLASSES)).optional(),
 		// Local (London) wall-clock time, e.g. 2025-07-05T17:41. Sent back from a
 		// dry run so that publishing commits exactly what was previewed.
 		date: z
@@ -217,7 +220,9 @@ export function buildBody(payload, imageWebPath) {
 		const caption = payload.image.caption
 			? ` ${JSON.stringify(payload.image.caption)}`
 			: ''
-		parts.push(`![${alt}](${imageWebPath}${caption})`)
+		const layoutClass = LAYOUT_CLASSES[payload.layout ?? 'default']
+		const attributes = layoutClass ? `{.${layoutClass}}` : ''
+		parts.push(`![${alt}](${imageWebPath}${caption})${attributes}`)
 	}
 	return parts.join('\n\n')
 }
