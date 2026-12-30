@@ -43,7 +43,7 @@
     "netlify-plugin-cache": "^1.0.3",
     "pagefind": "^1.6.0",
     "postcss": "^8.5.25",
-    "terser": "^5.43.1"
+    "terser": "^5.51.3"
   },
   "dependencies": {
     "@zachleat/heading-anchors": "^1.0.2",
