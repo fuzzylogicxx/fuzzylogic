@@ -160,10 +160,10 @@ Built by duplicating the Link Shortcut. Differences from the Link Shortcut: it t
 13. Prompt "Comment (optional)" → `Comment`
 14. Prompt "Alt text" → `Alt`
 15. Prompt "FigCaption (optional)" → `Caption`
-16. **Layout** (only portrait photos get the question) **[verify]**
+16. **Layout** (only portrait photos get the question)
     - **Text** `default` → **Set Variable** `Layout` to *Text*
     - **Get** *Width* **from** `Photo` → **Set Variable** `PhotoWidth`; **Get** *Height* **from** `Photo` → **Set Variable** `PhotoHeight`. Measure both here, because `Width` from step 5 is from before any resize
-    - **If** `PhotoHeight` **is greater than** `PhotoWidth`
+    - **If** `PhotoHeight` **is greater than** `PhotoWidth` (to compare with a variable, touch and hold the number box and choose it)
       - **Choose from Menu** prompt "Which layout?":
         - **Default** → (nothing)
         - **Image as column** → **Text** `image-as-column` → **Set Variable** `Layout` to *Text*
