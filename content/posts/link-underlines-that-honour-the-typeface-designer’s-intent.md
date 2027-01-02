@@ -7,6 +7,7 @@ description: Recently I learned about the CSS from-font value for font settings,
 noteWithTitle: false
 date: 2027-01-02T17:34
 tags:
+  - entry
   - css
   - typography
   - links
@@ -15,6 +16,8 @@ tags:
 I’ve known for some time about [the modern options for styling link underlines](https://fuzzylogic.me/posts/2022-11-25-new-css-for-styling-underlines-on-the-web-youtube/). But I had never yet found a combination of those that’s sufficiently compelling for me to use rather than the browser’s tried and tested default underline styling. That is until last week when, while working on some typographic refinements for this site, I learned about CSS \`from-font\`, which you can use as the value for \`text-decoration-thickness\`, and it inspired me to try something new.
 
 <!-- excerpt -->
+
+## TIL about \`from-font\`
 
 I discovered \`from-font\` in Stu Robson’s Nov ’26 CSS-Tricks article [Taming Typography](https://css-tricks.com/taming-typography-modern-css-reset/), in which he includes the following CSS for links:
 
@@ -30,7 +33,9 @@ a {
 
 I was keen to try it and when I did, I found that my link underlines looked less clunky and more refined.
 
-However, I noticed that browsers don’t all paint this value the same way, because *they round it differently*. Generally I follow the maxim that websites don’t need to look the same in every browser. But on a Retina screen, Chrome rounded my body links down to a 0.5px hairline, which made link underlines too skinny and potentially missable for me.
+## Browser quirks when applying it
+
+However, I noticed that browsers don’t all paint this value the same way. Chrome drew my body links as a \`0.5px\` hairline, while Safari/WebKit drew them at \`1px\`. It looks as though they round the value differently – the last sentence in [the text-decoration-thickess spec](https://drafts.csswg.org/css-text-decor-4/#text-decoration-thickness-property) alludes to this. In practice, that sub-pixel Chrome interpretation made link underlines just too skinny and potentially missable for me.
 
 So, I looked into how to still get those thinner underlines the typeface designer intended, without letting any browsers go slightly rogue by using a value that’s not sufficiently visible. Here’s the CSS I landed on.
 
