@@ -5,8 +5,12 @@ description: Recently I learned about the CSS from-font value for font settings,
   which tells the browser to pull a metric directly from the font file itself
   rather than using something arbitrary
 noteWithTitle: false
-date:
-  ? "{ now }"
+date: 2027-01-02T17:34
+tags:
+  - css
+  - typography
+  - links
+  - underline
 ---
 I’ve known for some time about [the modern options for styling link underlines](https://fuzzylogic.me/posts/2022-11-25-new-css-for-styling-underlines-on-the-web-youtube/). But I had never yet found a combination of those that’s sufficiently compelling for me to use rather than the browser’s tried and tested default underline styling. That is until last week when, while working on some typographic refinements for this site, I learned about CSS \`from-font\`, which you can use as the value for \`text-decoration-thickness\`, and it inspired me to try something new.
 
