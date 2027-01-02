@@ -35,7 +35,7 @@ I was keen to try it and when I did, I found that my link underlines looked less
 
 ## Browser quirks when applying it
 
-However, I noticed that browsers don’t all paint this value the same way. Chrome drew my body links as a \`0.5px\` hairline, while Safari/WebKit drew them at \`1px\`. It looks as though they round the value differently – the last sentence in [the text-decoration-thickess spec](https://drafts.csswg.org/css-text-decor-4/#text-decoration-thickness-property) alludes to this. In practice, that sub-pixel Chrome interpretation made link underlines just too skinny and potentially missable for me.
+However, I noticed that browsers don’t all paint this value the same way. Chrome drew my body links as a \`0.5px\` hairline, while Safari/WebKit drew them at \`1px\`. It looks as though they round the value differently – the last sentence in [the text-decoration-thickness spec](https://drafts.csswg.org/css-text-decor-4/#text-decoration-thickness-property) alludes to this. In practice, that sub-pixel Chrome interpretation made link underlines just too skinny and potentially missable for me.
 
 So, I looked into how to still get those thinner underlines the typeface designer intended, without letting any browsers go slightly rogue by using a value that’s not sufficiently visible. Here’s the CSS I landed on.
 
